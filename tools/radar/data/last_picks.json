@@ -1,61 +1,102 @@
 {
  "date": "2026-12-04",
+ "scanned": 63,
+ "mode": "LITE",
+ "focus": "",
  "picks": [
+  {
+   "full_name": "stablyai/orca",
+   "owner": "stablyai",
+   "name": "orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 155899,
+   "forks": 10008,
+   "gained": 14192,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 63,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 2027.4285714285713,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有中文上手文档",
+    "change": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
+    "buyer": "靠 AI 编程接单的自由开发者与小工作室",
+    "buyer_tag": "通用",
+    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+    "deliver_alt": "接单代跑：客户给需求，你出结果",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "Orca 让你用自己的订阅（Claude Code、Grok、Agy、Codex 等）驱动一支机器人集群，桌面端、移动端和远程运行时都能用。",
+    "plain": "说白了，这是一个「AI 员工宿舍」：你手上本来就有几个编程订阅，Orca 负责同时开十几个工位、让它们各干各的活，你在手机上看进度。等于把单线程的你，变成一个能同时派活的小组长。",
+    "gap": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
+    "buyer": "靠 AI 编程接单的自由开发者与小工作室",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
   {
    "full_name": "elementalsouls/Claude-BugHunter",
    "owner": "elementalsouls",
-   "owner_type": "User",
    "name": "Claude-BugHunter",
    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "lang": "Python",
-   "stars": 35126,
+   "stars": 35111,
    "forks": 3470,
-   "watchers": 124,
-   "open_issues": 9,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "ai-security",
-    "anthropic",
-    "application-security",
-    "bug-bounty",
-    "bugbounty",
-    "bugcrowd",
-    "claude",
-    "claude-code",
-    "claude-skills",
-    "ethical-hacking",
-    "hackerone",
-    "offensive-security",
-    "pentesting",
-    "red-team",
-    "security-tools",
-    "web-security"
-   ],
-   "created_at": "2026-05-05T11:22:32Z",
-   "pushed_at": "2026-12-04T11:26:10Z",
-   "updated_at": "2026-12-04T15:47:25Z",
-   "size_kb": 6757,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "default_branch": "main",
-   "readme": "![claude-bughunter banner](assets/banner-v2.svg)\n\n# claude-bughunter\n\n> A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).\n\nBuilt by **[Sachin Sharma](https://www.linkedin.com/in/sachinsharma8080/)** — Bug Hunting & GenAI Security Research.\n\n<p align=\"center\">\n  <sub>SPONSORED BY</sub>\n  <br/>\n  <br/>\n  <a href=\"https://www.apismart.ai/\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/apismart-dark.png\">\n      <img alt=\"ApiSmart\" src=\"assets/sponsors/apismart-light.png\" height=\"28\" align=\"middle\">\n    </picture>\n  </a>\n  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n  <a href=\"https://threatwatch360.com\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/tw360-badge-dark.svg\">\n      <img alt=\"ThreatWatch360\" src=\"assets/sponsors/tw360-badge-light.svg\" height=\"26\" align=\"middle\">\n    </picture>\n  </a>\n</p>\n\n---\n\n## What is this?\n\n`claude-bughunter` is a drop-in skill bundle for the [Claude Code skills system](https://docs.claude.com/en/docs/claude-code/skills). Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope.\n\nFour layers stack:\n\n- **Think** — `bb-methodology` + `redteam-mindset`: the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.\n- **Hunt webapps** — 58 `hunt-*` skills curated from 681 disclosed HackerOne reports: per-class detection patterns, payloads, bypass tables, and chain templates.\n- **Hit the perimeter** — enterprise platform chains (M365/Entra, Okta, vCenter, SSL-VPN appliances, SharePoint, cloud IAM): current 2024–2026 CVE chains + post-credential escalation.\n- **Ship it** — `triage-validation` + reporting + `evidence-hygiene`: the 7-Question Gate, VRT-aware severity, OOS rebuttals, PII redaction, and red-team deliverables.\n\nAll triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name.\n\n---\n\n## Quickstart\n\n**Option A — install as a Claude Code plugin (recommended).** From inside Claude Code:\n\n```text\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls\n```\n\nAll 85 skills + 16 commands load namespaced under `claude-bughunter:` and update when you bump the plugin version — no files copied into `~/.claude/`.\n\n**A HackerOne account is optional.** The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\n\n**Option B — copy install (no plugin system / pin to a clone):**\n\n```bash\ngit clone https://github.com/elementalsouls/Claude-BugHunter.git\ncd Claude-BugHunter\n```\n\n```bash\n# macOS / Linux\nbash scripts/install.sh\n\n# Windows (PowerShell)\npwsh ./scripts/install.ps1\n```\n\nBoth copy the skills + commands into `~/.claude/` (macOS/Linux) or `%USERPROFILE%\\.claude\\` (Windows) and wire the `hunt` engagement scaffolder.\n\n**What each install path gives you:**\n\n| Path | 85 skills + 16 slash commands | `cbh` CLI | `hunt` scaffolder |\n|---|---|---|---|\n| **A — plugin** | ✅ namespaced under `claude-bughunter:` | ➕ separate `pipx install` | ❌ clone-only |\n| **B — copy install** | ✅ copied into `~/.claude/` | ✅ from the clone | ✅ fro",
    "gained": 10237,
    "since": "weekly",
    "source": "trending",
-   "score": 61,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 14,
-    "deliver": 7,
-    "fresh": 1,
-    "adj": -6
-   },
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 63,
    "grade": "B",
    "grade_word": "值得研究",
    "form": "Agent技能",
@@ -67,20 +108,20 @@
      "把 README 翻成中文，配一张三步跑通图"
     ],
     [
-     "没有中文界面",
-     "没有中文界面",
-     "把界面文案和按钮全翻成中文，截一套中文版演示图"
-    ],
-    [
      "没有一键部署",
      "没有一键部署",
      "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
     ]
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有中文界面",
-    "没有一键部署"
+    "没有一键部署",
+    "没有在线演示"
    ],
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
@@ -91,10 +132,15 @@
     "buyer_tag": "通用",
     "deliver": "打包成技能文件，配使用教程一起卖",
     "deliver_alt": "做成付费专栏的一章，当引流钩子",
-    "hours": 1,
+    "hours": 2,
     "gap_key_word": "缺中文上手文档"
    },
    "plain": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "一个面向漏洞挖掘与外部红队工作的 Claude Code 技能包：85 个技能、16 个斜杠命令、681 条已披露报告模式，覆盖 24 类核心漏洞，另含企业身份与基础设施相关模块。",
     "plain": "说白了，这是给 AI 装了一套「安全测试老师的教案」：里面有 681 份别人交过的作业（已披露漏洞报告），AI 照着这些套路去查你系统里的窟窿。等于请了个记得所有旧案子的审计员。",
@@ -102,59 +148,28 @@
     "buyer": "有资质的企业安全服务商、需要出具自查报告的公司",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
    "full_name": "obra/superpowers",
    "owner": "obra",
-   "owner_type": "User",
    "name": "superpowers",
-   "desc": "An agentic skills framework & software development methodology that works.",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
    "lang": "Shell",
-   "stars": 332664,
-   "forks": 29813,
-   "watchers": 1209,
-   "open_issues": 389,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills",
-    "subagent-driven-development",
-    "superpowers"
-   ],
-   "created_at": "2025-10-09T19:45:18Z",
-   "pushed_at": "2026-11-28T05:13:56Z",
-   "updated_at": "2026-12-04T15:39:03Z",
-   "size_kb": 8374,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "",
-   "url": "https://github.com/obra/superpowers",
-   "default_branch": "main",
-   "readme": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n## Table of Contents\n\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [Muse](#muse)\n- [The Basic Workflow](#the-basic-workflow)\n- [When Something Goes Wrong](#when-something-goes-wrong)\n- [Community](#community)\n- [What's Inside](#whats-inside)\n- [Philosophy](#philosophy)\n- [Contributing](#contributing)\n- [Updating](#updating)\n- [License](#license)\n- [Visual companion telemetry](#visual-companion-telemetry)\n\n## How it works\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it *doesn't* just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. \n\nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. \n\nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. \n\nNext up, once you say \"go\", it launches a *subagent-driven-development* process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together.\n\nThere's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers.\n\n## Commercial Services\n\nIf you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to drop us a line at sales@primeradiant.com.\n\n## Installation\n\nInstallation differs by harness. If you use more than one, install Superpowers separately for each one.\n\n### Claude Code\n\nSuperpowers is available via the [official Claude plugin marketplace](https://claude.com/plugins/superpowers)\n\n#### Official Marketplace\n\n- Install the plugin from Anthropic's official marketplace:\n\n  ```bash\n  /plugin install superpowers@claude-plugins-official\n  ```\n\n#### Superpowers Marketplace\n\nThe Superpowers marketplace provides Superpowers and some other related plugins for Claude Code.\n\n- Register the marketplace:\n\n  ```bash\n  /plugin marketplace add obra/superpowers-marketplace\n  ```\n\n- Install the plugin from this marketplace:\n\n  ```bash\n  /plugin install superpowers@superpowers-marketplace\n  ```\n\n### Antigravity\n\nInstall Superpowers as a plugin from this repository:\n\n```bash\nagy plugin install https://github.com/obra/superpowers\n```\n\nAntigravity lists each installed skill's description, and the description of\nthe `using-superpowers` skill prompts the model to load that skill at the start\nof a conversation. Reinstall with the same command to update.\n\n### Codex App\n\nSuperpowers is available via the [official Codex plugin marketplace](https://github.com/openai/plugins).\n\n- In the Codex app, click on Plugins in the sidebar.\n- You should see `Superpowers` in the Coding section.\n- Click the `+` next to Superpowers and follow the prompts.\n\n### Codex CLI\n\nSuperpowers is available via t",
+   "stars": 332653,
+   "forks": 29811,
    "gained": 6302,
    "since": "weekly",
    "source": "trending",
-   "score": 57,
-   "detail": {
-    "lic": 25,
-    "easy": 18,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 7,
-    "fresh": 1,
-    "adj": -6
-   },
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 61,
    "grade": "B",
    "grade_word": "值得研究",
    "form": "Agent技能",
@@ -193,7 +208,12 @@
     "hours": 1,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "An agentic skills framework & software development methodology that works.",
+   "plain": "An agentic skills framework &amp; software development methodology that works.",
+   "url": "https://github.com/obra/superpowers",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "一套 agentic skills 框架与软件开发方法论，真的能用。",
     "plain": "说白了，它把「一个老工程师怎么带徒弟」写成了 AI 能读的规矩：先写计划、再写测试、再写代码、最后自查。等于给你的 AI 配了个爱较真的技术主管，不许它上来就乱写。",
@@ -201,62 +221,31 @@
     "buyer": "正在推 AI 编程的中小研发团队的技术负责人",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
    "full_name": "cathrynlavery/diagram-design",
    "owner": "cathrynlavery",
-   "owner_type": "User",
    "name": "diagram-design",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "lang": "HTML",
-   "stars": 79045,
-   "forks": 5537,
-   "watchers": 179,
-   "open_issues": 39,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "codex",
-    "data-visualization",
-    "diagrams",
-    "drawio",
-    "mermaid",
-    "svg"
-   ],
-   "created_at": "2026-04-16T18:01:16Z",
-   "pushed_at": "2026-12-01T23:45:54Z",
-   "updated_at": "2026-12-04T15:47:04Z",
-   "size_kb": 41694,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "https://diagramdesign.dev",
-   "url": "https://github.com/cathrynlavery/diagram-design",
-   "default_branch": "main",
-   "readme": "<div align=\"center\">\n\n<h1>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/hero-dark.webp\">\n    <img alt=\"Diagram Design. Editorial diagrams your designer won't hate.\" src=\"docs/hero/hero-light.webp\">\n  </picture>\n</h1>\n\n**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>54 diagram types. No shadows. No Mermaid slop.**\n\n[![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat-square&color=bf4520)](https://github.com/cathrynlavery/diagram-design/stargazers)\n[![skills.sh installs](https://skills.sh/b/cathrynlavery/diagram-design?style=flat-square)](https://skills.sh/cathrynlavery/diagram-design/diagram-design)\n[![CI](https://img.shields.io/github/actions/workflow/status/cathrynlavery/diagram-design/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)\n[![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcathrynlavery%2Fdiagram-design%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&style=flat-square&color=555555)](CHANGELOG.md)\n[![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)\n\n<a href=\"https://trendshift.io/repositories/26141\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/26141\" alt=\"cathrynlavery/diagram-design on Trendshift\" width=\"250\" height=\"55\"/></a>\n\n**[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.github.io/diagram-design/) · [Changelog](CHANGELOG.md)**\n\n[Install](#install) · [What it makes](#what-it-makes) · [Quickstart](#quickstart) · [Match your brand](#onboarding-make-it-look-like-your-brand) · [Import](#import-from-drawio-mermaid-excalidraw-or-plantuml) · [Export](#export-to-png--svg) · [Contributing](#contributing)\n\n<code>npx skills add cathrynlavery/diagram-design</code>\n\n<br><br>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/demo.gif\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/hero/demo-light.gif\">\n  <img src=\"docs/hero/demo.gif\" alt=\"A prompt typed into an agent session becomes a finished architecture diagram, then a plain first-pass diagram is redrawn with the skill, then the gallery of diagram types\" width=\"900\">\n</picture>\n\n</div>\n\n<br>\n\nAsk your agent in plain words:\n\n- *\"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"*\n- *\"I need a quadrant showing Q2 projects by impact vs effort.\"*\n- *\"Give me a sequence of a bearer call with token refresh on 401.\"*\n- *\"Onboard diagram-design to https://yoursite.com\"* (pulls your palette and fonts so every diagram after this one matches your site)\n\nThe agent picks the type, states its plan, and writes one `.html` file you can open by double-clicking.\n\n---\n\n## Install\n\nWorks with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:\n\n```bash\nnpx skills add cathrynlavery/diagram-design\n```\n\nIn Claude Code, the plugin marketplace gets you updates and the slash commands:\n\n```text\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n```\n\nOfficial builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. [PRIVACY.md](PRIVACY.md) lists what the skill sends over the network.\n\n<details>\n<summary><b>Claude Code</b>: turn on auto-update</summary>\n\nAfter installing, run `/plugin`, open **Marketplaces**, select **diagram-design**, and choose **Enable auto-update**. Claude Code disables auto-update by default for third-party marketplaces; after this toggle, it refreshes the marketplace and installed plugin in the background after startup. Run `/reload-plugins` when prompted, or let the next session loa",
+   "stars": 79029,
+   "forks": 5535,
    "gained": 4878,
    "since": "weekly",
    "source": "trending",
-   "score": 70,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 4,
-    "fresh": 1,
-    "adj": 8
-   },
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 77,
    "grade": "A",
    "grade_word": "改一改能卖",
-   "form": "Agent技能",
+   "form": "web应用",
    "velocity": 696.8571428571429,
    "_gaps": [
     [
@@ -283,16 +272,21 @@
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有效果对比",
+    "gap_key": "没有中文界面",
     "change": "没有中文场景模板：政府申报、专精特新、中文咨询报告要的图，图型对但文案措辞和版式不对",
     "buyer": "咨询顾问、项目申报代理、正在写 BP 的创业者",
     "buyer_tag": "设计",
-    "deliver": "接企业内训，教团队把这套装上",
-    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+    "deliver_alt": "做成在线服务，按月收使用费",
     "hours": 1,
-    "gap_key_word": "缺中文上手文档"
+    "gap_key_word": "缺中文界面"
    },
    "plain": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 与 Pi 的编辑级图表设计：54 种图型，输出自包含的 HTML + SVG，不用阴影，不用 Mermaid 那种糊弄。",
     "plain": "说白了，它给 AI 装了个设计总监：不许画那种圆角框加投影的「PPT 味」流程图，必须一个强调色、1px 细线、所有坐标对齐 4px 网格。等于你要的是一张能直接进报告的图，而不是一张还得返工的草图。",
@@ -300,85 +294,37 @@
     "buyer": "咨询顾问、项目申报代理、正在写 BP 的创业者",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
    "full_name": "zhouxiaoka/autoclip",
    "owner": "zhouxiaoka",
-   "owner_type": "User",
    "name": "autoclip",
-   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "lang": "Python",
-   "stars": 21984,
+   "stars": 21974,
    "forks": 3064,
-   "watchers": 62,
-   "open_issues": 33,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "ai-agent",
-    "ai-video-editor",
-    "claude-code",
-    "content-repurposing",
-    "desktop-app",
-    "douyin",
-    "instagram-reels",
-    "local-first",
-    "mcp",
-    "mcp-server",
-    "open-source",
-    "opusclip-alternative",
-    "podcast",
-    "subtitles",
-    "tiktok",
-    "video-clipping",
-    "video-editing-software",
-    "whisper",
-    "xiaohongshu",
-    "youtube-shorts"
-   ],
-   "created_at": "2025-07-08T04:51:15Z",
-   "pushed_at": "2026-12-04T14:17:30Z",
-   "updated_at": "2026-12-04T15:42:11Z",
-   "size_kb": 116039,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://autoclip.tv/",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "default_branch": "main",
-   "readme": "<!-- mcp-name: io.github.zhouxiaoka/autoclip-mcp -->\n\n<div align=\"center\">\n\n<img src=\"src-tauri/icons/128x128.png\" alt=\"AutoClip\" width=\"76\" height=\"76\">\n\n# AutoClip\n\n### Turn any video, link, or live stream into ready-to-post clips.\n\n**The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall.\n\n<br>\n\n<p>\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases/latest\"><img src=\"https://img.shields.io/github/v/release/zhouxiaoka/autoclip?style=flat-square&color=4F46E5\" alt=\"GitHub release\" height=\"20\"></a>&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/stargazers\"><img src=\"https://img.shields.io/github/stars/zhouxiaoka/autoclip?style=flat-square&color=FFD700&logo=github&logoColor=white&label=Stars\" alt=\"GitHub stars\" height=\"20\"></a>&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases\"><img src=\"https://img.shields.io/github/downloads/zhouxiaoka/autoclip/total?style=flat-square&color=10B981\" alt=\"Downloads\" height=\"20\"></a>&nbsp;\n  <img src=\"https://img.shields.io/badge/Languages-20-0EA5E9?style=flat-square\" alt=\"20 Languages\" height=\"20\">&nbsp;\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue?style=flat-square\" alt=\"License: MIT\" height=\"20\"></a>\n</p>\n\n<br>\n\n<!-- hero-cta:start -->\n<p>\n  <a href=\"https://autoclip.tv/en/\"><img src=\"docs/images/download-button.svg\" alt=\"Download AutoClip\" width=\"248\" height=\"55\"></a>&nbsp;&nbsp;\n  <a href=\"https://trendshift.io/repositories/25801\"><img src=\"https://trendshift.io/api/badge/repositories/25801\" alt=\"AutoClip — GitHub Trending\" width=\"250\" height=\"55\"></a>\n</p>\n<!-- hero-cta:end -->\n\n<br>\n\n<p>\n  <a href=\"https://autoclip.tv/en/\"><strong>Website</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://docs.autoclip.tv\"><strong>Docs</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://autoclip.tv/en/features/style-cloner/\"><strong>AI Style Cloner (New)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://autoclip.tv/en/templates/\"><strong>Template Gallery (36)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases/latest\"><strong>Download</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://autoclip.tv/en/features/game-streams/\"><strong>Live Replays (v1.6)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://autoclip.tv/en/cases/\"><strong>Showcase</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"#quick-start\"><strong>Quick Start</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"#documentation\"><strong>Docs</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/issues/new/choose\"><strong>Issues</strong></a>\n</p>\n\n<p>\n  <strong>English</strong> · <a href=\"docs/i18n/README-ZH.md\">简体中文</a> · <a href=\"docs/i18n/README-ZH-TW.md\">繁體中文</a> · <a href=\"docs/i18n/README-JA.md\">日本語</a> · <a href=\"docs/i18n/README-KO.md\">한국어</a> · <a href=\"docs/i18n/README-ES.md\">Español</a> · <a href=\"docs/i18n/README-PT.md\">Português</a> · <a href=\"docs/i18n/README-RU.md\">Русский</a> · <a href=\"docs/i18n/README-FR.md\">Français</a> · <a href=\"docs/i18n/README-ID.md\">Bahasa Indonesia</a> · <a href=\"docs/i18n/README-TR.md\">Türkçe</a> · <a href=\"docs/i18n/README-VI.md\">Tiếng Việt</a> · <a href=\"docs/i18n/README-DE.md\">Deutsch</a> · <a href=\"docs/i18n/README-IT.md\">Italiano</a> · <a href=\"docs/i18n/README-PL.md\">Polski</a> · <a href=\"docs/i18n/README-TH.md\">ไทย</a> · <a href=\"docs/i18n/README-NL.md\">Nederlands</a> · <a href=\"docs/i18n/README-UK.md\">Українська</a> · <a href=\"docs/i18n/README-HI.md\">हिन्दी</a> · <a href=\"docs/i18n/README-AR.md\">العربية</a>\n</p>\n\n<br>\n\n<p>\n  ⭐ <em>Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful!</em>\n</p>\n\n<!-- top-sponsors:start -->\n<table width=\"100%\">\n  <tr>\n    <td align=\"center\">\n      <a href=\"mailto:christine_zhouye@",
    "gained": 4778,
    "since": "weekly",
    "source": "trending",
-   "score": 78,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 8,
-    "demand": 14,
-    "deliver": 2,
-    "fresh": 1,
-    "adj": 8
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "web应用",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 85,
+   "grade": "S",
+   "grade_word": "今晚就能动手",
+   "form": "引擎库",
    "velocity": 682.5714285714286,
    "_gaps": [
     [
      "没有中文上手文档",
      "没有中文上手文档",
      "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有中文界面",
-     "没有中文界面",
-     "把界面文案和按钮全翻成中文，截一套中文版演示图"
     ],
     [
      "没有一键部署",
@@ -388,22 +334,26 @@
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有中文界面",
     "没有一键部署"
    ],
    "risk": "",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有中文界面",
+    "gap_key": "只有代码没有界面",
     "change": "它已经能出片，差的是「选题口味」：哪 10 个片段真的能爆，需要人按账号定位再筛一遍",
     "buyer": "做知识付费的博主、中小主播、播客主",
     "buyer_tag": "视频",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "做成在线服务，按月收使用费",
-    "hours": 3,
-    "gap_key_word": "缺中文界面"
+    "deliver": "接单代跑：客户给需求，你出结果",
+    "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
    },
-   "plain": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "plain": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 切片与 MCP server，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "plain": "说白了，这是一台「长视频拆解机」：把两小时的访谈丢进去，它自己找出十个最有点的片段，切好、配上字幕、做好封面，还能照着你给的爆款样式仿一套模板。等于雇了个不睡觉的剪辑助理，一小时干完以前三天的活。",
@@ -411,73 +361,30 @@
     "buyer": "做知识付费的博主、中小主播、播客主",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
    "full_name": "mvanhorn/last30days-skill",
    "owner": "mvanhorn",
-   "owner_type": "User",
    "name": "last30days-skill",
-   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
    "lang": "Python",
-   "stars": 80568,
+   "stars": 80558,
    "forks": 7474,
-   "watchers": 244,
-   "open_issues": 41,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "agent-skills",
-    "artificial-intelligence",
-    "automation",
-    "bot",
-    "command-line",
-    "data-science",
-    "dsh",
-    "dsh-plugin",
-    "golang",
-    "instagram",
-    "llms",
-    "nlp",
-    "osint",
-    "polymarket",
-    "python3",
-    "reddit",
-    "terminal",
-    "tiktok",
-    "twitter",
-    "youtube"
-   ],
-   "created_at": "2026-01-23T20:37:37Z",
-   "pushed_at": "2026-12-04T06:29:53Z",
-   "updated_at": "2026-12-04T15:40:48Z",
-   "size_kb": 60083,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "default_branch": "main",
-   "readme": "# /last30days\n\nEnglish | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md)\n\n<p align=\"center\">\n  <img src=\"media/pr-assets/last30days-ad.gif\" width=\"720\" alt=\"last30days - the #1 agentic social search engine that searches people, not editors\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/mvanhorn/last30days-skill\">\n    <img src=\"https://img.shields.io/badge/%231-Repository%20Of%20The%20Day-6f42c1?style=for-the-badge&logo=github&label=GITHUB%20TRENDING\" alt=\"GitHub Trending #1 Repository Of The Day\" />\n  </a>\n  <br/>\n  <a href=\"https://trendshift.io/repositories/21997\" target=\"_blank\">\n    <img src=\"https://trendshift.io/api/badge/repositories/21997\" alt=\"mvanhorn/last30days-skill | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/>\n  </a>\n  <br/>\n  <a href=\"https://github.com/mvanhorn/last30days-skill/actions/workflows/validate.yml\">\n    <img src=\"https://github.com/mvanhorn/last30days-skill/actions/workflows/validate.yml/badge.svg\" alt=\"Validate status\" />\n  </a>\n</p>\n\n**The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**\n\nThis README tracks the current v4 pipeline. The runtime skill spec lives in [skills/last30days/SKILL.md](skills/last30days/SKILL.md), which is the source of truth for the latest command and setup behavior.\n\n**Claude Code (recommended — auto-updates via marketplace):**\n```\n/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days\n```\n\n**Codex, Cursor, Copilot, Gemini CLI, or any of 50+ [Agent Skills](https://agentskills.io) hosts:**\n```\nnpx skills add mvanhorn/last30days-skill -g\n```\n(`-g` installs globally for your user, available across all projects. Drop it to scope per-project.)\n\nMore install options (claude.ai web, OpenClaw, manual) in the [Install](#install) section below.\n\nZero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.\n\n---\n\nReddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores it by what real people actually engage with, and an AI agent judge synthesizes it into one brief.\n\nGoogle aggregates editors. /last30days searches people.\n\nYou can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. ChatGPT has a deal with Reddit but can't search X or TikTok. Gemini has YouTube but not Reddit. Claude has none of them natively. Each platform is a walled garden with its own API, its own tokens, its own auth. But you can bring your own keys and browser sessions, and suddenly an AI agent can search all of them at once, score them against each other, and tell you what actually matters.\n\nThat's the unlock. Not one better search engine. A dozen disconnected platforms, bridged by an agent.\n\n```\n/last30days Peter Steinberger\n```\n\nYou have a meeting tomorrow. You Google them. You get their LinkedIn from 2023. /last30days gives you what they're actually doing this month: joined OpenAI to work on Codex, fighting Anthropic's ban on third-party agents, shipping 23 PRs at 85% merge rate, building \"LobsterOS\" for cross-device agent control, and r/ClaudeCode hit 569 upvotes debating whether he's a hero or \"insufferable.\" Scattered across X posts, Reddit threads, YouTube transcripts, and GitHub commits. None of it was on Google.\n\n## Why this exists\n\nI built it to keep up in AI. Everyt",
    "gained": 4623,
    "since": "weekly",
    "source": "trending",
-   "score": 62,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 4,
-    "fresh": 1,
-    "adj": 0
-   },
-   "grade": "B",
-   "grade_word": "值得研究",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 69,
+   "grade": "A",
+   "grade_word": "改一改能卖",
    "form": "Agent技能",
    "velocity": 660.4285714285714,
    "_gaps": [
@@ -499,16 +406,21 @@
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "场景全是国外的",
+    "gap_key": "没有效果对比",
     "change": "以英文源为主，中文语境（小红书、微博、知乎）完全没覆盖，国内访问 Reddit / X 还要解决网络",
     "buyer": "投资机构分析师、出海卖家、做行业内容的自媒体",
     "buyer_tag": "通用",
-    "deliver": "做成定制版：按客户业务流程改一遍，单独报价",
+    "deliver": "接企业内训，教团队把这套装上",
     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
-    "hours": 4,
+    "hours": 2,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "第一名 agentic 社交搜索引擎。一个 AI agent skill，跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源，研究任意话题的「过去 30 天」。",
     "plain": "说白了，它是「过去一个月的全网嘴替」：你给一个人名或一家公司，它把这 30 天里 Reddit 的抱怨、X 的爆料、YouTube 的测评、招聘页的暗示全捞出来，写成一份带出处的简报。等于雇了个不睡觉的行业情报员。",
@@ -516,50 +428,101 @@
     "buyer": "投资机构分析师、出海卖家、做行业内容的自媒体",
     "_auto": false,
     "_src": "llm"
+   }
+  },
+  {
+   "full_name": "p-e-w/heretic",
+   "owner": "p-e-w",
+   "name": "heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": 45416,
+   "forks": 8511,
+   "gained": 2043,
+   "since": "weekly",
+   "source": "trending",
+   "license": "AGPL-3.0",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 50,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 291.85714285714283,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有现成案例",
+    "change": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
+    "buyer": "无。不建议作为商业交付对象",
+    "buyer_tag": "通用",
+    "deliver": "做成中文教程 + 成品包，走知识付费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
    },
+   "plain": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "url": "https://github.com/p-e-w/heretic",
    "_bucket": "",
    "seen_times": 1,
    "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "免训练的语言模型改造：去除审查、压制 slop、减少谄媚等等。",
+    "plain": "说白了，它是给模型做「性格手术」的工具，不用重新训练，直接改权重让它不那么爱说教、不那么油。等于给一个过度礼貌的客服换了个直脾气的脑子。",
+    "gap": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
+    "buyer": "无。不建议作为商业交付对象",
+    "_auto": false,
+    "_src": "llm"
+   }
   },
   {
    "full_name": "mattpocock/skills",
    "owner": "mattpocock",
-   "owner_type": "User",
    "name": "skills",
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": 339174,
-   "forks": 28626,
-   "watchers": 1716,
-   "open_issues": 251,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-02-03T11:15:53Z",
-   "pushed_at": "2026-12-04T15:41:11Z",
-   "updated_at": "2026-12-04T15:46:44Z",
-   "size_kb": 2582,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://aihero.dev/skills",
-   "url": "https://github.com/mattpocock/skills",
-   "default_branch": "main",
-   "readme": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\n[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)\n\n## Installation (30-second setup)\n\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n### 1. Get the skills\n\n<details>\n<summary><strong>Claude Code</strong></summary>\n\n```bash\nclaude plugin install mattpocock-skills@claude-plugins-official\n```\n\nUpdates itself by default.\n\n</details>\n\n<details>\n<summary><strong>Codex</strong></summary>\n\n```bash\ncodex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock\n```\n\nUpdates itself at startup.\n\n</details>\n\n<details>\n<summary><strong>GitHub Copilot</strong> (CLI and VS Code)</summary>\n\n```bash\ncopilot plugin marketplace add mattpocock/skills\ncopilot plugin install mattpocock-skills@mattpocock\n```\n\nThen, once, add to `~/.copilot/settings.json`:\n\n```json\n{\n  \"extraKnownMarketplaces\": {\n    \"mattpocock\": { \"source\": { \"source\": \"github\", \"repo\": \"mattpocock/skills\" }, \"autoUpdate\": true }\n  }\n}\n```\n\nIn VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/mattpocock/skills`. It updates daily.\n\n</details>\n\n<details>\n<summary><strong>Gemini CLI</strong> (manual updates)</summary>\n\n```bash\ngemini skills install https://github.com/mattpocock/skills.git --path skills/engineering\ngemini skills install https://github.com/mattpocock/skills.git --path skills/productivity\n```\n\nRe-run both commands to update.\n\n</details>\n\n<details>\n<summary><strong>Any other agent, or editable files</strong> (manual updates)</summary>\n\n```bash\nnpx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose\n```\n\nWhen the installer asks which skills to take, include `setup-matt-pocock-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.\n\n</details>\n\n### 2. Run `/setup-matt-pocock-skills`\n\nIn your agent, run it once per repo. It will:\n\n- Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)\n- Ask you what labels you apply to tickets when you triage them (`/triage` uses labels)\n- Ask you where you want to save any docs we create\n\n### 3. Bam - you're ready to go.\n\n## Why These Skills Exist\n\nI built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents.\n\n### #1: The Agent Didn't Do What I Want\n\n> \"No-one knows exactly what they want\"\n>\n> David Thomas & Andrew Hunt, [The Pragmatic Programmer](https://www.amazon.co.uk/Pragmatic-Programmer-Anniversary-Journey-Mastery/dp/B0833F1T3V)\n\n",
+   "stars": 339138,
+   "forks": 28619,
    "gained": 743,
    "since": "daily",
    "source": "trending",
-   "score": 70,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 14,
-    "deliver": 10,
-    "fresh": 1,
-    "adj": 0
-   },
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 67,
    "grade": "A",
    "grade_word": "改一改能卖",
    "form": "Agent技能",
@@ -574,25 +537,36 @@
      "没有一键部署",
      "没有一键部署",
      "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
     ]
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有一键部署"
+    "没有一键部署",
+    "没有在线演示"
    ],
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "不知道装到哪",
+    "gap_key": "场景全是国外的",
     "change": "面向英文 TypeScript 生态，中文教学场景零覆盖，而且内容本身全免费",
     "buyer": "学 TypeScript 的前端、想系统化 AI 编程的工程师",
     "buyer_tag": "通用",
-    "deliver": "打包成技能文件，配使用教程一起卖",
+    "deliver": "做成定制版：按客户业务流程改一遍，单独报价",
     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
     "hours": 1,
     "gap_key_word": "缺中文上手文档"
    },
    "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+   "url": "https://github.com/mattpocock/skills",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "给真正的工程师用的 skills，直接来自我的 .agents 目录。",
     "plain": "说白了，一个 TypeScript 圈的名师把自己带徒弟用的「小抄」公开了：每个 skill 就是一段「遇到这类问题就这么干」的指令。等于把名师的备课笔记摊在桌上，谁都能抄。",
@@ -600,50 +574,28 @@
     "buyer": "学 TypeScript 的前端、想系统化 AI 编程的工程师",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
    "full_name": "andrewyng/openworker",
    "owner": "andrewyng",
-   "owner_type": "User",
    "name": "openworker",
    "desc": "",
    "lang": "Python",
-   "stars": 20263,
-   "forks": 2914,
-   "watchers": 137,
-   "open_issues": 458,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-07-20T01:52:32Z",
-   "pushed_at": "2026-12-04T06:07:15Z",
-   "updated_at": "2026-12-04T15:47:51Z",
-   "size_kb": 49828,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "http://openworker.com",
-   "url": "https://github.com/andrewyng/openworker",
-   "default_branch": "main",
-   "readme": "<h1 align=\"center\">OpenWorker</h1>\n\n<p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>\n\n<p align=\"center\"><strong><a href=\"https://openworker.com\">openworker.com</a></strong> · <a href=\"#use-the-openworker-desktop-app\">Desktop App</a> · <a href=\"#build-agentic-apps-using-openworker-harness-sdk\">Harness SDK</a> · <a href=\"https://github.com/andrewyng/openworker/issues\">Issues</a></p>\n\n<p align=\"center\"><a href=\"https://trendshift.io/repositories/91434?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-91434\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/91434/daily\" alt=\"andrewyng%2Fopenworker | Trendshift\" width=\"250\" height=\"55\"/></a></p>\n\nUse the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.\n\n> This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the [**OpenWorker Harness SDK README**](harness/README.md).\n\n## Use the OpenWorker Desktop App\n\nAn AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request.\n\nIt runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an [NVIDIA OpenShell](docs/openshell.md) sandbox. See [Governed by design](#governed-by-design) for its approval and safety controls.\n\n[![How the OpenWorker Desktop App works](docs/assets/how-it-works.png)](https://openworker.com)\n\n<a id=\"download\"></a>\n\n[⬇ macOS (Apple Silicon)](https://download.openworker.com/mac)\n<sub>macOS 12+ · signed & notarized · auto-updates</sub>\n\n[⬇ Windows 10/11 (x64)](https://download.openworker.com/windows)\n<sub>builds are not yet code-signed, so SmartScreen will warn; signing is in progress</sub>\n\nOpen the app, add a model key (or point it at Ollama), and ask for something real.\n\nThe OpenWorker Desktop App is in open beta and supports automatic updates. [Issues](https://github.com/andrewyng/openworker/issues) welcome as we polish rough edges.\n\n<a id=\"build-with-the-openworker-harness-sdk\"></a>\n\n## Build agentic apps using OpenWorker Harness SDK\n\nBring agentic capabilities to your own desktop app, web app or local utility. Build the product experience while OpenWorker handles the agent loop, tool calls, approvals, streaming and durable sessions.\n\nUse the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, teams, OpenShell sandboxing and observability as your application grows.\n\n```sh\nnpm install @openworkerai/harness-sdk\n```\n\n[**Explore the Harness SDK →**](harness/README.md) ·\n[Desktop guide](docs/harness/guides/desktop.md) ·\n[Web guide](docs/harness/guides/server.md) ·\n[Build with your coding agent](skills/README.md)\n\nThe rest of this README focuses on the OpenWorker Desktop App. For SDK documentation, continue with the [Harness SDK README](harness/README.md).\n\n<a id=\"use-cases\"></a>\n<a id=\"desktop-app-use-cases\"></a>\n<a id=\"what-it-can-do\"></a>\n\n## What you can do with the Desktop App\n\n| Your work | How OpenWorker helps |\n|---|---|\n| **Research and create** | Turn notes, files and research into briefs, documents, spreadsheets and reports. |\n| **Review security risks** | Scan code and dependencies, review cloud configuration, and investigate incidents. Proposed code fixes are re-scanned and reviewed before approval. |\n| **Work across your tools** | Bring together GitHub, Slack, email, calendars and other connected apps. Add tools through MCP. |\n| **Delegate from Slack** | Mention `@OpenWorker`; the task runs on your desktop and the reply returns to the thread.",
+   "stars": 20244,
+   "forks": 2912,
    "gained": 291,
    "since": "daily",
    "source": "trending",
-   "score": 72,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 4,
-    "fresh": 3,
-    "adj": 0
-   },
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 69,
    "grade": "A",
    "grade_word": "改一改能卖",
    "form": "web应用",
@@ -658,11 +610,17 @@
      "没有一键部署",
      "没有一键部署",
      "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
     ]
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有一键部署"
+    "没有一键部署",
+    "没有在线演示"
    ],
    "risk": "",
    "suspect": "",
@@ -674,9 +632,14 @@
     "deliver": "做成在线服务，按月收使用费",
     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
     "hours": 2,
-    "gap_key_word": "缺中文上手文档"
+    "gap_key_word": "缺在线演示"
    },
    "plain": "作者没写简介，得打开仓库才知道是什么",
+   "url": "https://github.com/andrewyng/openworker",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
    "analy": {
     "zh": "一个给日常工作的桌面应用，也是一套给你的 AI 想法供能的 Harness SDK。",
     "plain": "说白了，它是「装在自己电脑上的 AI 同事」：能读你的文件、开你的工具、跑你的命令，但每个敏感动作都要你点头。等于请了个能干但守规矩的助理，数据一步都不出你的机器。",
@@ -684,292 +647,32 @@
     "buyer": "有数据合规顾虑的中小企业老板",
     "_auto": false,
     "_src": "llm"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   }
   },
   {
-   "full_name": "ravindu644/Droidspaces-OSS",
-   "owner": "ravindu644",
-   "owner_type": "User",
-   "name": "Droidspaces-OSS",
-   "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-   "lang": "Kotlin",
-   "stars": 2958,
-   "forks": 319,
-   "watchers": 16,
-   "open_issues": 5,
-   "license": "GPL-3.0",
-   "license_name": "GNU General Public License v3.0",
-   "topics": [
-    "android",
-    "containerization",
-    "docker",
-    "droidspaces",
-    "kernelsu",
-    "lxc",
-    "namespaces",
-    "rooting"
-   ],
-   "created_at": "2026-02-18T13:42:14Z",
-   "pushed_at": "2026-12-04T09:21:24Z",
-   "updated_at": "2026-12-04T15:47:19Z",
-   "size_kb": 31444,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://www.droidspaces.org",
-   "url": "https://github.com/ravindu644/Droidspaces-OSS",
-   "default_branch": "main",
-   "readme": "English | [简体中文](./Documentation/zh-CN/README.md)\n\n<img src=\"Documentation/resources/readme/hero.png\" alt=\"Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.\" width=\"100%\">\n\n[![Latest release](https://img.shields.io/github/v/release/ravindu644/Droidspaces-OSS?label=Release&style=for-the-badge)](https://github.com/ravindu644/Droidspaces-OSS/releases/latest)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](./LICENSE)\n[![Website](https://img.shields.io/badge/Website-droidspaces.org-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.droidspaces.org)\n[![Telegram channel](https://img.shields.io/badge/Telegram-Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Droidspaces)\n\n# Droidspaces\n\nDroidspaces runs full Linux distributions as containers on a rooted Android phone or a Linux PC. Each container boots its own init system, whether systemd, OpenRC or any other, on the host's kernel.\n\n**There is no emulation and no virtual machine**, so programs run at native speed. One static binary of about 450 KB does all of it, and the Android app drives that binary so you never need a terminal to get started.\n\n- **A real Linux system, not a chroot, not PRoot, not a virtual machine.** Ubuntu, Debian, Fedora, Arch, Alpine, NixOS, OpenWrt and more boot with their own init as PID 1. Services, timers, `reboot` from inside the container, all of it works.\n- **Networking that works out of the box.** NAT mode gives every container its own address and internet, with no setup. Gateway mode routes containers through a router container such as OpenWrt, and macvlan puts one straight on your wired LAN.\n- **A desktop on your phone.** Anland or Termux:X11 for the display, VirGL or Qualcomm's Turnip for the GPU, and PulseAudio for sound. The display, VirGL and sound servers start with the container.\n- **Containers inside containers.** Docker and Podman run inside a container, and **Allow Sandboxing** lets rootless Docker and Podman, Flatpak and bwrap build their own sandboxes too.\n- **Hardware when you want it.** One toggle gives a container the real `/dev`: GPU, USB and block devices. The same binary runs on Linux for x86_64, aarch64, armhf, x86 and riscv64.\n- **Containers that stay up.** On Android a container can start at boot, before you unlock the phone, and keeps running whether the app is open, closed or uninstalled.\n\n## Requirements\n\n**Android**\n\n- A rooted device. **KernelSU is recommended**. Magisk and APatch work too.\n- A kernel built with the options Droidspaces needs. Most stock kernels lack them. See the [kernel configuration guide](Documentation/Kernel-Configuration.md), or pick a phone from the [community-supported devices](Documentation/community-supported-devices.md) list, which links to ready-made kernels.\n- Kernel 3.10 or newer. For distributions with a current systemd, see [which kernel version to aim for](Documentation/Kernel-Configuration.md#which-kernel-version-to-aim-for).\n\n**Linux**\n\n- Kernel 3.10 or newer and root. Any current desktop distribution has everything else. Run `sudo droidspaces check` to confirm.\n\n## Get started\n\n**Android**\n\n1. Install the APK from the [latest release](https://github.com/ravindu644/Droidspaces-OSS/releases/latest), grant root, open it, and let it install the backend. Reboot when it asks.\n2. Open the **Containers** tab, tap **+**, then **Repository**. Pick a distribution, tap **Download**, then **Install**, and walk through the setup.\n3. Tap **Start**. Open the **Panel** tab and tap **Terminal** to get a shell.\n\nThe [Android installation guide](Documentation/Installation-Android.md) covers each step in detail.\n\n**Linux**\n\nThe [Linux installation guide](Documentation/Installation-Linux.md) shows how to install Droidspaces, where to get a rootfs and how to put it in an image file.\n\n## Screenshots\n\n<table>\n  <tr>\n    <td width=\"33%\" align=\"center\">",
-   "gained": 134,
+   "full_name": "TauricResearch/TradingAgents",
+   "owner": "TauricResearch",
+   "name": "TradingAgents",
+   "desc": "TradingAgents: Towards Agentic Finance Research",
+   "lang": "TypeScript",
+   "stars": 124837,
+   "forks": 23857,
+   "gained": 212,
    "since": "daily",
    "source": "trending",
-   "score": 26,
-   "detail": {
-    "lic": 5,
-    "easy": 20,
-    "zh": 0,
-    "demand": 14,
-    "deliver": 4,
-    "fresh": 1,
-    "adj": -18
-   },
-   "grade": "C",
-   "grade_word": "只看不碰",
-   "form": "引擎库",
-   "velocity": 134.0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档"
-   ],
-   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有中文上手文档",
-    "change": "把 README 翻成中文，配一张「三步跑通」流程图",
-    "buyer": "要用这套能力但搞不定环境的人",
-    "buyer_tag": "通用",
-    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
-    "deliver_alt": "接单代跑：客户给需求，你出结果",
-    "hours": 5,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-   "analy": {
-    "en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-    "zh": "面向Android 与 Linux的轻量, LXC-like 容器运行 time。运行 full Linux distributions 原生 ly，不带性能 penalty。",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向Android 与 Linux的轻量, LXC-like 容器运行 time。运行 full Linux distributions 原生 ly，不带性能 penalty。",
-    "usage": [
-     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
-     "包一层网页界面，做成给非技术人用的成品",
-     "集成进自己的项目，跳过从零写这一段"
-    ],
-    "how": [
-     "按 README 装依赖（这一步最容易卡住）",
-     "跑一个作者给的示例，确认能出结果",
-     "把自己的数据/需求换成示例里的输入"
-    ],
-    "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
-    "buyer": "要用这套能力但搞不定环境的人",
-    "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
-    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
-  },
-  {
-   "full_name": "ersinkoc/phonebox",
-   "owner": "ersinkoc",
-   "owner_type": "User",
-   "name": "phonebox",
-   "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "lang": "JavaScript",
-   "stars": 11818,
-   "forks": 1178,
-   "watchers": 44,
-   "open_issues": 12,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "android",
-    "claude-code",
-    "codex",
-    "dashboard",
-    "desk-panel",
-    "dotnet",
-    "home-assistant",
-    "linux",
-    "macos",
-    "old-phone",
-    "smart-stack",
-    "stream-deck",
-    "system-monitor",
-    "tailscale",
-    "webhooks",
-    "widgets",
-    "windows"
-   ],
-   "created_at": "2026-11-07T16:45:16Z",
-   "pushed_at": "2026-12-04T15:46:57Z",
-   "updated_at": "2026-12-04T15:46:33Z",
-   "size_kb": 44928,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "https://ersinkoc.github.io/phonebox/",
-   "url": "https://github.com/ersinkoc/phonebox",
-   "default_branch": "main",
-   "readme": "<p align=\"center\"><img src=\"agent/PhoneBox.Agent/phonebox.ico\" width=\"72\" alt=\"PhoneBox icon\"></p>\n\n<h1 align=\"center\">PhoneBox</h1>\n\n<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"docs/README.tr.md\">Türkçe</a> ·\n  <a href=\"docs/README.de.md\">Deutsch</a> ·\n  <a href=\"docs/README.fr.md\">Français</a> ·\n  <a href=\"docs/README.es.md\">Español</a> ·\n  <a href=\"docs/README.it.md\">Italiano</a> ·\n  <a href=\"docs/README.pt.md\">Português</a> ·\n  <a href=\"docs/README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"docs/README.ro.md\">Română</a> ·\n  <a href=\"docs/README.nl.md\">Nederlands</a> ·\n  <a href=\"docs/README.pl.md\">Polski</a> ·\n  <a href=\"docs/README.ru.md\">Русский</a> ·\n  <a href=\"docs/README.el.md\">Ελληνικά</a> ·\n  <a href=\"docs/README.vi.md\">Tiếng Việt</a> ·\n  <a href=\"docs/README.zh.md\">中文 (简体)</a> ·\n  <a href=\"docs/README.ja.md\">日本語</a> ·\n  <a href=\"docs/README.ko.md\">한국어</a> ·\n  <a href=\"docs/README.id.md\">Bahasa Indonesia</a> ·\n  <a href=\"docs/README.th.md\">ไทย</a> ·\n  <a href=\"docs/README.uk.md\">Українська</a> ·\n  <a href=\"docs/README.hi.md\">हिन्दी</a> ·\n  <a href=\"docs/README.cs.md\">Čeština</a> ·\n  <a href=\"docs/README.ar.md\">العربية</a> ·\n  <a href=\"docs/README.zh-Hant.md\">中文（繁體）</a>\n</p>\n\n<p align=\"center\"><b>Turn an old Android phone into a desk panel for your computer.</b><br>\nPC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.<br>\nWindows, Linux and macOS. No root, PhoneBox account or cloud service required.</p>\n\n<p align=\"center\">\n  <a href=\"https://ersinkoc.github.io/phonebox/\"><b>Try the live demo</b></a> ·\n  <a href=\"https://github.com/ersinkoc/phonebox/releases/latest\"><b>Download</b></a> ·\n  <a href=\"#quick-start\"><b>Quick start</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/ersinkoc/phonebox/actions/workflows/build.yml\"><img src=\"https://github.com/ersinkoc/phonebox/actions/workflows/build.yml/badge.svg\" alt=\"Build status\"></a>\n  <a href=\"https://github.com/ersinkoc/phonebox/releases/latest\"><img src=\"https://img.shields.io/github/v/release/ersinkoc/phonebox?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-.NET%2010-512bd4\" alt=\"Windows, Linux, macOS; .NET 10\">\n  <img src=\"https://img.shields.io/badge/Android-5%2B-3ddc84\" alt=\"Android 5+\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"MIT license\"></a>\n</p>\n\n<p align=\"center\"><img src=\"docs/hero-0.6.png\" width=\"900\" alt=\"PhoneBox on three phones showing automation, home and planner pages\"><br>\n<sub>Example layouts with demo data.</sub></p>\n\nPhoneBox pairs a full-screen **Android app** with a small **desktop agent**. Build your panel in a browser-based\nvisual editor: **150 widgets**, **31 templates**, multiple pages and a live preview. Connect several phones with\ntheir own layouts, or switch one phone between paired computers.\n\n## What you can do\n\n| Use it for | What appears on the phone |\n|---|---|\n| **PC monitoring** | CPU, GPU, RAM, disks, network and ping; charts, GPU details and process controls |\n| **AI coding** | Claude, Codex, Grok and Antigravity quotas, reset times and burn-rate forecasts; local Claude Code, Codex, OpenCode and Cursor sessions (native and inside WSL), plus Grok, Antigravity, Pi, Gentle Shell and WorkBuddy sessions; GitHub reviews and CI status; a local LLM router (llama-swap) |\n| **Touch controls** | App and URL shortcuts, key combinations and macros; application audio, microphone, media, OBS and system controls through [Control Deck](docs/CONTROL-DECK.md) |\n| **Everyday use** | Now Playing, internet radio, clocks, weather, calendars, Slack mentions, prayer times, notes, checklists, pomodoro and timers |\n| **Automation** | Webhook values and notifications, MQTT, Home Assistant controls and dashboards, and rules that react to activity on the computer |\n\nTap an AI session for its model, timing and token details. Opt in to Codex, Claude Code, OpenCode, Cursor, Pi, Gentle\nShell or WorkBuddy per",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 79,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 4,
-    "fresh": 10,
-    "adj": 8
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "模板主题",
-   "velocity": 454.53846153846155,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "只是通用模板",
-    "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
-    "buyer": "要做数据但不会写代码的人",
-    "buyer_tag": "数据",
-    "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
-    "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
-    "hours": 2,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "analy": {
-    "en": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-    "zh": "old Android phone 变成可自定义 desk panel 与 touch control deck 面向 Windows, Linux 与 macOS. 124 小组件与 30 模板面向系统 stats, AI coding, 媒体与自动化, 在 13 languages. USB 或 paired Wi-Fi. 无云端 required",
-    "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：old Android phone 变成可自定义 desk panel 与 touch control deck 面向 Windows, Linux 与 macOS. 124 小组件与 30 模板面向系统 stats, AI coding, 媒体与自动化, 在 13 languages. USB 或 paired Wi-Fi. 无云端 required",
-    "usage": [
-     "把手工统计的活换成一次配置、长期自动跑",
-     "换成自己的内容直接发布，不用等设计",
-     "按行业改造成多套，一套一个价"
-    ],
-    "how": [
-     "下载模板",
-     "把文字和图片换成自己的",
-     "按平台要求的尺寸导出"
-    ],
-    "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
-    "buyer": "要做数据但不会写代码的人",
-    "why": "要做数据但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
-    "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
-  },
-  {
-   "full_name": "erkamyaman/rust-anything",
-   "owner": "erkamyaman",
-   "owner_type": "User",
-   "name": "rust-anything",
-   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "lang": "Rust",
-   "stars": 13694,
-   "forks": 1152,
-   "watchers": 41,
-   "open_issues": 82,
    "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "cli",
-    "code-migration",
-    "codex",
-    "ffi",
-    "golang",
-    "java",
-    "javascript",
-    "mcp",
-    "migration",
-    "napi",
-    "performance",
-    "porting",
-    "pyo3",
-    "python",
-    "rewrite",
-    "ruby",
-    "rust",
-    "typescript"
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
    ],
-   "created_at": "2026-11-16T12:10:36Z",
-   "pushed_at": "2026-12-04T15:25:34Z",
-   "updated_at": "2026-12-04T15:47:36Z",
-   "size_kb": 51460,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": true,
-   "homepage": "https://rustanything.ai",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <a href=\"https://rustanything.ai/\">\n    <img src=\"docs/assets/logo.png\" width=\"140\" height=\"140\" alt=\"The Rust Anything crab\">\n  </a>\n</p>\n\n<h1 align=\"center\">Rust Anything</h1>\n\n<p align=\"center\">\n<a href=\"https://crates.io/crates/rust-anything\"><img src=\"https://img.shields.io/crates/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=crates.io\" alt=\"crates.io version\"></a>\n<a href=\"https://www.npmjs.com/package/rust-anything\"><img src=\"https://img.shields.io/npm/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=npm\" alt=\"npm version\"></a>\n<a href=\"https://github.com/erkamyaman/rust-anything/stargazers\"><img src=\"https://img.shields.io/github/stars/erkamyaman/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=stars\" alt=\"GitHub stars\"></a>\n<a href=\"https://discord.gg/FXhUEA8eBR\"><img src=\"https://img.shields.io/badge/discord-join-111111?style=flat&colorA=111111&colorB=b34a1a\" alt=\"Discord\"></a>\n<a href=\"#license\"><img src=\"https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-111111?style=flat&colorA=111111&colorB=b34a1a\" alt=\"MIT or Apache-2.0 license\"></a><br>\n<a href=\"https://rustanything.ai/\"><img src=\"https://img.shields.io/endpoint?url=https%3A%2F%2Frustanything.ai%2Fbadge-downloads.json&style=flat\" alt=\"Total downloads, crates.io and npm\"></a>\n<a href=\"https://crates.io/crates/rust-anything\"><img src=\"https://img.shields.io/crates/d/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=crates.io%20downloads\" alt=\"crates.io downloads\"></a>\n<a href=\"https://www.npmjs.com/package/rust-anything\"><img src=\"https://img.shields.io/npm/d18m/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=npm%20downloads\" alt=\"npm downloads\"></a>\n</p>\n\n<p align=\"center\">\nMigrate your app to Rust, and check it still behaves the same.\n</p>\n\n<p align=\"center\">🚀 <b>Rust Anything is live on Product Hunt today.</b> If it saved you a rewrite, <a href=\"https://www.producthunt.com/products/rust-anything?launch=rust-anything\">come say hi</a>.</p>\n\n<p align=\"center\">\n<a href=\"https://trendshift.io/repositories/363468\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/363468/daily?language=Rust\" alt=\"erkamyaman/rust-anything: #1 Rust repository of the day on Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/363468\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/363468/weekly?language=Rust\" alt=\"erkamyaman/rust-anything: #1 Rust repository of the week on Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n<b>Documentation:</b> <a href=\"https://rustanything.ai/\">https://rustanything.ai/</a>\n</p>\n\n<p align=\"center\"><a href=\"docs/translations.md\">🌐 Other languages</a></p>\n\n<p align=\"center\">Moving a codebase to Rust? I offer consulting for Rust migrations: <a href=\"mailto:hello@rustanything.ai\">hello@rustanything.ai</a></p>\n\n## Sponsors\n\n<p align=\"center\">\n  Made in Türkiye 🇹🇷 by <a href=\"https://github.com/erkamyaman\">erKam Yaman</a><br>\n  X: <a href=\"https://x.com/RustAnything\">@RustAnything</a> · <a href=\"https://x.com/erkamyaman_ng\">@erkamyaman_ng</a><br>\n  Rust Anything is free and open source. If it helps your work, sponsoring keeps it going.\n</p>\n\n<p align=\"center\"><sub>Your safety comes first: sponsors get a logo and a link here, and a shout-out on social media. No paid recommendations and no setup guides for third-party AI API resellers, so nothing here steers your code, keys or data somewhere you didn't choose.</sub></p>\n\n<p align=\"center\"><sub><b>There is no Rust Anything coin or token.</b> Anyone offering or selling one is not affiliated with this project or with me, so don't trust anything shady or dodgy that uses these names.</sub></p>\n\n<p align=\"center\">\n  <a href=\"https://coderabbit.link/er-kam\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/sponsors/company-dark.svg\">",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 73,
-   "detail": {
-    "lic": 25,
-    "easy": 14,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 4,
-    "fresh": 10,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "Agent技能",
-   "velocity": 760.7777777777778,
+   "score": 57,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 212.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -980,235 +683,244 @@
      "没有一键部署",
      "没有一键部署",
      "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
     ]
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有一键部署"
+    "没有一键部署",
+    "没有在线演示"
    ],
-   "risk": "",
-   "suspect": "星速可疑：18 天涨到 13,694 星（日均 760），先观察一周看有没有真实用户再动手",
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
    "pitch": {
-    "gap_key": "指令太长记不住",
-    "change": "改成一话口语版，用户只要说需求就能触发",
-    "buyer": "想用 AI 但每次都从零写提示词的人",
+    "gap_key": "环境装不上",
+    "change": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
+    "buyer": "私募 / 投研团队（需合规资质），或个人自用",
     "buyer_tag": "通用",
-    "deliver": "打包成技能文件，配使用教程一起卖",
-    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
-    "hours": 9,
+    "deliver": "封装成 API 出租，按调用量收费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 3,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "analy": {
-    "en": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "zh": "Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
-    "usage": [
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人",
-     "当课程或付费专栏的核心案例，边讲边演示"
-    ],
-    "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
-    ],
-    "gap": "改成一话口语版，用户只要说需求就能触发",
-    "buyer": "想用 AI 但每次都从零写提示词的人",
-    "why": "想用 AI 但每次都从零写提示词的人不是不会做，是懒得为这一步花两三天试错。你把「改成一话口语版，用户只要说需求就能触发」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
-    "_auto": true,
-    "_src": "rule"
-   },
+   "plain": "TradingAgents: Towards Agentic Finance Research",
+   "url": "https://github.com/TauricResearch/TradingAgents",
    "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-04",
-   "seen_last": "2026-12-04"
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": "",
+   "analy": {
+    "zh": "TradingAgents：走向智能体化的金融研究。",
+    "plain": "说白了，它把一个投研团队拆成了几个 AI 角色：分析师看财报、研究员辩论多空、交易员下单、风控挑刺，最后投票出一个结论。等于给你的策略配了一个不吵架的投研小组。",
+    "gap": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
+    "buyer": "私募 / 投研团队（需合规资质），或个人自用",
+    "_auto": false,
+    "_src": "llm"
+   }
   }
  ],
  "dropped": [
   {
-   "full_name": "stablyai/orca",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 155972
-  },
-  {
    "full_name": "VoltAgent/awesome-design-md",
    "reason": "纯清单/合集，没有可运行的代码，不能交付",
-   "stars": 132640
-  },
-  {
-   "full_name": "TauricResearch/TradingAgents",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 124863
+   "stars": 132586
   },
   {
    "full_name": "bitcoin/bitcoin",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 90923
+   "stars": 90917,
+   "reason": "综合 56 分（B 级），名额满了"
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "stars": 90917,
+   "reason": "综合 56 分（B 级），名额有限，这一期没进",
+   "score": 56
   },
   {
    "full_name": "toeverything/AFFiNE",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 82345
+   "stars": 82340
   },
   {
    "full_name": "HKUDS/CLI-Anything",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 70877
+   "stars": 70866
   },
   {
    "full_name": "ChromeDevTools/chrome-devtools-mcp",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 60500
-  },
-  {
-   "full_name": "p-e-w/heretic",
-   "reason": "项目已归档",
-   "stars": 45422
+   "stars": 60490
   },
   {
    "full_name": "Infisical/infisical",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 31186
+   "stars": 31163
   },
   {
    "full_name": "cursor/plugins",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 21563
+   "stars": 21552
   },
   {
    "full_name": "Universidade-Livre/ciencia-da-computacao",
-   "reason": "纯清单/合集，没有可运行的代码，不能交付",
-   "stars": 21241
+   "stars": 21235,
+   "reason": "综合 60 分（B 级），名额满了"
+  },
+  {
+   "full_name": "Universidade-Livre/ciencia-da-computacao",
+   "stars": 21235,
+   "reason": "综合 60 分（B 级），名额有限，这一期没进",
+   "score": 60
   },
   {
    "full_name": "thesysdev/openui",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 16890
+   "stars": 16856
   },
   {
    "full_name": "google-labs-code/stitch-skills",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 16398
+   "stars": 16390
   },
   {
    "full_name": "yc-software/qm",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 16236
+   "stars": 16233
+  },
+  {
+   "full_name": "erkamyaman/rust-anything",
+   "stars": 13674,
+   "reason": "综合 66 分（A 级），名额满了"
+  },
+  {
+   "full_name": "erkamyaman/rust-anything",
+   "stars": 13674,
+   "reason": "综合 66 分（A 级），名额有限，这一期没进",
+   "score": 66
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "stars": 11806,
+   "reason": "综合 74 分（A 级），名额满了"
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "stars": 11806,
+   "reason": "综合 74 分（A 级），名额有限，这一期没进",
+   "score": 74
   },
   {
    "full_name": "huami1314/GestaltX",
-   "stars": 9308,
-   "reason": "综合 59 分（B 级），名额满了"
-  },
-  {
-   "full_name": "huami1314/GestaltX",
-   "stars": 9308,
-   "reason": "综合 59 分（B 级），名额有限，这一期没进",
-   "score": 59
-  },
-  {
-   "full_name": "4lwayz/portwatch-vi",
-   "stars": 8419,
-   "reason": "综合 65 分（A 级），名额满了"
-  },
-  {
-   "full_name": "4lwayz/portwatch-vi",
-   "stars": 8419,
-   "reason": "综合 65 分（A 级），名额有限，这一期没进",
-   "score": 65
-  },
-  {
-   "full_name": "Hut-hzf/ung220z-tool",
-   "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
-   "stars": 7240
-  },
-  {
-   "full_name": "wrong-nebula/forma",
-   "stars": 7047,
-   "reason": "综合 43 分（C 级），名额满了"
-  },
-  {
-   "full_name": "wrong-nebula/forma",
-   "stars": 7047,
-   "reason": "综合 43 分（C 级），名额有限，这一期没进",
-   "score": 43
-  },
-  {
-   "full_name": "nvdriver/nvdriver",
-   "stars": 6554,
-   "reason": "综合 59 分（B 级），名额满了"
-  },
-  {
-   "full_name": "nvdriver/nvdriver",
-   "stars": 6554,
-   "reason": "综合 59 分（B 级），名额有限，这一期没进",
-   "score": 59
-  },
-  {
-   "full_name": "EL4CTEO/fast-anything",
-   "stars": 6334,
-   "reason": "综合 71 分（A 级），名额满了"
-  },
-  {
-   "full_name": "EL4CTEO/fast-anything",
-   "stars": 6334,
-   "reason": "综合 71 分（A 级），名额有限，这一期没进",
-   "score": 71
-  },
-  {
-   "full_name": "pithings/unkernel",
-   "stars": 6257,
-   "reason": "综合 48 分（C 级），名额满了"
-  },
-  {
-   "full_name": "pithings/unkernel",
-   "stars": 6257,
-   "reason": "综合 48 分（C 级），名额有限，这一期没进",
-   "score": 48
-  },
-  {
-   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "stars": 6227,
+   "stars": 9306,
    "reason": "综合 55 分（B 级），名额满了"
   },
   {
-   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "stars": 6227,
+   "full_name": "huami1314/GestaltX",
+   "stars": 9306,
    "reason": "综合 55 分（B 级），名额有限，这一期没进",
    "score": 55
   },
   {
-   "full_name": "simplexai-labs/linger",
-   "stars": 6079,
-   "reason": "综合 70 分（A 级），名额满了"
+   "full_name": "4lwayz/portwatch-vi",
+   "stars": 8414,
+   "reason": "综合 61 分（B 级），名额满了"
+  },
+  {
+   "full_name": "4lwayz/portwatch-vi",
+   "stars": 8414,
+   "reason": "综合 61 分（B 级），名额有限，这一期没进",
+   "score": 61
+  },
+  {
+   "full_name": "Hut-hzf/ung220z-tool",
+   "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+   "stars": 7236
+  },
+  {
+   "full_name": "wrong-nebula/forma",
+   "stars": 6976,
+   "reason": "综合 39 分（C 级），名额满了"
+  },
+  {
+   "full_name": "wrong-nebula/forma",
+   "stars": 6976,
+   "reason": "综合 39 分（C 级），名额有限，这一期没进",
+   "score": 39
+  },
+  {
+   "full_name": "nvdriver/nvdriver",
+   "stars": 6547,
+   "reason": "综合 54 分（B 级），名额满了"
+  },
+  {
+   "full_name": "nvdriver/nvdriver",
+   "stars": 6547,
+   "reason": "综合 54 分（B 级），名额有限，这一期没进",
+   "score": 54
+  },
+  {
+   "full_name": "EL4CTEO/fast-anything",
+   "stars": 6305,
+   "reason": "综合 69 分（A 级），名额满了"
+  },
+  {
+   "full_name": "EL4CTEO/fast-anything",
+   "stars": 6305,
+   "reason": "综合 69 分（A 级），名额有限，这一期没进",
+   "score": 69
+  },
+  {
+   "full_name": "pithings/unkernel",
+   "stars": 6246,
+   "reason": "综合 44 分（C 级），名额满了"
+  },
+  {
+   "full_name": "pithings/unkernel",
+   "stars": 6246,
+   "reason": "综合 44 分（C 级），名额有限，这一期没进",
+   "score": 44
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6225,
+   "reason": "综合 51 分（B 级），名额满了"
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6225,
+   "reason": "综合 51 分（B 级），名额有限，这一期没进",
+   "score": 51
   },
   {
    "full_name": "simplexai-labs/linger",
-   "stars": 6079,
-   "reason": "综合 70 分（A 级），名额有限，这一期没进",
-   "score": 70
+   "stars": 6077,
+   "reason": "综合 54 分（B 级），名额满了"
+  },
+  {
+   "full_name": "simplexai-labs/linger",
+   "stars": 6077,
+   "reason": "综合 54 分（B 级），名额有限，这一期没进",
+   "score": 54
+  },
+  {
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "stars": 2944,
+   "reason": "综合 34 分（C 级），名额满了"
+  },
+  {
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "stars": 2944,
+   "reason": "综合 34 分（C 级），名额有限，这一期没进",
+   "score": 34
   },
   {
    "full_name": "anthropics/formal-math",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 1871
+   "stars": 1867
   }
- ],
- "scanned": 63,
- "mode": "FULL",
- "degraded": false,
- "focus": null,
- "focus_tab": null,
- "pools": {
-  "daily": 63,
-  "focus": 0
- },
- "cooldown": {
-  "days": 7,
-  "relaxed": false,
-  "reused": 0
- }
+ ]
 }

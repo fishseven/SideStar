@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 1 * * *"
   workflow_dispatch: # 手动跑一次，用来测试
+    inputs:
+      force:
+        description: "今天已经出过一期也强制重跑（会覆盖当天数据，慎用）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,15 +26,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 冷却机制会让「当天已推过的项目」被后面的弱项目顶掉，
+      # 所以同一天重复跑会把已经精修过的榜单换成更差的一份。
+      # 默认挡掉，要重跑必须显式勾 force。
+      - name: 检查今天是否已出过
+        id: gate
+        run: |
+          D=$(date -u +%F)
+          if [ -f "data/days/$D.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::今天（$D）已有数据，跳过。要强制重跑请勾选 force。"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "今天（$D）还没有数据，开始抓取"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: 装依赖
+        if: steps.gate.outputs.skip != 'true'
         run: pip install --quiet -r requirements.txt
 
       - name: 抓取涨星榜
+        if: steps.gate.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ secrets.RADAR_GH_TOKEN }}
           RADAR_RANK: gained
@@ -37,9 +60,11 @@ jobs:
         run: python scripts/radar.py run --top 10
 
       - name: 生成页面数据
+        if: steps.gate.outputs.skip != 'true'
         run: python build.py
 
       - name: 提交并推送
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
