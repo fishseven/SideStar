@@ -1,64 +1,10 @@
 {
  "date": "2026-12-04",
  "scanned": 63,
- "mode": "LITE",
+ "mode": "FULL",
  "picks": [
   {
    "rank": 1,
-   "full_name": "stablyai/orca",
-   "name": "orca",
-   "url": "https://github.com/stablyai/orca",
-   "title": "Orca 让你用自己的订阅（Claude Code、Grok、Agy、Codex 等）驱动一支机器人集群，桌面端、移动端和远程运行时都能用。",
-   "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "plain": "说白了，这是一个「AI 员工宿舍」：你手上本来就有几个编程订阅，Orca 负责同时开十几个工位、让它们各干各的活，你在手机上看进度。等于把单线程的你，变成一个能同时派活的小组长。",
-   "lang": "TypeScript",
-   "license": "MIT",
-   "stars": 155899,
-   "forks": 10008,
-   "gained": 14192,
-   "score": 63,
-   "grade": "B",
-   "form": "引擎库",
-   "hours": 3,
-   "risk": "体量太大，改源码成本高，建议只做外围服务",
-   "suspect": "",
-   "usage": [],
-   "how": [],
-   "gap": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
-   "buyer": "靠 AI 编程接单的自由开发者与小工作室",
-   "why": "",
-   "self": "",
-   "pack": "",
-   "hustle": {
-    "verdict": "中",
-    "hook": "这不是一个能直接做副业的项目，但它能当你副业的「产能放大器」：先自己用，把接单速度翻倍；再把这套搭法卖给同行。",
-    "money": [
-     {
-      "model": "环境搭建交付",
-      "price": "¥1,500–4,000/次",
-      "how": "给自由开发者配好桌面端 + 远程运行时，交付账号隔离与配额分配 SOP"
-     },
-     {
-      "model": "小团队内训",
-      "price": "¥2,000/场",
-      "how": "2 小时讲「一个人怎么管十个 agent」，配模板工程"
-     }
-    ],
-    "first_step": "在自己机器上装好，用两个不同订阅开 4 个 workspace 跑同一个任务，记录配额消耗和失败率。这份数据就是你卖服务时最硬的证据。",
-    "steps": [
-     "D1：跑通 4 个并行任务，记录 token 消耗与失败率",
-     "D3：把踩到的坑写成 8 页中文 SOP（账号隔离、任务分派、回滚）",
-     "D5：发一篇《我用 10 个 AI 同时写代码，翻车了 3 次》，结尾留咨询入口",
-     "D7：接第一单远程搭建，¥1,500 起，交付 SOP + 1 小时答疑"
-    ],
-    "risk": "公司产品（Stably AI）迭代极快，接口和插件随时变；而且你自己得先有稳定订阅，别把它当成「零成本套利」。",
-    "asset": "",
-    "assetUrl": "",
-    "auto": false
-   }
-  },
-  {
-   "rank": 2,
    "full_name": "elementalsouls/Claude-BugHunter",
    "name": "Claude-BugHunter",
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -67,13 +13,13 @@
    "plain": "说白了，这是给 AI 装了一套「安全测试老师的教案」：里面有 681 份别人交过的作业（已披露漏洞报告），AI 照着这些套路去查你系统里的窟窿。等于请了个记得所有旧案子的审计员。",
    "lang": "Python",
    "license": "MIT",
-   "stars": 35111,
+   "stars": 35126,
    "forks": 3470,
    "gained": 10237,
-   "score": 63,
+   "score": 61,
    "grade": "B",
    "form": "Agent技能",
-   "hours": 2,
+   "hours": 1,
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "usage": [],
@@ -106,7 +52,7 @@
    }
   },
   {
-   "rank": 3,
+   "rank": 2,
    "full_name": "obra/superpowers",
    "name": "superpowers",
    "url": "https://github.com/obra/superpowers",
@@ -115,10 +61,10 @@
    "plain": "说白了，它把「一个老工程师怎么带徒弟」写成了 AI 能读的规矩：先写计划、再写测试、再写代码、最后自查。等于给你的 AI 配了个爱较真的技术主管，不许它上来就乱写。",
    "lang": "Shell",
    "license": "MIT",
-   "stars": 332653,
-   "forks": 29811,
+   "stars": 332664,
+   "forks": 29813,
    "gained": 6302,
-   "score": 61,
+   "score": 57,
    "grade": "B",
    "form": "Agent技能",
    "hours": 1,
@@ -161,7 +107,7 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 3,
    "full_name": "cathrynlavery/diagram-design",
    "name": "diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
@@ -170,12 +116,12 @@
    "plain": "说白了，它给 AI 装了个设计总监：不许画那种圆角框加投影的「PPT 味」流程图，必须一个强调色、1px 细线、所有坐标对齐 4px 网格。等于你要的是一张能直接进报告的图，而不是一张还得返工的草图。",
    "lang": "HTML",
    "license": "MIT",
-   "stars": 79029,
-   "forks": 5535,
+   "stars": 79045,
+   "forks": 5537,
    "gained": 4878,
-   "score": 77,
+   "score": 70,
    "grade": "A",
-   "form": "web应用",
+   "form": "Agent技能",
    "hours": 1,
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
@@ -221,7 +167,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 4,
    "full_name": "zhouxiaoka/autoclip",
    "name": "autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip",
@@ -230,13 +176,13 @@
    "plain": "说白了，这是一台「长视频拆解机」：把两小时的访谈丢进去，它自己找出十个最有点的片段，切好、配上字幕、做好封面，还能照着你给的爆款样式仿一套模板。等于雇了个不睡觉的剪辑助理，一小时干完以前三天的活。",
    "lang": "Python",
    "license": "MIT",
-   "stars": 21974,
+   "stars": 21984,
    "forks": 3064,
    "gained": 4778,
-   "score": 85,
-   "grade": "S",
-   "form": "引擎库",
-   "hours": 2,
+   "score": 78,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 3,
    "risk": "",
    "suspect": "",
    "usage": [],
@@ -281,7 +227,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 5,
    "full_name": "mvanhorn/last30days-skill",
    "name": "last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
@@ -290,13 +236,13 @@
    "plain": "说白了，它是「过去一个月的全网嘴替」：你给一个人名或一家公司，它把这 30 天里 Reddit 的抱怨、X 的爆料、YouTube 的测评、招聘页的暗示全捞出来，写成一份带出处的简报。等于雇了个不睡觉的行业情报员。",
    "lang": "Python",
    "license": "MIT",
-   "stars": 80558,
+   "stars": 80568,
    "forks": 7474,
    "gained": 4623,
-   "score": 69,
-   "grade": "A",
+   "score": 62,
+   "grade": "B",
    "form": "Agent技能",
-   "hours": 2,
+   "hours": 4,
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "usage": [],
@@ -341,45 +287,7 @@
    }
   },
   {
-   "rank": 7,
-   "full_name": "p-e-w/heretic",
-   "name": "heretic",
-   "url": "https://github.com/p-e-w/heretic",
-   "title": "免训练的语言模型改造：去除审查、压制 slop、减少谄媚等等。",
-   "desc_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-   "plain": "说白了，它是给模型做「性格手术」的工具，不用重新训练，直接改权重让它不那么爱说教、不那么油。等于给一个过度礼貌的客服换了个直脾气的脑子。",
-   "lang": "Python",
-   "license": "AGPL-3.0",
-   "stars": 45416,
-   "forks": 8511,
-   "gained": 2043,
-   "score": 50,
-   "grade": "B",
-   "form": "引擎库",
-   "hours": 2,
-   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
-   "suspect": "",
-   "usage": [],
-   "how": [],
-   "gap": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
-   "buyer": "无。不建议作为商业交付对象",
-   "why": "",
-   "self": "",
-   "pack": "",
-   "hustle": {
-    "verdict": "弱",
-    "hook": "它是今天唯一一个「改了模型性格」的项目，而这一步在任何平台上都不是技术问题，是性质问题。",
-    "money": [],
-    "first_step": "不要动手。留个书签，等技术口径变成「风格微调」再说。",
-    "steps": [],
-    "risk": "⚠ AGPL-3.0（部署成网络服务也必须开源）+ 去审查内容双重不适合商业化。这不是「难卖」，是「别卖」。",
-    "asset": "",
-    "assetUrl": "",
-    "auto": false
-   }
-  },
-  {
-   "rank": 8,
+   "rank": 6,
    "full_name": "mattpocock/skills",
    "name": "skills",
    "url": "https://github.com/mattpocock/skills",
@@ -388,10 +296,10 @@
    "plain": "说白了，一个 TypeScript 圈的名师把自己带徒弟用的「小抄」公开了：每个 skill 就是一段「遇到这类问题就这么干」的指令。等于把名师的备课笔记摊在桌上，谁都能抄。",
    "lang": "Shell",
    "license": "MIT",
-   "stars": 339138,
-   "forks": 28619,
+   "stars": 339174,
+   "forks": 28626,
    "gained": 743,
-   "score": 67,
+   "score": 70,
    "grade": "A",
    "form": "Agent技能",
    "hours": 1,
@@ -427,7 +335,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 7,
    "full_name": "andrewyng/openworker",
    "name": "openworker",
    "url": "https://github.com/andrewyng/openworker",
@@ -436,10 +344,10 @@
    "plain": "说白了，它是「装在自己电脑上的 AI 同事」：能读你的文件、开你的工具、跑你的命令，但每个敏感动作都要你点头。等于请了个能干但守规矩的助理，数据一步都不出你的机器。",
    "lang": "Python",
    "license": "MIT",
-   "stars": 20244,
-   "forks": 2912,
+   "stars": 20263,
+   "forks": 2914,
    "gained": 291,
-   "score": 69,
+   "score": 72,
    "grade": "A",
    "form": "web应用",
    "hours": 2,
@@ -481,63 +389,196 @@
    }
   },
   {
-   "rank": 10,
-   "full_name": "TauricResearch/TradingAgents",
-   "name": "TradingAgents",
-   "url": "https://github.com/TauricResearch/TradingAgents",
-   "title": "TradingAgents：走向智能体化的金融研究。",
-   "desc_en": "TradingAgents: Towards Agentic Finance Research",
-   "plain": "说白了，它把一个投研团队拆成了几个 AI 角色：分析师看财报、研究员辩论多空、交易员下单、风控挑刺，最后投票出一个结论。等于给你的策略配了一个不吵架的投研小组。",
-   "lang": "TypeScript",
-   "license": "Apache-2.0",
-   "stars": 124837,
-   "forks": 23857,
-   "gained": 212,
-   "score": 57,
-   "grade": "B",
+   "rank": 8,
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "name": "Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "title": "面向Android 与 Linux的轻量, LXC-like 容器运行 time。运行 full Linux distributions 原生 ly，不带性能 penalty。",
+   "desc_en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向Android 与 Linux的轻量, LXC-like 容器运行 time。运行 full Linux distributions 原生 ly，不带性能 penalty。",
+   "lang": "Kotlin",
+   "license": "GPL-3.0",
+   "stars": 2958,
+   "forks": 319,
+   "gained": 134,
+   "score": 26,
+   "grade": "C",
    "form": "引擎库",
-   "hours": 3,
-   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "hours": 5,
+   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
    "suspect": "",
-   "usage": [],
-   "how": [],
-   "gap": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
-   "buyer": "私募 / 投研团队（需合规资质），或个人自用",
-   "why": "",
-   "self": "",
-   "pack": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
    "hustle": {
     "verdict": "弱",
-    "hook": "多 agent 投研流水线是好东西，但它输出的是「研究过程」，不是「投资建议」——而后者需要牌照。",
+    "hook": "把 README 翻成中文，配一张「三步跑通」流程图",
     "money": [
      {
-      "model": "多 agent 投研流水线部署（限有资质机构）",
-      "price": "¥5,000–20,000/次",
-      "how": "给私募或券商研究所部署，交付流程文档与回测脚本"
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
      }
     ],
-    "first_step": "先自己跑一只你熟的票，只看它的「空方辩论记录」。如果你读完觉得「它说得比我好」，那才说明这东西有料。",
-    "steps": [
-     "D1：跑通一只票，读辩论记录而不是结论",
-     "D3：写一篇《让 4 个 AI 吵一只票，它们吵出了什么》",
-     "D7：只把它当内容素材和自用工具，别卖建议"
-    ],
-    "risk": "⚠ 无牌照不得提供投资建议；模型幻觉在金融场景的代价是真金白银。这个项目适合「自用 + 内容」，不适合「卖服务」。",
+    "first_step": "",
+    "steps": [],
+    "risk": "",
     "asset": "",
     "assetUrl": "",
-    "auto": false
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "ersinkoc/phonebox",
+   "name": "phonebox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "title": "old Android phone 变成可自定义 desk panel 与 touch control deck 面向 Windows, Linux 与 macOS. 124 小组件与 30 模板面向系统 stats, AI coding, 媒体与自动化, 在 13 languages. USB 或 paired Wi-Fi. 无云端 required",
+   "desc_en": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：old Android phone 变成可自定义 desk panel 与 touch control deck 面向 Windows, Linux 与 macOS. 124 小组件与 30 模板面向系统 stats, AI coding, 媒体与自动化, 在 13 languages. USB 或 paired Wi-Fi. 无云端 required",
+   "lang": "JavaScript",
+   "license": "MIT",
+   "stars": 11818,
+   "forks": 1178,
+   "gained": 0,
+   "score": 79,
+   "grade": "A",
+   "form": "模板主题",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "把手工统计的活换成一次配置、长期自动跑",
+    "换成自己的内容直接发布，不用等设计",
+    "按行业改造成多套，一套一个价"
+   ],
+   "how": [
+    "下载模板",
+    "把文字和图片换成自己的",
+    "按平台要求的尺寸导出"
+   ],
+   "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+   "buyer": "要做数据但不会写代码的人",
+   "why": "要做数据但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+   "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+   "hustle": {
+    "verdict": "中",
+    "hook": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "换 logo 配色文案，出一套同名 zip 直接卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成「开箱即用版」发网盘，附中文说明"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "erkamyaman/rust-anything",
+   "name": "rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "title": "Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
+   "desc_en": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "stars": 13694,
+   "forks": 1152,
+   "gained": 0,
+   "score": 73,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 9,
+   "risk": "",
+   "suspect": "星速可疑：18 天涨到 13,694 星（日均 760），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人",
+    "当课程或付费专栏的核心案例，边讲边演示"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "改成一话口语版，用户只要说需求就能触发",
+   "buyer": "想用 AI 但每次都从零写提示词的人",
+   "why": "想用 AI 但每次都从零写提示词的人不是不会做，是懒得为这一步花两三天试错。你把「改成一话口语版，用户只要说需求就能触发」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+   "hustle": {
+    "verdict": "中",
+    "hook": "改成一话口语版，用户只要说需求就能触发",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包成技能文件，配使用教程一起卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成定制版：按客户业务流程改一遍，单独报价"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
    }
   }
  ],
  "excluded": [
+  {
+   "full_name": "stablyai/orca",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
   {
    "full_name": "VoltAgent/awesome-design-md",
    "reason": "纯清单/合集，没有可运行的代码，不能交付",
    "desc": ""
   },
   {
+   "full_name": "TauricResearch/TradingAgents",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
    "full_name": "bitcoin/bitcoin",
-   "reason": "综合 56 分（B 级），名额满了",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
    "desc": ""
   },
   {
@@ -556,6 +597,11 @@
    "desc": ""
   },
   {
+   "full_name": "p-e-w/heretic",
+   "reason": "项目已归档",
+   "desc": ""
+  },
+  {
    "full_name": "Infisical/infisical",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
    "desc": ""
@@ -567,7 +613,7 @@
   },
   {
    "full_name": "Universidade-Livre/ciencia-da-computacao",
-   "reason": "综合 60 分（B 级），名额满了",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
    "desc": ""
   },
   {
@@ -586,23 +632,13 @@
    "desc": ""
   },
   {
-   "full_name": "erkamyaman/rust-anything",
-   "reason": "综合 66 分（A 级），名额满了",
-   "desc": ""
-  },
-  {
-   "full_name": "ersinkoc/phonebox",
-   "reason": "综合 74 分（A 级），名额满了",
-   "desc": ""
-  },
-  {
    "full_name": "huami1314/GestaltX",
-   "reason": "综合 55 分（B 级），名额满了",
+   "reason": "综合 59 分（B 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "4lwayz/portwatch-vi",
-   "reason": "综合 61 分（B 级），名额满了",
+   "reason": "综合 65 分（A 级），名额满了",
    "desc": ""
   },
   {
@@ -612,37 +648,32 @@
   },
   {
    "full_name": "wrong-nebula/forma",
-   "reason": "综合 39 分（C 级），名额满了",
+   "reason": "综合 43 分（C 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "nvdriver/nvdriver",
-   "reason": "综合 54 分（B 级），名额满了",
+   "reason": "综合 59 分（B 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "EL4CTEO/fast-anything",
-   "reason": "综合 69 分（A 级），名额满了",
+   "reason": "综合 71 分（A 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "pithings/unkernel",
-   "reason": "综合 44 分（C 级），名额满了",
+   "reason": "综合 48 分（C 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "reason": "综合 51 分（B 级），名额满了",
+   "reason": "综合 55 分（B 级），名额满了",
    "desc": ""
   },
   {
    "full_name": "simplexai-labs/linger",
-   "reason": "综合 54 分（B 级），名额满了",
-   "desc": ""
-  },
-  {
-   "full_name": "ravindu644/Droidspaces-OSS",
-   "reason": "综合 34 分（C 级），名额满了",
+   "reason": "综合 70 分（A 级），名额满了",
    "desc": ""
   },
   {
@@ -653,9 +684,9 @@
  ],
  "stats": {
   "count": 10,
-  "gain": 48299,
+  "gain": 31986,
   "strong": 3,
-  "avg_score": 66.1
+  "avg_score": 64.8
  },
- "built_at": "2026-12-04T23:44:53"
+ "built_at": "2026-12-04T15:48:13"
 }
