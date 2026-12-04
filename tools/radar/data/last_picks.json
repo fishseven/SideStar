@@ -1,0 +1,926 @@
+{
+ "date": "2026-12-04",
+ "scanned": 63,
+ "mode": "LITE",
+ "focus": "",
+ "picks": [
+  {
+   "full_name": "stablyai/orca",
+   "owner": "stablyai",
+   "name": "orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 155899,
+   "forks": 10008,
+   "gained": 14192,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 63,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 2027.4285714285713,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有中文上手文档",
+    "change": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
+    "buyer": "靠 AI 编程接单的自由开发者与小工作室",
+    "buyer_tag": "通用",
+    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+    "deliver_alt": "接单代跑：客户给需求，你出结果",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "Orca 让你用自己的订阅（Claude Code、Grok、Agy、Codex 等）驱动一支机器人集群，桌面端、移动端和远程运行时都能用。",
+    "plain": "说白了，这是一个「AI 员工宿舍」：你手上本来就有几个编程订阅，Orca 负责同时开十几个工位、让它们各干各的活，你在手机上看进度。等于把单线程的你，变成一个能同时派活的小组长。",
+    "gap": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
+    "buyer": "靠 AI 编程接单的自由开发者与小工作室",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "owner": "elementalsouls",
+   "name": "Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "lang": "Python",
+   "stars": 35111,
+   "forks": 3470,
+   "gained": 10237,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 63,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "Agent技能",
+   "velocity": 1462.4285714285713,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有英文指令",
+    "change": "补一层「授权与边界」：加域名白名单、只读模式、报告模板，让它从「能扫」变成「能交付且不越界」",
+    "buyer": "有资质的企业安全服务商、需要出具自查报告的公司",
+    "buyer_tag": "通用",
+    "deliver": "打包成技能文件，配使用教程一起卖",
+    "deliver_alt": "做成付费专栏的一章，当引流钩子",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "一个面向漏洞挖掘与外部红队工作的 Claude Code 技能包：85 个技能、16 个斜杠命令、681 条已披露报告模式，覆盖 24 类核心漏洞，另含企业身份与基础设施相关模块。",
+    "plain": "说白了，这是给 AI 装了一套「安全测试老师的教案」：里面有 681 份别人交过的作业（已披露漏洞报告），AI 照着这些套路去查你系统里的窟窿。等于请了个记得所有旧案子的审计员。",
+    "gap": "补一层「授权与边界」：加域名白名单、只读模式、报告模板，让它从「能扫」变成「能交付且不越界」",
+    "buyer": "有资质的企业安全服务商、需要出具自查报告的公司",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "obra/superpowers",
+   "owner": "obra",
+   "name": "superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "lang": "Shell",
+   "stars": 332653,
+   "forks": 29811,
+   "gained": 6302,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 61,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "Agent技能",
+   "velocity": 900.2857142857143,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有打包成技能",
+    "change": "翻译成中文并补「国内技术栈版」：Java/Spring、Vue、微信小程序这些场景它完全没覆盖",
+    "buyer": "正在推 AI 编程的中小研发团队的技术负责人",
+    "buyer_tag": "通用",
+    "deliver": "做成付费专栏的一章，当引流钩子",
+    "deliver_alt": "接企业内训，教团队把这套装上",
+    "hours": 1,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "An agentic skills framework &amp; software development methodology that works.",
+   "url": "https://github.com/obra/superpowers",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "一套 agentic skills 框架与软件开发方法论，真的能用。",
+    "plain": "说白了，它把「一个老工程师怎么带徒弟」写成了 AI 能读的规矩：先写计划、再写测试、再写代码、最后自查。等于给你的 AI 配了个爱较真的技术主管，不许它上来就乱写。",
+    "gap": "翻译成中文并补「国内技术栈版」：Java/Spring、Vue、微信小程序这些场景它完全没覆盖",
+    "buyer": "正在推 AI 编程的中小研发团队的技术负责人",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "cathrynlavery/diagram-design",
+   "owner": "cathrynlavery",
+   "name": "diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": 79029,
+   "forks": 5535,
+   "gained": 4878,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 77,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "web应用",
+   "velocity": 696.8571428571429,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有中文界面",
+     "没有中文界面",
+     "把界面文案和按钮全翻成中文，截一套中文版演示图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有中文界面",
+    "没有一键部署"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有中文界面",
+    "change": "没有中文场景模板：政府申报、专精特新、中文咨询报告要的图，图型对但文案措辞和版式不对",
+    "buyer": "咨询顾问、项目申报代理、正在写 BP 的创业者",
+    "buyer_tag": "设计",
+    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+    "deliver_alt": "做成在线服务，按月收使用费",
+    "hours": 1,
+    "gap_key_word": "缺中文界面"
+   },
+   "plain": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 与 Pi 的编辑级图表设计：54 种图型，输出自包含的 HTML + SVG，不用阴影，不用 Mermaid 那种糊弄。",
+    "plain": "说白了，它给 AI 装了个设计总监：不许画那种圆角框加投影的「PPT 味」流程图，必须一个强调色、1px 细线、所有坐标对齐 4px 网格。等于你要的是一张能直接进报告的图，而不是一张还得返工的草图。",
+    "gap": "没有中文场景模板：政府申报、专精特新、中文咨询报告要的图，图型对但文案措辞和版式不对",
+    "buyer": "咨询顾问、项目申报代理、正在写 BP 的创业者",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "zhouxiaoka/autoclip",
+   "owner": "zhouxiaoka",
+   "name": "autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 21974,
+   "forks": 3064,
+   "gained": 4778,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 85,
+   "grade": "S",
+   "grade_word": "今晚就能动手",
+   "form": "引擎库",
+   "velocity": 682.5714285714286,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有代码没有界面",
+    "change": "它已经能出片，差的是「选题口味」：哪 10 个片段真的能爆，需要人按账号定位再筛一遍",
+    "buyer": "做知识付费的博主、中小主播、播客主",
+    "buyer_tag": "视频",
+    "deliver": "接单代跑：客户给需求，你出结果",
+    "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 切片与 MCP server，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "plain": "说白了，这是一台「长视频拆解机」：把两小时的访谈丢进去，它自己找出十个最有点的片段，切好、配上字幕、做好封面，还能照着你给的爆款样式仿一套模板。等于雇了个不睡觉的剪辑助理，一小时干完以前三天的活。",
+    "gap": "它已经能出片，差的是「选题口味」：哪 10 个片段真的能爆，需要人按账号定位再筛一遍",
+    "buyer": "做知识付费的博主、中小主播、播客主",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "mvanhorn/last30days-skill",
+   "owner": "mvanhorn",
+   "name": "last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "lang": "Python",
+   "stars": 80558,
+   "forks": 7474,
+   "gained": 4623,
+   "since": "weekly",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 69,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "Agent技能",
+   "velocity": 660.4285714285714,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有效果对比",
+    "change": "以英文源为主，中文语境（小红书、微博、知乎）完全没覆盖，国内访问 Reddit / X 还要解决网络",
+    "buyer": "投资机构分析师、出海卖家、做行业内容的自媒体",
+    "buyer_tag": "通用",
+    "deliver": "接企业内训，教团队把这套装上",
+    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "第一名 agentic 社交搜索引擎。一个 AI agent skill，跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源，研究任意话题的「过去 30 天」。",
+    "plain": "说白了，它是「过去一个月的全网嘴替」：你给一个人名或一家公司，它把这 30 天里 Reddit 的抱怨、X 的爆料、YouTube 的测评、招聘页的暗示全捞出来，写成一份带出处的简报。等于雇了个不睡觉的行业情报员。",
+    "gap": "以英文源为主，中文语境（小红书、微博、知乎）完全没覆盖，国内访问 Reddit / X 还要解决网络",
+    "buyer": "投资机构分析师、出海卖家、做行业内容的自媒体",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "p-e-w/heretic",
+   "owner": "p-e-w",
+   "name": "heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": 45416,
+   "forks": 8511,
+   "gained": 2043,
+   "since": "weekly",
+   "source": "trending",
+   "license": "AGPL-3.0",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 50,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 291.85714285714283,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有现成案例",
+    "change": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
+    "buyer": "无。不建议作为商业交付对象",
+    "buyer_tag": "通用",
+    "deliver": "做成中文教程 + 成品包，走知识付费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "url": "https://github.com/p-e-w/heretic",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "免训练的语言模型改造：去除审查、压制 slop、减少谄媚等等。",
+    "plain": "说白了，它是给模型做「性格手术」的工具，不用重新训练，直接改权重让它不那么爱说教、不那么油。等于给一个过度礼貌的客服换了个直脾气的脑子。",
+    "gap": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
+    "buyer": "无。不建议作为商业交付对象",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "mattpocock/skills",
+   "owner": "mattpocock",
+   "name": "skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 339138,
+   "forks": 28619,
+   "gained": 743,
+   "since": "daily",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 67,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "Agent技能",
+   "velocity": 743.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "场景全是国外的",
+    "change": "面向英文 TypeScript 生态，中文教学场景零覆盖，而且内容本身全免费",
+    "buyer": "学 TypeScript 的前端、想系统化 AI 编程的工程师",
+    "buyer_tag": "通用",
+    "deliver": "做成定制版：按客户业务流程改一遍，单独报价",
+    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+    "hours": 1,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+   "url": "https://github.com/mattpocock/skills",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "给真正的工程师用的 skills，直接来自我的 .agents 目录。",
+    "plain": "说白了，一个 TypeScript 圈的名师把自己带徒弟用的「小抄」公开了：每个 skill 就是一段「遇到这类问题就这么干」的指令。等于把名师的备课笔记摊在桌上，谁都能抄。",
+    "gap": "面向英文 TypeScript 生态，中文教学场景零覆盖，而且内容本身全免费",
+    "buyer": "学 TypeScript 的前端、想系统化 AI 编程的工程师",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "andrewyng/openworker",
+   "owner": "andrewyng",
+   "name": "openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 20244,
+   "forks": 2912,
+   "gained": 291,
+   "since": "daily",
+   "source": "trending",
+   "license": "MIT",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 69,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "web应用",
+   "velocity": 291.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有在线演示",
+    "change": "通用工具，缺行业技能包：财务对账、招投标、外贸单证这些具体活儿，没人给它写",
+    "buyer": "有数据合规顾虑的中小企业老板",
+    "buyer_tag": "通用",
+    "deliver": "做成在线服务，按月收使用费",
+    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+    "hours": 2,
+    "gap_key_word": "缺在线演示"
+   },
+   "plain": "作者没写简介，得打开仓库才知道是什么",
+   "url": "https://github.com/andrewyng/openworker",
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-04",
+   "seen_last": "2026-12-04",
+   "analy": {
+    "zh": "一个给日常工作的桌面应用，也是一套给你的 AI 想法供能的 Harness SDK。",
+    "plain": "说白了，它是「装在自己电脑上的 AI 同事」：能读你的文件、开你的工具、跑你的命令，但每个敏感动作都要你点头。等于请了个能干但守规矩的助理，数据一步都不出你的机器。",
+    "gap": "通用工具，缺行业技能包：财务对账、招投标、外贸单证这些具体活儿，没人给它写",
+    "buyer": "有数据合规顾虑的中小企业老板",
+    "_auto": false,
+    "_src": "llm"
+   }
+  },
+  {
+   "full_name": "TauricResearch/TradingAgents",
+   "owner": "TauricResearch",
+   "name": "TradingAgents",
+   "desc": "TradingAgents: Towards Agentic Finance Research",
+   "lang": "TypeScript",
+   "stars": 124837,
+   "forks": 23857,
+   "gained": 212,
+   "since": "daily",
+   "source": "trending",
+   "license": "Apache-2.0",
+   "size_kb": 20000,
+   "_partial": true,
+   "_missing": [
+    "体积",
+    "创建时间",
+    "issue数"
+   ],
+   "score": 57,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 212.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "环境装不上",
+    "change": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
+    "buyer": "私募 / 投研团队（需合规资质），或个人自用",
+    "buyer_tag": "通用",
+    "deliver": "封装成 API 出租，按调用量收费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "TradingAgents: Towards Agentic Finance Research",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": "",
+   "analy": {
+    "zh": "TradingAgents：走向智能体化的金融研究。",
+    "plain": "说白了，它把一个投研团队拆成了几个 AI 角色：分析师看财报、研究员辩论多空、交易员下单、风控挑刺，最后投票出一个结论。等于给你的策略配了一个不吵架的投研小组。",
+    "gap": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
+    "buyer": "私募 / 投研团队（需合规资质），或个人自用",
+    "_auto": false,
+    "_src": "llm"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "full_name": "VoltAgent/awesome-design-md",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "stars": 132586
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "stars": 90917,
+   "reason": "综合 56 分（B 级），名额满了"
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "stars": 90917,
+   "reason": "综合 56 分（B 级），名额有限，这一期没进",
+   "score": 56
+  },
+  {
+   "full_name": "toeverything/AFFiNE",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 82340
+  },
+  {
+   "full_name": "HKUDS/CLI-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 70866
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 60490
+  },
+  {
+   "full_name": "Infisical/infisical",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 31163
+  },
+  {
+   "full_name": "cursor/plugins",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 21552
+  },
+  {
+   "full_name": "Universidade-Livre/ciencia-da-computacao",
+   "stars": 21235,
+   "reason": "综合 60 分（B 级），名额满了"
+  },
+  {
+   "full_name": "Universidade-Livre/ciencia-da-computacao",
+   "stars": 21235,
+   "reason": "综合 60 分（B 级），名额有限，这一期没进",
+   "score": 60
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 16856
+  },
+  {
+   "full_name": "google-labs-code/stitch-skills",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 16390
+  },
+  {
+   "full_name": "yc-software/qm",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 16233
+  },
+  {
+   "full_name": "erkamyaman/rust-anything",
+   "stars": 13674,
+   "reason": "综合 66 分（A 级），名额满了"
+  },
+  {
+   "full_name": "erkamyaman/rust-anything",
+   "stars": 13674,
+   "reason": "综合 66 分（A 级），名额有限，这一期没进",
+   "score": 66
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "stars": 11806,
+   "reason": "综合 74 分（A 级），名额满了"
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "stars": 11806,
+   "reason": "综合 74 分（A 级），名额有限，这一期没进",
+   "score": 74
+  },
+  {
+   "full_name": "huami1314/GestaltX",
+   "stars": 9306,
+   "reason": "综合 55 分（B 级），名额满了"
+  },
+  {
+   "full_name": "huami1314/GestaltX",
+   "stars": 9306,
+   "reason": "综合 55 分（B 级），名额有限，这一期没进",
+   "score": 55
+  },
+  {
+   "full_name": "4lwayz/portwatch-vi",
+   "stars": 8414,
+   "reason": "综合 61 分（B 级），名额满了"
+  },
+  {
+   "full_name": "4lwayz/portwatch-vi",
+   "stars": 8414,
+   "reason": "综合 61 分（B 级），名额有限，这一期没进",
+   "score": 61
+  },
+  {
+   "full_name": "Hut-hzf/ung220z-tool",
+   "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+   "stars": 7236
+  },
+  {
+   "full_name": "wrong-nebula/forma",
+   "stars": 6976,
+   "reason": "综合 39 分（C 级），名额满了"
+  },
+  {
+   "full_name": "wrong-nebula/forma",
+   "stars": 6976,
+   "reason": "综合 39 分（C 级），名额有限，这一期没进",
+   "score": 39
+  },
+  {
+   "full_name": "nvdriver/nvdriver",
+   "stars": 6547,
+   "reason": "综合 54 分（B 级），名额满了"
+  },
+  {
+   "full_name": "nvdriver/nvdriver",
+   "stars": 6547,
+   "reason": "综合 54 分（B 级），名额有限，这一期没进",
+   "score": 54
+  },
+  {
+   "full_name": "EL4CTEO/fast-anything",
+   "stars": 6305,
+   "reason": "综合 69 分（A 级），名额满了"
+  },
+  {
+   "full_name": "EL4CTEO/fast-anything",
+   "stars": 6305,
+   "reason": "综合 69 分（A 级），名额有限，这一期没进",
+   "score": 69
+  },
+  {
+   "full_name": "pithings/unkernel",
+   "stars": 6246,
+   "reason": "综合 44 分（C 级），名额满了"
+  },
+  {
+   "full_name": "pithings/unkernel",
+   "stars": 6246,
+   "reason": "综合 44 分（C 级），名额有限，这一期没进",
+   "score": 44
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6225,
+   "reason": "综合 51 分（B 级），名额满了"
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6225,
+   "reason": "综合 51 分（B 级），名额有限，这一期没进",
+   "score": 51
+  },
+  {
+   "full_name": "simplexai-labs/linger",
+   "stars": 6077,
+   "reason": "综合 54 分（B 级），名额满了"
+  },
+  {
+   "full_name": "simplexai-labs/linger",
+   "stars": 6077,
+   "reason": "综合 54 分（B 级），名额有限，这一期没进",
+   "score": 54
+  },
+  {
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "stars": 2944,
+   "reason": "综合 34 分（C 级），名额满了"
+  },
+  {
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "stars": 2944,
+   "reason": "综合 34 分（C 级），名额有限，这一期没进",
+   "score": 34
+  },
+  {
+   "full_name": "anthropics/formal-math",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 1867
+  }
+ ]
+}

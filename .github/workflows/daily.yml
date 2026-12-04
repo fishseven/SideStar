@@ -1,0 +1,52 @@
+name: 每日涨星雷达
+
+# 09:00 北京时间 = 01:00 UTC
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch: # 手动跑一次，用来测试
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 装依赖
+        run: pip install --quiet requests
+
+      - name: 抓取涨星榜
+        env:
+          GH_TOKEN: ${{ secrets.RADAR_GH_TOKEN }}
+          RADAR_RANK: gained
+        working-directory: tools/radar
+        run: python scripts/radar.py run --top 10
+
+      - name: 生成页面数据
+        run: python build.py
+
+      - name: 提交并推送
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "今天没有变化，跳过提交"
+          else
+            git commit -m "data: $(date -u +%F) 涨星榜"
+            git push
+          fi

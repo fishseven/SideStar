@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080b10">
+<title>切片代剪 · 启动包</title>
+<style>
+:root{
+  --bg:#080b10; --bg2:#0d121a; --card:#111823; --card2:#151d2a;
+  --line:#1e2938; --line2:#27364a;
+  --txt:#e9eff7; --txt2:#b9c6d6; --dim:#7d8ea3;
+  --acc:#3ddc97; --acc-d:#1f9d68; --blue:#5bc8ff; --warn:#f5b849; --red:#ff7a7a;
+  --shadow:0 1px 0 rgba(255,255,255,.03) inset, 0 12px 32px -18px rgba(0,0,0,.9);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(1000px 480px at 50% -200px,rgba(61,220,151,.16),transparent 70%),var(--bg);
+  color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;
+  font-size:15px;line-height:1.65;padding-bottom:40px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+a{color:var(--acc);text-decoration:none}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--dim);padding:14px 0 4px}
+
+.hero{padding:6px 0 20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.kicker{font-size:11px;letter-spacing:.16em;color:var(--acc);font-weight:800}
+h1{font-size:26px;line-height:1.3;margin:8px 0 0;letter-spacing:-.02em;font-weight:850}
+.lead{font-size:14px;color:var(--txt2);margin:10px 0 0}
+.facts{display:flex;gap:18px;margin-top:16px;flex-wrap:wrap}
+.fact .v{font-size:17px;font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
+.fact .k{font-size:11px;color:var(--dim)}
+
+h2{font-size:15px;margin:26px 0 10px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+h2 .n{width:20px;height:20px;border-radius:6px;background:var(--card2);border:1px solid var(--line);
+  color:var(--acc);font-size:11px;display:grid;place-items:center;flex:none}
+.sub{font-size:12.5px;color:var(--dim);margin:-4px 0 12px}
+
+.price{display:grid;gap:10px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);position:relative}
+.pcard.hot{border-color:rgba(61,220,151,.4);background:linear-gradient(180deg,rgba(61,220,151,.10),var(--card))}
+.pcard .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pcard .nm{font-size:15px;font-weight:750}
+.pcard .pr{font-size:17px;font-weight:850;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pcard .pr small{font-size:11px;color:var(--dim);font-weight:600}
+.pcard ul{margin:8px 0 0;padding-left:16px}
+.pcard li{font-size:12.5px;color:var(--txt2);margin-bottom:3px}
+.badge{position:absolute;top:-9px;right:14px;font-size:10px;font-weight:800;color:#07130d;background:var(--acc);
+  padding:2px 8px;border-radius:6px;letter-spacing:.04em}
+
+.flow{list-style:none;padding:0;margin:0;counter-reset:f}
+.flow li{counter-increment:f;position:relative;padding:0 0 18px 34px;border-left:1px solid var(--line);margin-left:10px}
+.flow li:last-child{border-left-color:transparent;padding-bottom:0}
+.flow li::before{content:counter(f);position:absolute;left:-11px;top:0;width:22px;height:22px;border-radius:7px;
+  background:var(--bg2);border:1px solid var(--line2);color:var(--acc);font-size:11px;font-weight:800;
+  display:grid;place-items:center}
+.flow b{display:block;font-size:13.5px;color:var(--txt);font-weight:700}
+.flow span{font-size:12.5px;color:var(--txt2)}
+
+.script{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;margin-bottom:10px}
+.script .who{font-size:11px;color:var(--dim);letter-spacing:.06em;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.script p{margin:0;font-size:13.5px;color:var(--txt);line-height:1.7}
+.copy{font-size:11px;color:var(--acc);border:1px solid rgba(61,220,151,.35);background:rgba(61,220,151,.09);
+  border-radius:6px;padding:2px 8px;cursor:pointer;font-family:inherit}
+.copy:active{transform:scale(.96)}
+
+.def{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 15px}
+.def div{padding:11px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--txt2)}
+.def div:last-child{border-bottom:none}
+.def b{color:var(--txt);display:block;font-size:13px;margin-bottom:2px}
+
+table.plan{width:100%;border-collapse:collapse;font-size:13px}
+table.plan th{text-align:left;font-size:10.5px;color:var(--dim);letter-spacing:.08em;padding:0 0 8px;border-bottom:1px solid var(--line)}
+table.plan td{padding:9px 0;border-bottom:1px solid var(--line);color:var(--txt2);vertical-align:top}
+table.plan td:first-child{color:var(--acc);font-weight:800;width:42px;font-variant-numeric:tabular-nums}
+table.plan td b{color:var(--txt);font-weight:650}
+
+.warn{font-size:12.5px;color:var(--warn);background:rgba(245,184,73,.07);border:1px solid rgba(245,184,73,.22);
+  border-radius:11px;padding:11px 13px;margin-top:10px;line-height:1.7}
+.note{font-size:11.5px;color:var(--dim);text-align:center;margin-top:26px;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 回到涨星雷达</a>
+
+  <div class="hero">
+    <div class="kicker">副业启动包 · 01</div>
+    <h1>长视频切片代剪</h1>
+    <p class="lead">一条两小时访谈，变成 10 条能直接发的竖屏短片。<br>
+    48 小时交付，工具零成本——这是今晚就能开张的那一单生意。</p>
+    <div class="facts">
+      <div class="fact"><div class="v">¥100–150</div><div class="k">单条市场价</div></div>
+      <div class="fact"><div class="v">20 条/周</div><div class="k">一个人能扛的产能</div></div>
+      <div class="fact"><div class="v">0 元</div><div class="k">软件成本（AutoClip 开源）</div></div>
+    </div>
+  </div>
+
+  <h2><span class="n">1</span>卖什么</h2>
+  <p class="sub">三档，从散单往上爬。第一阶段只卖第一档，别一上来就想包月。</p>
+  <div class="price">
+    <div class="pcard">
+      <div class="row"><span class="nm">散单切片</span><span class="pr">¥100–150<small> /条</small></span></div>
+      <ul>
+        <li>客户给长视频链接，出 5–10 条竖屏切片</li>
+        <li>含字幕烧录、封面、标题文案</li>
+        <li>48 小时交付，含 1 次修改</li>
+      </ul>
+    </div>
+    <div class="pcard hot">
+      <div class="badge">主力</div>
+      <div class="row"><span class="nm">包月代剪</span><span class="pr">¥800–2,000<small> /月</small></span></div>
+      <ul>
+        <li>每周固定 20 条，月初排期</li>
+        <li>含 2 次修改、每月一次选题建议</li>
+        <li>适合稳定更新的知识博主</li>
+      </ul>
+    </div>
+    <div class="pcard">
+      <div class="row"><span class="nm">直播切片代运营</span><span class="pr">¥3,000–6,000<small> /月</small></span></div>
+      <ul>
+        <li>主播下播后自动出片，你负责选段</li>
+        <li>含发布、评论区维护、每周数据复盘</li>
+        <li>按账号涨粉或 GMV 加提成</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2><span class="n">2</span>怎么交付</h2>
+  <p class="sub">把它固化成五步，你才不会在同一件事上反复解释。</p>
+  <ol class="flow">
+    <li><b>收素材</b><span>要原始视频链接（不是已发平台的压缩版），问清账号定位与禁区。</span></li>
+    <li><b>跑一遍</b><span>AutoClip 里选平台模板，一次出 10–20 条候选。</span></li>
+    <li><b>人工筛</b><span>只留开头 3 秒有钩子的 5–8 条，这一步决定客户续不续费。</span></li>
+    <li><b>交给客户</b><span>一个网盘文件夹 + 一张表：每条对应的标题、话题标签、建议发布时间。</span></li>
+    <li><b>收反馈</b><span>48 小时内给 1 次免费修改，超出按 30/条 计。</span></li>
+  </ol>
+
+  <h2><span class="n">3</span>私信话术</h2>
+  <p class="sub">点右上角复制。别群发，一天发 10 条精准的，比发 100 条群发有效。</p>
+
+  <div class="script">
+    <div class="who"><span>场景 A · 更新不稳定的知识博主</span><button class="copy" data-c="a">复制</button></div>
+    <p id="s-a">看到你上一条视频还是 11 天前，应该是剪不过来。我这边做长视频切片，你录完丢链接给我，48 小时给你 10 条能直接发的竖屏短片，带字幕封面。前两条免费试，不合适不用给钱。</p>
+  </div>
+
+  <div class="script">
+    <div class="who"><span>场景 B · 播客主播</span><button class="copy" data-c="b">复制</button></div>
+    <p id="s-b">你的播客每期两个多小时，其实至少有 8 个片段能在抖音单独跑。我把它剪成竖屏短片，一条 120，你先要 5 条试试，觉得能用再谈包月。</p>
+  </div>
+
+  <div class="script">
+    <div class="who"><span>场景 C · 已经有剪辑但产量不够</span><button class="copy" data-c="c">复制</button></div>
+    <p id="s-c">你们现在一条片子从录到发大概要几天？我这边能接「切片」这一段：你给长视频，我出 10 条竖屏短视频 + 标题，48 小时。你团队只管发，不用再排剪辑的期。</p>
+  </div>
+
+  <h2><span class="n">4</span>被压价时怎么说</h2>
+  <div class="def">
+    <div><b>「别人 50 一条」</b>50 一条的通常不筛片段、不加字幕、不管封面。我给你的 10 条里有 5 条是能投流的，你可以先看两条再判断值不值。</div>
+    <div><b>「能不能先做，有效果再给钱」</b>可以先给两条试，试完按条结。我这边的成本是时间，不是素材，所以不能整月赊。</div>
+    <div><b>「我们内部有人剪」</b>那更合适——你内部的人做精细活，我负责把量堆起来。切片是体力活，不该占你正职的时间。</div>
+  </div>
+
+  <h2><span class="n">5</span>7 天行动表</h2>
+  <table class="plan">
+    <tr><th>天</th><th>做什么</th></tr>
+    <tr><td>D1</td><td><b>装好 AutoClip，跑通一条 1 小时视频</b>，导出 10 条，记下最慢的一步</td></tr>
+    <tr><td>D2</td><td><b>选出 3 条最好的当作品集</b>，写一页报价单（就用上面三档）</td></tr>
+    <tr><td>D3</td><td><b>私信 10 个目标博主</b>，带作品集链接，不推销只问要不要试</td></tr>
+    <tr><td>D4</td><td><b>复盘回复率</b>：低于 20% 就改开头第一句，别改价格</td></tr>
+    <tr><td>D5</td><td><b>接第一单散单</b>，把交付压在 48 小时内，超时就少收一半</td></tr>
+    <tr><td>D6</td><td><b>把交付物标准化</b>：网盘结构、表格模板、修改规则写死</td></tr>
+    <tr><td>D7</td><td><b>把 2 个散单客户转成包月</b>，现金流才算立住</td></tr>
+  </table>
+
+  <h2><span class="n">6</span>红线</h2>
+  <div class="warn">⚠ 别接「搬运号」的活：把别人的视频切片后当自己的发，是侵权，客户被投诉你会一起被追。只做「客户自己的内容」。</div>
+  <div class="warn">⚠ 别承诺播放量。你卖的是产能和选段眼光，不是流量。</div>
+  <div class="warn">⚠ 别把价格打到 50 一条。这一行的价是被同行自己打下来的，你守住 100，才有钱赚。</div>
+
+  <h2><span class="n">7</span>工具装在哪</h2>
+  <p class="sub">AutoClip 开源免费，桌面版内置了 Python 与 FFmpeg，装完就能用。</p>
+  <div class="def">
+    <div><b>下载</b>GitHub 仓库 Releases 里拿 Windows 的 -setup.exe 或 mac 的 .dmg</div>
+    <div><b>第一次跑</b>设置里选云端模型 key，或接本地 Ollama（完全离线、零成本）</div>
+    <div><b>出片</b>粘贴链接 → 选平台（抖音/小红书/TikTok）→ 选模板 → 生成</div>
+    <div><b>仓库</b><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">github.com/zhouxiaoka/autoclip</a>　MIT 许可，可商用</div>
+  </div>
+
+  <p class="note">本页由「夜秣git副业雷达」2026-12-04 榜单衍生 · 作者 夜秣 · 公众号「夜秣AI搞钱」<br>
+  报价为国内知识付费 / 短视频代运营的常见区间，按你的城市和案例上下浮动。</p>
+</div>
+
+<script>
+document.querySelectorAll(".copy").forEach(function(b){
+  b.onclick = function(){
+    var el = document.getElementById("s-" + b.dataset.c);
+    var t = el.innerText;
+    var done = function(){ b.textContent = "已复制"; setTimeout(function(){ b.textContent = "复制"; }, 1600); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(done).catch(function(){ fallback(t, done); });
+    } else { fallback(t, done); }
+  };
+});
+function fallback(t, done){
+  var ta = document.createElement("textarea");
+  ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); done(); }catch(e){ alert("复制失败，请手动选中"); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

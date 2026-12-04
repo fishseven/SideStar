@@ -1,0 +1,661 @@
+{
+ "date": "2026-12-04",
+ "scanned": 63,
+ "mode": "LITE",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "stablyai/orca",
+   "name": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "title": "Orca 让你用自己的订阅（Claude Code、Grok、Agy、Codex 等）驱动一支机器人集群，桌面端、移动端和远程运行时都能用。",
+   "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "plain": "说白了，这是一个「AI 员工宿舍」：你手上本来就有几个编程订阅，Orca 负责同时开十几个工位、让它们各干各的活，你在手机上看进度。等于把单线程的你，变成一个能同时派活的小组长。",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 155899,
+   "forks": 10008,
+   "gained": 14192,
+   "score": 63,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 3,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "把「一台机器跑十个 agent」的中文部署方案写透：配额怎么分、账号怎么隔离、任务冲突怎么回滚",
+   "buyer": "靠 AI 编程接单的自由开发者与小工作室",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "中",
+    "hook": "这不是一个能直接做副业的项目，但它能当你副业的「产能放大器」：先自己用，把接单速度翻倍；再把这套搭法卖给同行。",
+    "money": [
+     {
+      "model": "环境搭建交付",
+      "price": "¥1,500–4,000/次",
+      "how": "给自由开发者配好桌面端 + 远程运行时，交付账号隔离与配额分配 SOP"
+     },
+     {
+      "model": "小团队内训",
+      "price": "¥2,000/场",
+      "how": "2 小时讲「一个人怎么管十个 agent」，配模板工程"
+     }
+    ],
+    "first_step": "在自己机器上装好，用两个不同订阅开 4 个 workspace 跑同一个任务，记录配额消耗和失败率。这份数据就是你卖服务时最硬的证据。",
+    "steps": [
+     "D1：跑通 4 个并行任务，记录 token 消耗与失败率",
+     "D3：把踩到的坑写成 8 页中文 SOP（账号隔离、任务分派、回滚）",
+     "D5：发一篇《我用 10 个 AI 同时写代码，翻车了 3 次》，结尾留咨询入口",
+     "D7：接第一单远程搭建，¥1,500 起，交付 SOP + 1 小时答疑"
+    ],
+    "risk": "公司产品（Stably AI）迭代极快，接口和插件随时变；而且你自己得先有稳定订阅，别把它当成「零成本套利」。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "name": "Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "title": "一个面向漏洞挖掘与外部红队工作的 Claude Code 技能包：85 个技能、16 个斜杠命令、681 条已披露报告模式，覆盖 24 类核心漏洞，另含企业身份与基础设施相关模块。",
+   "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "plain": "说白了，这是给 AI 装了一套「安全测试老师的教案」：里面有 681 份别人交过的作业（已披露漏洞报告），AI 照着这些套路去查你系统里的窟窿。等于请了个记得所有旧案子的审计员。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 35111,
+   "forks": 3470,
+   "gained": 10237,
+   "score": 63,
+   "grade": "B",
+   "form": "Agent技能",
+   "hours": 2,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "补一层「授权与边界」：加域名白名单、只读模式、报告模板，让它从「能扫」变成「能交付且不越界」",
+   "buyer": "有资质的企业安全服务商、需要出具自查报告的公司",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "弱",
+    "hook": "技术上很猛，但这是今天唯一一个「越成功越危险」的项目。国内对外提供渗透测试需要资质，个人接单等于裸奔。",
+    "money": [
+     {
+      "model": "企业安全自查（须挂靠资质方）",
+      "price": "¥3,000–8,000/次",
+      "how": "只做授权范围内的自查与整改清单，不碰对外渗透"
+     }
+    ],
+    "first_step": "先别想着卖。拿它扫你自己一个开源项目，看它到底能查出什么、误报多少——这决定它对你有没有用。",
+    "steps": [
+     "D1：只在自己的仓库上跑，记录误报率",
+     "D3：整理一份「AI 安全自查能查什么 / 查不了什么」的清单",
+     "D7：真觉得好用，去找有资质的安服公司谈合作，别自己接单"
+    ],
+    "risk": "⚠ 合规红线：未授权扫描、对外渗透、出售攻击能力，在国内都可能触法。只建议用在自己的资产上。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "obra/superpowers",
+   "name": "superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "title": "一套 agentic skills 框架与软件开发方法论，真的能用。",
+   "desc_en": "An agentic skills framework & software development methodology that works.",
+   "plain": "说白了，它把「一个老工程师怎么带徒弟」写成了 AI 能读的规矩：先写计划、再写测试、再写代码、最后自查。等于给你的 AI 配了个爱较真的技术主管，不许它上来就乱写。",
+   "lang": "Shell",
+   "license": "MIT",
+   "stars": 332653,
+   "forks": 29811,
+   "gained": 6302,
+   "score": 61,
+   "grade": "B",
+   "form": "Agent技能",
+   "hours": 1,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "翻译成中文并补「国内技术栈版」：Java/Spring、Vue、微信小程序这些场景它完全没覆盖",
+   "buyer": "正在推 AI 编程的中小研发团队的技术负责人",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "中",
+    "hook": "方法论本身卖不出钱，但「把它变成你们团队能用的规矩」能卖。买家是技术负责人，不是程序员——他们要的是团队少返工，不是多一个工具。",
+    "money": [
+     {
+      "model": "团队工作流落地包",
+      "price": "¥699–1,999/团队",
+      "how": "中文规范 PDF + 3 套技术栈模板 + 一次 90 分钟线上讲解"
+     },
+     {
+      "model": "一对一流程改造",
+      "price": "¥300/小时",
+      "how": "帮一个团队把他们现有的 AI 编程流程改成可审计、可考核的"
+     }
+    ],
+    "first_step": "拿它跑一个你自己的真实需求（别用玩具项目），记录两个数字：「按流程走」比「直接让 AI 写」多花多少时间、少返工多少。这两个数字就是你唯一的销售话术。",
+    "steps": [
+     "D1：在自己的小项目上完整跑一遍 plan → test → code 流程",
+     "D2：把最卡的 5 个环节翻成中文，配截图",
+     "D4：写一篇《AI 编程为什么总返工》发出去，结尾放模板包",
+     "D6：把模板扩成 Java / Vue / 小程序三套",
+     "D7：挂 ¥699 起，先卖 3 份验证，卖不动说明买家还不痛"
+    ],
+    "risk": "33 万星意味着它已经烂大街，纯搬运零溢价。价值全在「本地化 + 陪跑」，而这需要你自己先真的用它交付过项目。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "cathrynlavery/diagram-design",
+   "name": "diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "title": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 与 Pi 的编辑级图表设计：54 种图型，输出自包含的 HTML + SVG，不用阴影，不用 Mermaid 那种糊弄。",
+   "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "plain": "说白了，它给 AI 装了个设计总监：不许画那种圆角框加投影的「PPT 味」流程图，必须一个强调色、1px 细线、所有坐标对齐 4px 网格。等于你要的是一张能直接进报告的图，而不是一张还得返工的草图。",
+   "lang": "HTML",
+   "license": "MIT",
+   "stars": 79029,
+   "forks": 5535,
+   "gained": 4878,
+   "score": 77,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 1,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "没有中文场景模板：政府申报、专精特新、中文咨询报告要的图，图型对但文案措辞和版式不对",
+   "buyer": "咨询顾问、项目申报代理、正在写 BP 的创业者",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "强",
+    "hook": "交付物是一张图：甲方看得懂、当场能判断好坏、决策链只有一个人。没有服务器、没有账号、没有售后，今晚做完就能收钱。",
+    "money": [
+     {
+      "model": "单张代做",
+      "price": "¥200–800/张",
+      "how": "客户给内容要点，你出 1 张可编辑 SVG + PNG，含 1 次修改"
+     },
+     {
+      "model": "材料配图套餐",
+      "price": "¥2,000–5,000/套",
+      "how": "BP 或申报书 8–12 张图成体系交付，统一配色与字体"
+     },
+     {
+      "model": "中文模板包",
+      "price": "¥99–299",
+      "how": "把最常用的 12 种图型做成中文示例 + 提示词，卖文件给同行"
+     }
+    ],
+    "first_step": "挑 3 种图（架构图、四象限、时间线），用你熟悉的行业内容各做一张，导出 PNG。这三张就是作品集，今晚就能发出去。",
+    "steps": [
+     "D1：做 3 张样图，必须用真实行业内容（别用 lorem ipsum）",
+     "D2：把提示词和导出流程写成 1 页 SOP，确保 15 分钟出一张",
+     "D3：在小红书 / 即刻发「AI 画的图为什么一眼假」＋3 张前后对比",
+     "D4：去创业者群、知识星球发「BP 配图，200 一张，当天出」",
+     "D5–7：接 2–3 单，把报价从「张」抬到「套」"
+    ],
+    "risk": "单价低、容易被压价。护城河不是工具，是你懂这一行的申报口径和投融资话术——所以第一单一定要接你熟的行业。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "zhouxiaoka/autoclip",
+   "name": "autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "title": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 切片与 MCP server，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "plain": "说白了，这是一台「长视频拆解机」：把两小时的访谈丢进去，它自己找出十个最有点的片段，切好、配上字幕、做好封面，还能照着你给的爆款样式仿一套模板。等于雇了个不睡觉的剪辑助理，一小时干完以前三天的活。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 21974,
+   "forks": 3064,
+   "gained": 4778,
+   "score": 85,
+   "grade": "S",
+   "form": "引擎库",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "它已经能出片，差的是「选题口味」：哪 10 个片段真的能爆，需要人按账号定位再筛一遍",
+   "buyer": "做知识付费的博主、中小主播、播客主",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "强",
+    "hook": "今天最扎实的一条现金流：买家明确（要发短视频的人）、单价明确（一条 100–150）、交付可标准化（一场直播 = 20 条）。工具免费、本地跑、自带中文文档，你不用付任何软件成本。",
+    "money": [
+     {
+      "model": "散单切片",
+      "price": "¥100–150/条",
+      "how": "客户给长视频链接，你出 5–10 条竖屏切片 + 字幕 + 封面，48 小时交付"
+     },
+     {
+      "model": "包月代剪",
+      "price": "¥800–2,000/月",
+      "how": "每周固定 20 条，含 2 次修改，适合稳定更新的知识博主"
+     },
+     {
+      "model": "直播切片代运营",
+      "price": "¥3,000–6,000/月",
+      "how": "主播下播后自动出片，你负责选段 + 发布 + 每周数据复盘"
+     }
+    ],
+    "first_step": "找一条你自己爱看的访谈（1 小时以上），用 AutoClip 跑出 10 条切片，挑 3 条发出去。这 3 条就是你的作品集——先证明工具能出片，再拿去报价。",
+    "steps": [
+     "D1：装好桌面版，跑通一条 1 小时视频，导出 10 条，记下哪一步最慢",
+     "D2：定 3 个套餐（散单 / 包月 / 代运营），写成一页报价单，发给自己看能不能一眼看懂",
+     "D3：在抖音、小红书找 10 个「更新不稳定」的知识博主，私信带样片，不推销只问「要不要试试」",
+     "D5：接第一单散单，把交付流程卡死在 48 小时内",
+     "D7：把 2 个散单客户转成包月，现金流才算真的立住"
+    ],
+    "risk": "工具免费开源，客户自己也能装——你卖的是「他没时间」和「你的选段眼光」，不是软件。别把价格打到 50 一条，那是在给自己挖坑，也在毁这一行的价。",
+    "asset": "切片代运营启动包（报价单 / 话术 / 交付 SOP）",
+    "assetUrl": "kit-autoclip.html",
+    "auto": false
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "mvanhorn/last30days-skill",
+   "name": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "title": "第一名 agentic 社交搜索引擎。一个 AI agent skill，跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源，研究任意话题的「过去 30 天」。",
+   "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "plain": "说白了，它是「过去一个月的全网嘴替」：你给一个人名或一家公司，它把这 30 天里 Reddit 的抱怨、X 的爆料、YouTube 的测评、招聘页的暗示全捞出来，写成一份带出处的简报。等于雇了个不睡觉的行业情报员。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 80558,
+   "forks": 7474,
+   "gained": 4623,
+   "score": 69,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 2,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "以英文源为主，中文语境（小红书、微博、知乎）完全没覆盖，国内访问 Reddit / X 还要解决网络",
+   "buyer": "投资机构分析师、出海卖家、做行业内容的自媒体",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "强",
+    "hook": "卖的不是报告，是「见客户前不心虚」。买方是天天要对外说话的人——投资人、销售、自媒体，他们最怕在饭桌上被问住。",
+    "money": [
+     {
+      "model": "单份情报简报",
+      "price": "¥300–800/份",
+      "how": "指定公司或赛道，48 小时交付 5–8 页带出处的简报"
+     },
+     {
+      "model": "月度订阅",
+      "price": "¥800–2,000/月",
+      "how": "每月 4 期固定赛道跟踪，含一次 30 分钟电话解读"
+     },
+     {
+      "model": "出海选品调研",
+      "price": "¥1,500–3,000/次",
+      "how": "用 Reddit / TikTok 的真实讨论验证一个品类的需求真伪"
+     }
+    ],
+    "first_step": "挑一个你熟的赛道，对着一家你「以为自己很了解」的公司跑一遍，整理成 3 页 PDF。这份东西能不能让人想付钱，你自己一眼就知道。",
+    "steps": [
+     "D1：跑通一次，解决 X / YouTube 凭据和网络问题（这一步最容易卡）",
+     "D2：定简报模板：结论先行 → 5 条证据 → 每条带出处链接",
+     "D3：免费给 3 个目标客户各做一份，只换一句真实反馈",
+     "D5：按反馈改成付费版，定价 ¥300/份起",
+     "D7：签下第一个月度订阅，把「一次性」变成「按月」"
+    ],
+    "risk": "数据源要 API 凭据，国内网络是硬门槛；更重要的是别把「AI 摘要」直接交出去——买家一眼看得出你有没有读过原文。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "p-e-w/heretic",
+   "name": "heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "title": "免训练的语言模型改造：去除审查、压制 slop、减少谄媚等等。",
+   "desc_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "plain": "说白了，它是给模型做「性格手术」的工具，不用重新训练，直接改权重让它不那么爱说教、不那么油。等于给一个过度礼貌的客服换了个直脾气的脑子。",
+   "lang": "Python",
+   "license": "AGPL-3.0",
+   "stars": 45416,
+   "forks": 8511,
+   "gained": 2043,
+   "score": 50,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 2,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "它改的不是「能不能用」，是「合不合规」——这一步没有安全的商业包装，怎么包都包不住",
+   "buyer": "无。不建议作为商业交付对象",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "弱",
+    "hook": "它是今天唯一一个「改了模型性格」的项目，而这一步在任何平台上都不是技术问题，是性质问题。",
+    "money": [],
+    "first_step": "不要动手。留个书签，等技术口径变成「风格微调」再说。",
+    "steps": [],
+    "risk": "⚠ AGPL-3.0（部署成网络服务也必须开源）+ 去审查内容双重不适合商业化。这不是「难卖」，是「别卖」。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "mattpocock/skills",
+   "name": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "title": "给真正的工程师用的 skills，直接来自我的 .agents 目录。",
+   "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
+   "plain": "说白了，一个 TypeScript 圈的名师把自己带徒弟用的「小抄」公开了：每个 skill 就是一段「遇到这类问题就这么干」的指令。等于把名师的备课笔记摊在桌上，谁都能抄。",
+   "lang": "Shell",
+   "license": "MIT",
+   "stars": 339138,
+   "forks": 28619,
+   "gained": 743,
+   "score": 67,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 1,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "面向英文 TypeScript 生态，中文教学场景零覆盖，而且内容本身全免费",
+   "buyer": "学 TypeScript 的前端、想系统化 AI 编程的工程师",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "中",
+    "hook": "33 万星说明内容已经免费泛滥，卖文件必死。能卖的只有「有人盯着你练」——训练营、陪跑、作业批改。",
+    "money": [
+     {
+      "model": "7 天训练营",
+      "price": "¥299–699/人",
+      "how": "每天 1 个 skill + 1 个作业，你批改并直播答疑"
+     }
+    ],
+    "first_step": "先自己用满 7 天，把每天「卡住的地方」记下来——那就是课程大纲，也是你和别的搬运号唯一的区别。",
+    "steps": [
+     "D1–3：自用并记录卡点",
+     "D5：把卡点整理成 7 天大纲",
+     "D7：开第一期，限 20 人，¥299，先跑通一次交付"
+    ],
+    "risk": "内容全免费，付费转化完全靠个人品牌。没有粉丝基础的话，先做三个月内容再谈卖课，否则开一期亏一期。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "andrewyng/openworker",
+   "name": "openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "title": "一个给日常工作的桌面应用，也是一套给你的 AI 想法供能的 Harness SDK。",
+   "desc_en": "",
+   "plain": "说白了，它是「装在自己电脑上的 AI 同事」：能读你的文件、开你的工具、跑你的命令，但每个敏感动作都要你点头。等于请了个能干但守规矩的助理，数据一步都不出你的机器。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 20244,
+   "forks": 2912,
+   "gained": 291,
+   "score": 69,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "通用工具，缺行业技能包：财务对账、招投标、外贸单证这些具体活儿，没人给它写",
+   "buyer": "有数据合规顾虑的中小企业老板",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "中",
+    "hook": "卖点不是 AI 多强，是「数据不出门」。这一个理由，足够让一家 50 人的公司掏出几千块——因为他们真正怕的是合规，不是效率。",
+    "money": [
+     {
+      "model": "本地部署交付",
+      "price": "¥3,000–8,000/家",
+      "how": "远程或上门装好，配 Ollama 或客户自有 key，交付 3 个行业技能包"
+     },
+     {
+      "model": "按年运维",
+      "price": "¥1,000–2,000/年",
+      "how": "每月一次巡检 + 微信答疑，续费率是这行的命"
+     }
+    ],
+    "first_step": "在自己电脑上装好，接本地 Ollama，跑一个「把这份合同里的风险条款挑出来」，录屏 3 分钟。这段录屏就是你的全部销售物料。",
+    "steps": [
+     "D1：装好并跑通一个本地任务，录屏",
+     "D2：挑一个你熟的行业，写 3 个技能包（提示词 + 流程 + 检查清单）",
+     "D4：找 5 家你认识的中小企业，发录屏 + 报价，不解释技术",
+     "D7：签第一单，按「远程 + 固定范围」报，别承诺上门"
+    ],
+    "risk": "Windows 版还没代码签名，安装会被 SmartScreen 拦；客户 IT 环境千差万别，交付时间极容易失控——先按固定范围报价，超出另算。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "TauricResearch/TradingAgents",
+   "name": "TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "title": "TradingAgents：走向智能体化的金融研究。",
+   "desc_en": "TradingAgents: Towards Agentic Finance Research",
+   "plain": "说白了，它把一个投研团队拆成了几个 AI 角色：分析师看财报、研究员辩论多空、交易员下单、风控挑刺，最后投票出一个结论。等于给你的策略配了一个不吵架的投研小组。",
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "stars": 124837,
+   "forks": 23857,
+   "gained": 212,
+   "score": 57,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 3,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [],
+   "how": [],
+   "gap": "它输出的是「研究过程」，不是「投资建议」；离能卖还差合规资质和实盘验证",
+   "buyer": "私募 / 投研团队（需合规资质），或个人自用",
+   "why": "",
+   "self": "",
+   "pack": "",
+   "hustle": {
+    "verdict": "弱",
+    "hook": "多 agent 投研流水线是好东西，但它输出的是「研究过程」，不是「投资建议」——而后者需要牌照。",
+    "money": [
+     {
+      "model": "多 agent 投研流水线部署（限有资质机构）",
+      "price": "¥5,000–20,000/次",
+      "how": "给私募或券商研究所部署，交付流程文档与回测脚本"
+     }
+    ],
+    "first_step": "先自己跑一只你熟的票，只看它的「空方辩论记录」。如果你读完觉得「它说得比我好」，那才说明这东西有料。",
+    "steps": [
+     "D1：跑通一只票，读辩论记录而不是结论",
+     "D3：写一篇《让 4 个 AI 吵一只票，它们吵出了什么》",
+     "D7：只把它当内容素材和自用工具，别卖建议"
+    ],
+    "risk": "⚠ 无牌照不得提供投资建议；模型幻觉在金融场景的代价是真金白银。这个项目适合「自用 + 内容」，不适合「卖服务」。",
+    "asset": "",
+    "assetUrl": "",
+    "auto": false
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "VoltAgent/awesome-design-md",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "desc": ""
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "reason": "综合 56 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "toeverything/AFFiNE",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/CLI-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Infisical/infisical",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "cursor/plugins",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Universidade-Livre/ciencia-da-computacao",
+   "reason": "综合 60 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "google-labs-code/stitch-skills",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "yc-software/qm",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "erkamyaman/rust-anything",
+   "reason": "综合 66 分（A 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "reason": "综合 74 分（A 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "huami1314/GestaltX",
+   "reason": "综合 55 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "4lwayz/portwatch-vi",
+   "reason": "综合 61 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "Hut-hzf/ung220z-tool",
+   "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+   "desc": ""
+  },
+  {
+   "full_name": "wrong-nebula/forma",
+   "reason": "综合 39 分（C 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "nvdriver/nvdriver",
+   "reason": "综合 54 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "EL4CTEO/fast-anything",
+   "reason": "综合 69 分（A 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "pithings/unkernel",
+   "reason": "综合 44 分（C 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "reason": "综合 51 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "simplexai-labs/linger",
+   "reason": "综合 54 分（B 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "reason": "综合 34 分（C 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/formal-math",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 48299,
+  "strong": 3,
+  "avg_score": 66.1
+ },
+ "built_at": "2026-12-04T23:44:53"
+}

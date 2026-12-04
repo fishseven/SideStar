@@ -1,0 +1,14 @@
+# 缓存与临时产物
+__pycache__/
+*.pyc
+.DS_Store
+
+# 雷达的中间产物（体积大、可重算）
+tools/radar/data/reports/
+tools/radar/data/history/
+tools/radar/data/todo_translate.json
+tools/radar/data/translate.json
+
+# 本地凭据：token 只放 GitHub Secrets，绝不入库
+tools/radar/config.local.json
+.env

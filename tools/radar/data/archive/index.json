@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "date": "2026-12-04",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 63,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "elementalsouls/Claude-BugHunter",
+    "obra/superpowers",
+    "cathrynlavery/diagram-design",
+    "zhouxiaoka/autoclip",
+    "mvanhorn/last30days-skill",
+    "mattpocock/skills",
+    "andrewyng/openworker",
+    "ravindu644/Droidspaces-OSS",
+    "ersinkoc/phonebox",
+    "erkamyaman/rust-anything"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-04T23:36:40"
+}
