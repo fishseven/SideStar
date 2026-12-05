@@ -103,6 +103,16 @@ jobs:
           RADAR_ALLOW_LOW_GAIN: ${{ inputs.force && '1' || '' }}
         run: python build.py
 
+      # 小红书没有面向个人的发布接口，这一步只做「一分钟能发出去」的内容包：
+      # 1080x1440 封面图 + 可直接粘贴的文案，落在 share/ 目录跟着 Pages 上线。
+      - name: 生成小红书内容包
+        if: steps.gate.outputs.skip != 'true'
+        run: |
+          # runner 默认不带中文字体，不装的话封面图上的中文全是方块
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python make_share.py
+
       - name: 提交并推送
         if: steps.gate.outputs.skip != 'true'
         run: |

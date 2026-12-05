@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-05 小红书内容包</title>
+<style>
+  :root{--bg:#0b0d10;--card:#131820;--line:#1e2733;--txt:#e8edf3;--dim:#8b98a8;--acc:#3ddc84}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--bg);color:var(--txt);max-width:560px;
+    font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    padding:20px 16px 60px}
+  h1{font-size:19px;margin:0 0 4px}
+  .meta{color:var(--dim);font-size:13px;margin-bottom:14px}
+  .shot{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+  .noimg{padding:40px;text-align:center;color:var(--dim);border:1px dashed var(--line);border-radius:14px}
+  .tip{color:var(--dim);font-size:12.5px;margin:10px 0 22px;text-align:center}
+  h2{font-size:14px;color:var(--dim);font-weight:600;margin:22px 0 8px;letter-spacing:.4px}
+  .txt{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:14px;white-space:pre-wrap;font-size:14px;line-height:1.75;
+    max-height:340px;overflow:auto;-webkit-user-select:text;user-select:text}
+  button{width:100%;margin-top:10px;padding:13px;border-radius:12px;border:none;
+    background:var(--acc);color:#07110b;font-size:16px;font-weight:700;
+    font-family:inherit;cursor:pointer;transition:opacity .15s}
+  button:active{opacity:.8}
+  .hist{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .hist a{color:var(--dim);text-decoration:none;font-size:13px;padding:6px 11px;
+    border:1px solid var(--line);border-radius:999px}
+  .hist a.cur{color:#07110b;background:var(--acc);border-color:var(--acc);font-weight:700}
+</style></head><body>
+  <h1>小红书内容包</h1>
+  <div class="meta">2026-12-05　长按图片保存 → 复制文案 → 贴上就能发</div>
+  <img class="shot" src="2026-12-05.png" alt="2026-12-05 榜单">
+  <div class="tip">图是 1080×1440（3:4），手机里长按可直接存</div>
+  <h2>文案</h2>
+  <div class="txt" id="txt">今天涨最快的 10 个项目，哪个你能用上
+
+每天把 GitHub 涨星榜翻一遍，只挑我自己愿意上手试的。
+
+今天 10 个里，3 个不写代码也能用，其余都得装环境。
+
+01 Decepticon　+28 star
+一套现成能力，只缺个界面 · 半天以上 · 要装到本地
+第 1 步：按 README 装依赖（这一步最容易卡住）
+
+02 TelemetryCleaner
+一套现成能力，只缺个界面 · 半天以上 · 要装到本地
+第 1 步：按 README 装依赖（这一步最容易卡住）
+
+03 chat-demo
+网页工具，打开就能用 · 两小时内
+第 1 步：打开作者给的网址（或自己部署一份）
+
+挑一个今天就能试的，明天接着翻。
+
+#AI工具 #GitHub #效率工具 #独立开发 #AI
+</div>
+  <button id="copy">复制文案</button>
+  <h2>近 7 期</h2>
+  <div class="hist"><a class="h cur" href="#2026-12-05">2026-12-05</a></div>
+<script>
+  var txt = document.getElementById('txt').innerText;
+  document.getElementById('copy').onclick = async function () {
+    var b = this, old = b.textContent;
+    try { await navigator.clipboard.writeText(txt); }
+    catch (e) {
+      var ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    b.textContent = '已复制，去小红书粘贴';
+    setTimeout(function () { b.textContent = old; }, 1800);
+  };
+</script>
+</body></html>
