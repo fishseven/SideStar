@@ -1,19 +1,27 @@
 # SideStar · GitHub 涨星雷达
 
-每天早上 9 点自动抓取前一天 GitHub 新增 star 最多的 10 个**个人项目**（剔掉官方、基金会、大厂、高校仓库和纯清单合集），
-排成一份可回看的榜，并判断其中哪些能做成副业。
+每天早上 9 点抓取前一天 GitHub 新增 star 最多的 10 个**个人项目**（剔掉官方、基金会、大厂、高校仓库和纯清单合集），
+排成一份能回看的榜，并且**回答一个问题：这些项目里，哪个你现在就能用上。**
 
-- 榜单一：涨星榜（原文 / 直译 / 说人话 / 能干什么 / 差哪一步就能卖 / 卖给谁）
-- 榜单二：副业方案（变现口径、报价、第一步、7 天路径）
-- 榜单三：历史存档，按日期回看，一天一份
+不是「哪个能拿去赚钱」——那是上一版。这一版赌的是：**先让人真的用起来，比先教人赚钱更能留住人。**
+
+- **榜单**：每张卡片给「多久能试出来 / 要不要装环境 / 第 1 步做什么」，再展开是能干什么、怎么装、要注意什么
+- **清单**：点 ☆ 收藏，攒成自己的试用待办，存本地浏览器，可一键复制
+- **免费**：常驻的免费资源页（免费额度、在线直接试、开源替代、免费素材），不随日期变
+- **历史**：按日期回看，一天一份
 
 ## 目录
 
 ```
 index.html              主页面（单文件，无外部依赖）
-data.js                 所有日期的数据，由 build.py 生成，别手改
+data.js                 所有日期的数据 + 免费资源，由 build.py 生成，别手改
 data/days/*.json        每天一份的原始数据
-content/                人工精修内容（可选）：analysis-<日期>.json / hustle-<日期>.json
+content/
+  analysis-<日期>.json   人工中文内容（直译 / 说人话 / 能干什么 / 怎么装）
+  trial-<日期>.json      人工试用信息（多久能试、要什么前置、适合谁）
+  hustle-<日期>.json     变现方案（可选，页面上是次要信息）
+  free-resources.json    「免费」页的常驻内容
+feed.xml                RSS，build.py 生成
 build.py                把 last_picks.json + content 拼成 data.js
 tools/radar/            抓取与评分引擎（vendored，不依赖本机环境）
   scripts/              radar.py 主入口
@@ -37,32 +45,41 @@ tools/radar/            抓取与评分引擎（vendored，不依赖本机环境
 `cron: 0 1 * * *`（UTC）＝ 北京时间 09:00：
 
 1. `radar.py run --top 10` 抓取、打分、按涨星排序，写 `tools/radar/data/last_picks.json`
-2. `build.py` 把它拼成 `data/days/<日期>.json` 并重生成 `data.js`
+2. `build.py` 把它拼成 `data/days/<日期>.json`，重生成 `data.js` 和 `feed.xml`
 3. bot 提交推送，Pages 自动重新发布
 
-## 关于文案质量
+## 三种「试用信息」从哪来
 
-自动化只做**规则翻译兜底**：直译能读，副业层由评分反推（页面上标「自动版」，报价一栏不编数字）。
+| 来源 | 什么时候用 | 效果 |
+|---|---|---|
+| `content/trial-<日期>.json` | 有人工补过 | 时间、前置条件、第 1 步都是准的 |
+| `content/analysis-<日期>.json` 的 `how` | 有中文内容但没写试用信息 | 第 1 步直接取安装步骤的第一条 |
+| 自动兜底 | 无人介入的自动跑 | 工时反推耗时，形态反推「要不要装环境」，第 1 步给一句通用指引 |
 
-想要每期都是人工精修的水平，就在本地补两份文件，再重建：
+自动兜底那一档，页面会少「为什么值得试」这句话，卡片也标着「自动版」——**承认是机器判的，不要假装成人工分析。**
+
+## 补一期人工内容
 
 ```bash
-# 1. 按 last_picks.json 里 10 个项目，写 content/analysis-<日期>.json 和 hustle-<日期>.json
-# 2. 合并进榜单
+# 1. 按 tools/radar/data/last_picks.json 里的 10 个项目，写
+#    content/analysis-<日期>.json（zh/plain/usage/how/gap）
+#    content/trial-<日期>.json（time_min/need/roles/where/why_try/note）
+# 2. 重建（build.py 会直接读这两份，不依赖 radar 的 analyze 合并）
 cd tools/radar && python scripts/radar.py analyze --file ../../content/analysis-<日期>.json
-# 3. 重建页面数据
 cd ../.. && python build.py
-# 4. 提交
-git add -A && git commit -m "polish: <日期>" && git push
+# 3. 提交流程：开分支 → 合并，不要直接改 main
+git checkout -b feat/<主题> && git add -A && git commit -m "<主题>"
+git checkout main && git merge --no-ff feat/<主题> && git push
 ```
 
-## 两个已知的坑
+## 已知的坑
 
-- **定时不准时**：GitHub 的 cron 高峰期会延迟几分钟到半小时，跨零点附近尤其明显。要精确到分钟得换成外部调度（如 Vercel Cron）。
-- **60 天没提交会被暂停**：GitHub 会停掉长期无活动的仓库的定时任务，到时候在 Actions 页面点一下 Enable 即可（这个仓库每天自动提交，正常情况下不会触发）。
-- **同一天重跑会换榜**：冷却机制会把当天已推过的项目挡掉，替补进来的往往是刚起步的弱项目。要刷新数字又不想换榜，先备份 `tools/radar/data/last_picks.json`，跑完再还原。
+- **定时不准时**：GitHub 的 cron 高峰期会延迟几分钟到半小时。要精确到分钟得换外部调度（如 Vercel Cron）。
+- **60 天没提交会被暂停**：GitHub 会停掉长期无活动仓库的定时任务，去 Actions 页面点 Enable 即可（这个仓库每天自动提交，正常不会触发）。
+- **同一天重跑会换榜**：冷却机制会把当天已推过的项目挡掉，替补进来的往往是刚起步的弱项目。工作流默认挡掉同日重跑，要重跑必须勾 `force`。
+- **`radar.py analyze` 只合并部分字段**：`usage` / `how` 会被丢掉。`build.py` 因此额外直读 `content/analysis-*.json`，别把这段删了。
 
 ## 许可与免责
 
 抓取的数据来自 GitHub 公开 API，仅作学习与选品参考。
-副业建议不构成任何收益承诺；涉及付费墙绕过、去审查、金融荐股类项目一律不收。
+页面上的免费额度信息以各家官网为准，这里刻意不写死数字。涉及付费墙绕过、去审查、金融荐股类项目一律不收。

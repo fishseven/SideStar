@@ -1,0 +1,135 @@
+{
+  "_说明": "常驻免费清单，不随日期变。只收「门槛低、能长期白用」的，额度一律不写死数字——政策会变，写死就是骗人。",
+  "updated": "2026-12-05",
+  "groups": [
+    {
+      "title": "免费额度 · 不用付钱先跑起来",
+      "sub": "注册就能用，个人做小项目基本够，超了再谈钱",
+      "items": [
+        {
+          "name": "Google AI Studio",
+          "for": "想试大模型、不想先绑卡的人",
+          "free": "Gemini 有长期免费额度，网页上直接对话和调 API 都行",
+          "url": "https://aistudio.google.com/",
+          "note": "免费档有频率限制，做 demo 够，别拿它扛正式业务"
+        },
+        {
+          "name": "GitHub Copilot Free",
+          "for": "写代码的人",
+          "free": "个人账号有免费档，补全和对话都有额度",
+          "url": "https://github.com/features/copilot",
+          "note": "额度每月刷新，重活还是要付费档"
+        },
+        {
+          "name": "Cloudflare Workers",
+          "for": "想部署小工具、小 API 的人",
+          "free": "免费额度足够跑个人项目和 demo，带自定义域名",
+          "url": "https://workers.cloudflare.com/",
+          "note": "静态站可以直接上 Pages，连服务器都不用买"
+        },
+        {
+          "name": "Supabase",
+          "for": "要给小工具加数据库和登录的人",
+          "free": "免费层含数据库、存储、登录，做原型完全够",
+          "url": "https://supabase.com/",
+          "note": "免费项目长期不用会被暂停，重要数据记得导出"
+        },
+        {
+          "name": "Vercel Hobby",
+          "for": "前端想一键上线的人",
+          "free": "个人项目免费托管，推代码就自动部署",
+          "url": "https://vercel.com/",
+          "note": "商用要换付费档，别拿 Hobby 接客户项目"
+        }
+      ]
+    },
+    {
+      "title": "在线直接试 · 连装都不用装",
+      "sub": "浏览器打开就能跑，适合先看看效果再决定要不要动手",
+      "items": [
+        {
+          "name": "Hugging Face Spaces",
+          "for": "想看各种 AI demo 实际效果",
+          "free": "几千个公开 demo 直接点开用，不用注册也能试一部分",
+          "url": "https://huggingface.co/spaces",
+          "note": "免费实例会排队，慢是正常的"
+        },
+        {
+          "name": "Google Colab",
+          "for": "想跑 Python / 跑模型但没显卡",
+          "free": "免费 GPU 时长，Notebook 里直接跑，环境都配好了",
+          "url": "https://colab.research.google.com/",
+          "note": "闲置会断连，长任务要勤存盘"
+        },
+        {
+          "name": "Kaggle Notebooks",
+          "for": "数据分析和跑开源模型",
+          "free": "免费 GPU/TPU 时长，数据集直接挂载",
+          "url": "https://www.kaggle.com/code",
+          "note": "比 Colab 的时长给得大方些，但每周有上限"
+        }
+      ]
+    },
+    {
+      "title": "开源替代 · 把付费订阅换掉",
+      "sub": "功能不一定全，但不用月付，数据还在自己手里",
+      "items": [
+        {
+          "name": "AutoClip",
+          "for": "想剪短视频切片但不想订 OpusClip",
+          "free": "本地跑，零订阅，自带中文文档",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "note": "要自己的电脑跑得动，慢一点但不要钱"
+        },
+        {
+          "name": "Penpot",
+          "for": "画原型、做设计稿",
+          "free": "开源自托管的 Figma 替代，网页版可免费用",
+          "url": "https://penpot.app/",
+          "note": "协作体验比 Figma 糙一些，个人用够了"
+        },
+        {
+          "name": "n8n",
+          "for": "想把重复流程自动化",
+          "free": "开源自托管，替代 Zapier 的按次收费",
+          "url": "https://n8n.io/",
+          "note": "要自己部署，不会 Docker 的话先看它的云版试用"
+        },
+        {
+          "name": "Immich",
+          "for": "想摆脱云相册订阅",
+          "free": "开源自托管的相册，手机自动备份",
+          "url": "https://immich.app/",
+          "note": "需要一台常年开机的机器或 NAS"
+        },
+        {
+          "name": "Umami",
+          "for": "想给网站看访问数据",
+          "free": "开源自托管的统计，比 GA 轻，不折腾 Cookie 同意",
+          "url": "https://umami.is/",
+          "note": "也有官方托管版，量小的时候免费"
+        }
+      ]
+    },
+    {
+      "title": "免费素材 · 不用再找授权",
+      "sub": "商用可用，但每家的授权条款不一样，用前扫一眼",
+      "items": [
+        {
+          "name": "Unsplash / Pexels",
+          "for": "配图、做封面",
+          "free": "免费可商用，不用署名（建议还是标一下来源）",
+          "url": "https://unsplash.com/",
+          "note": "别整批下载再原样转卖，那是违反条款的"
+        },
+        {
+          "name": "Iconify",
+          "for": "图标、界面素材",
+          "free": "二十多万个开源图标，一套 API 直接取",
+          "url": "https://iconify.design/",
+          "note": "不同图标集授权不同，商用前看清那一套的协议"
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080b10">
-<title>GitHub 涨星雷达 · 副业版</title>
+<title>GitHub 涨星雷达 · 每日试用清单</title>
+<meta name="description" content="每天 10 个 GitHub 上涨得最快的新项目，标清多久能试出来、要不要装环境、适不适合不写代码的人。免费、不用注册、每天 9 点更新。">
+<link rel="alternate" type="application/rss+xml" title="GitHub 涨星雷达" href="feed.xml">
 <style>
 :root{
   --bg:#080b10; --bg2:#0d121a; --card:#111823; --card2:#151d2a;
@@ -30,7 +32,7 @@ body{
   color:var(--txt);
   font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;
   font-size:15px; line-height:1.6;
-  padding-bottom:calc(72px + env(safe-area-inset-bottom));
+  padding-bottom:calc(48px + env(safe-area-inset-bottom));
   transition:background .3s,color .3s;
 }
 html[data-theme="light"] body{
@@ -39,26 +41,30 @@ html[data-theme="light"] body{
     var(--bg);
 }
 .wrap{max-width:560px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
 
 /* ---------- header ---------- */
 header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
   background:var(--bg);
   background:color-mix(in srgb,var(--bg) 84%, transparent);
   border-bottom:1px solid var(--line);transition:background .25s}
-.hd-hero{padding:4px 0 12px;overflow:hidden;
-  transition:max-height .28s ease, opacity .18s ease, padding .28s ease;max-height:120px;opacity:1}
-header.mini .hd-hero{max-height:0;opacity:0;padding:0}
-header.mini .hd-top{padding:8px 0 4px}
 .hd-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0 10px}
 .brand{display:flex;align-items:center;gap:8px;min-width:0}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc);flex:none}
 .brand b{font-size:13px;letter-spacing:.12em;font-weight:700;color:var(--txt2);white-space:nowrap}
+.hd-btns{display:flex;gap:8px;flex:none}
 .icon-btn{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--card);
-  color:var(--txt2);display:grid;place-items:center;cursor:pointer;font-size:15px;flex:none}
+  color:var(--txt2);display:grid;place-items:center;cursor:pointer;font-size:14px;flex:none;
+  font-family:inherit;padding:0}
 .icon-btn:active{transform:scale(.94)}
-
-.hd-hero{padding:4px 0 12px}
-h1{font-size:23px;line-height:1.35;margin:0;letter-spacing:-.02em;font-weight:800}
+.hd-hero{padding:4px 0 12px;overflow:hidden;
+  transition:max-height .28s ease, opacity .18s ease, padding .28s ease;max-height:140px;opacity:1}
+header.mini .hd-hero{max-height:0;opacity:0;padding:0}
+header.mini .hd-top{padding:8px 0 4px}
+/* 进到清单/免费/历史，标题就不再占屏——那三页要的是信息，不是口号 */
+header.aux .hd-hero{max-height:0;opacity:0;padding:0}
+header.nodate .dates{display:none}
+h1{font-size:23px;line-height:1.38;margin:0;letter-spacing:-.02em;font-weight:800}
 h1 em{font-style:normal;color:var(--acc)}
 .hd-sub{color:var(--dim);font-size:12.5px;margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
 .hd-sub span{display:inline-flex;align-items:center;gap:4px}
@@ -76,20 +82,24 @@ h1 em{font-style:normal;color:var(--acc)}
 
 /* ---------- tabs ---------- */
 .tabs{display:flex;gap:4px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;
-  padding:4px;margin:4px 0 18px}
-.tab{flex:1;text-align:center;padding:9px 4px;border-radius:10px;font-size:13px;font-weight:600;
-  color:var(--dim);cursor:pointer;transition:.18s;border:none;background:none;font-family:inherit}
+  padding:4px;margin:4px 0 16px}
+.tab{flex:1;text-align:center;padding:9px 2px;border-radius:10px;font-size:13px;font-weight:600;
+  color:var(--dim);cursor:pointer;transition:.18s;border:none;background:none;font-family:inherit;
+  white-space:nowrap}
 .tab.on{background:var(--card);color:var(--txt);box-shadow:var(--shadow)}
+.tab .badge{display:inline-block;min-width:16px;padding:0 4px;margin-left:3px;border-radius:8px;
+  background:var(--acc);color:#07130d;font-size:10px;font-weight:800;line-height:15px;vertical-align:1px}
+.tab .badge.hide{display:none}
 
 /* ---------- summary ---------- */
-.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
 .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.st .k{font-size:10.5px;color:var(--dim);letter-spacing:.04em}
+.st .k{font-size:10px;color:var(--dim);letter-spacing:.02em;white-space:nowrap}
 .st .v{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
 .st .v.a{color:var(--acc)} .st .v.b{color:var(--blue)} .st .v.w{color:var(--warn)}
 
 /* ---------- today's pick ---------- */
-.pick{margin:2px 0 16px;padding:14px 16px;border-radius:14px;cursor:pointer;
+.pick{margin:2px 0 14px;padding:14px 16px;border-radius:14px;cursor:pointer;
   background:linear-gradient(135deg,rgba(61,220,151,.16),rgba(91,200,255,.07));
   border:1px solid rgba(61,220,151,.32);position:relative;overflow:hidden}
 .pick:active{transform:scale(.995)}
@@ -97,6 +107,16 @@ h1 em{font-style:normal;color:var(--acc)}
 .pk-n{font-size:20px;font-weight:800;margin-top:3px;letter-spacing:-.02em}
 .pk-w{font-size:12.5px;color:var(--txt2);margin-top:5px;line-height:1.6}
 .pk-go{font-size:12px;color:var(--acc);font-weight:700;margin-top:8px}
+
+/* ---------- filter chips ---------- */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--txt2);
+  border-radius:999px;padding:6px 10px;font-size:12px;font-family:inherit;cursor:pointer;
+  transition:.15s;white-space:nowrap}
+.chip.on{background:rgba(61,220,151,.14);border-color:var(--acc-d);color:var(--acc);font-weight:700}
+.chip .c{color:var(--dim);font-size:11px;margin-left:3px}
+.chip.on .c{color:var(--acc)}
 
 /* ---------- project card ---------- */
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
@@ -119,13 +139,32 @@ h1 em{font-style:normal;color:var(--acc)}
 .gain .l{font-size:10px;color:var(--dim)}
 .plain{font-size:13.5px;color:var(--txt2);margin:10px 0 0;line-height:1.65}
 .plain b{color:var(--txt);font-weight:650}
-.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+
+/* ---------- 试一下 区块：这是整个页面最重要的一块 ---------- */
+.trybox{margin-top:12px;border-radius:12px;padding:11px 12px;background:var(--card2);
+  border:1px solid var(--line);border-left:3px solid var(--acc-d)}
+.trybox.warn{border-left-color:var(--warn)}
+.try-h{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.tb{font-size:10.5px;font-weight:700;padding:2.5px 8px;border-radius:6px;white-space:nowrap;
+  background:var(--card);border:1px solid var(--line);color:var(--txt2)}
+.tb.fast{color:var(--acc);border-color:rgba(61,220,151,.3);background:rgba(61,220,151,.09)}
+.tb.mid{color:var(--blue);border-color:rgba(91,200,255,.3);background:rgba(91,200,255,.08)}
+.tb.slow{color:var(--warn);border-color:rgba(245,184,73,.3);background:rgba(245,184,73,.08)}
+.tb.stop{color:var(--red);border-color:rgba(255,122,122,.32);background:rgba(255,122,122,.09)}
+.tb.where{color:var(--dim)}
+.try-w{font-size:13px;color:var(--txt);line-height:1.6;font-weight:600}
+.try-f{font-size:12px;color:var(--dim);margin-top:7px;line-height:1.55;display:flex;gap:6px}
+.try-f b{color:var(--txt2);font-weight:600;flex:none}
+
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
 .tag{font-size:11px;padding:2.5px 8px;border-radius:7px;background:var(--card2);
   border:1px solid var(--line);color:var(--txt2);white-space:nowrap}
 .tag.acc{color:var(--acc);border-color:rgba(61,220,151,.35);background:rgba(61,220,151,.09)}
 .tag.blu{color:var(--blue);border-color:rgba(91,200,255,.3);background:rgba(91,200,255,.08)}
 .tag.wrn{color:var(--warn);border-color:rgba(245,184,73,.3);background:rgba(245,184,73,.08)}
 .tag.red{color:var(--red);border-color:rgba(255,122,122,.3);background:rgba(255,122,122,.08)}
+button.tag{font-family:inherit;cursor:pointer;line-height:1.6}
+button.tag:active{transform:scale(.96)}
 
 .expand{margin-top:12px;border-top:1px dashed var(--line);padding-top:0}
 .expand>summary{list-style:none;cursor:pointer;font-size:12.5px;color:var(--acc);
@@ -137,43 +176,69 @@ h1 em{font-style:normal;color:var(--acc)}
 @keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 
 .sec{margin-top:12px}
-.sec h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;color:var(--dim);font-weight:700;text-transform:uppercase}
+.sec h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;color:var(--dim);font-weight:700;
+  text-transform:uppercase}
 .sec ul{margin:0;padding-left:16px}
 .sec li{font-size:13px;color:var(--txt2);margin-bottom:4px;line-height:1.6}
 .sec p{margin:0;font-size:13px;color:var(--txt2);line-height:1.65}
 .sec p b{color:var(--txt)}
-.quote{border-left:2px solid var(--acc-d);padding-left:10px;margin:0;font-size:13px;color:var(--txt2)}
-.hl{background:rgba(61,220,151,.10);border:1px solid rgba(61,220,151,.22);border-radius:10px;
-  padding:10px 12px;font-size:13px;color:var(--txt);line-height:1.6}
+.quote{border-left:2px solid var(--acc-d);padding-left:10px;margin:0;font-size:12.5px;color:var(--dim)}
+.steps{counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding-left:26px;font-size:13px;color:var(--txt2);
+  margin-bottom:8px;line-height:1.6}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:18px;height:18px;
+  border-radius:5px;background:var(--card2);border:1px solid var(--line);color:var(--acc);
+  font-size:10.5px;font-weight:800;display:grid;place-items:center}
 
-/* ---------- hustle card ---------- */
-.hcard{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);
-  border-radius:var(--r);padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
-.hhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.hhead h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.01em}
-.verdict{font-size:11px;font-weight:800;padding:3px 9px;border-radius:7px;letter-spacing:.04em}
-.v-strong{color:#07130d;background:var(--acc)}
-.v-mid{color:#1a1205;background:var(--warn)}
-.v-weak{color:var(--dim);background:var(--card2);border:1px solid var(--line)}
-.hsub{font-size:12px;color:var(--dim);margin-top:4px;font-family:ui-monospace,monospace;overflow-wrap:anywhere}
-.hook{font-size:14px;line-height:1.7;color:var(--txt);margin:12px 0 0;padding:12px 13px;
-  background:rgba(61,220,151,.07);border:1px solid rgba(61,220,151,.16);border-radius:11px}
-.money{margin-top:12px}
-.mrow{padding:10px 0;border-bottom:1px solid var(--line)}
-.mrow:last-child{border-bottom:none}
-.mrow .mh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-.mrow .mn{font-size:13px;color:var(--txt);font-weight:650}
-.mrow .mp{font-size:13.5px;color:var(--acc);font-weight:800;white-space:nowrap;flex:none;
-  font-variant-numeric:tabular-nums}
-.mrow .md{font-size:12px;color:var(--dim);margin-top:3px;line-height:1.6}
-.steps{counter-reset:s;margin:12px 0 0;padding:0;list-style:none}
-.steps li{counter-increment:s;position:relative;padding-left:30px;font-size:13px;color:var(--txt2);
-  margin-bottom:9px;line-height:1.6}
-.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:20px;height:20px;
-  border-radius:6px;background:var(--card2);border:1px solid var(--line);color:var(--acc);
-  font-size:11px;font-weight:800;display:grid;place-items:center}
-.risk{font-size:12.5px;color:var(--warn);background:rgba(245,184,73,.07);
-  border:1px solid rgba(245,184,73,.2);border-radius:10px;padding:9px 11px;margin-top:12px;line-height:1.6}
+/* 想接活：从主叙事降级成可选的一段 */
+.earn{margin-top:12px;border-radius:11px;border:1px dashed var(--line);padding:10px 12px}
+.earn .eh{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.earn .eh span.t{font-size:11px;color:var(--dim);letter-spacing:.04em;font-weight:700}
+.vd{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px}
+.vd.v-strong{color:#07130d;background:var(--acc)}
+.vd.v-mid{color:#1a1205;background:var(--warn)}
+.vd.v-weak{color:var(--dim);background:var(--card);border:1px solid var(--line)}
+.earn p{margin:0;font-size:12.5px;color:var(--txt2);line-height:1.6}
+.earn .mr{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--txt2);
+  margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.earn .mr .p{color:var(--acc);font-weight:700;white-space:nowrap;flex:none}
+
+/* ---------- 清单 ---------- */
+.savebar{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+  border-radius:13px;padding:12px 14px;margin-bottom:12px}
+.savebar .n{flex:1;font-size:13px;color:var(--txt2)}
+.savebar .n b{color:var(--txt);font-size:15px}
+.btn{border:1px solid var(--acc-d);background:rgba(61,220,151,.12);color:var(--acc);
+  border-radius:10px;padding:7px 13px;font-size:12.5px;font-weight:700;font-family:inherit;
+  cursor:pointer;flex:none}
+.btn:active{transform:scale(.97)}
+.btn.ghost{border-color:var(--line);background:var(--card2);color:var(--txt2);font-weight:600}
+.srow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:11px 13px;margin-bottom:8px}
+.srow .si{flex:1;min-width:0}
+.srow .sn{font-size:14px;font-weight:700;overflow-wrap:anywhere}
+.srow .sm{font-size:11.5px;color:var(--dim);margin-top:2px}
+.srow .sx{flex:none;width:28px;height:28px;border-radius:8px;border:1px solid var(--line);
+  background:var(--card2);color:var(--dim);cursor:pointer;font-size:13px;line-height:1;font-family:inherit}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(10px);
+  background:var(--card);border:1px solid var(--line2);color:var(--txt);border-radius:12px;
+  padding:10px 16px;font-size:12.5px;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.24s;z-index:99;max-width:88vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- 免费资源 ---------- */
+.grp{margin:18px 0 8px}
+.grp h2{font-size:15px;margin:0;font-weight:750;letter-spacing:-.01em}
+.grp .gs{font-size:11.5px;color:var(--dim);margin-top:3px}
+.ritem{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:12px 13px;margin-top:9px}
+.ritem .rn{display:flex;align-items:baseline;gap:8px}
+.ritem .rn a{font-size:14px;font-weight:700;text-decoration:none;color:var(--txt)}
+.ritem .rn .fa{font-size:11px;color:var(--dim);margin-left:auto;flex:none;
+  font-family:ui-monospace,monospace}
+.ritem .rf{font-size:12.5px;color:var(--txt2);margin-top:4px;line-height:1.6}
+.ritem .rz{font-size:11.5px;color:var(--dim);margin-top:4px;line-height:1.55}
+.ritem .who{font-size:11px;color:var(--blue);margin-top:3px}
 
 /* ---------- history ---------- */
 .hrow{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);
@@ -201,18 +266,30 @@ h1 em{font-style:normal;color:var(--acc)}
 .exc p{margin:0 0 10px;font-size:12.5px;color:var(--dim);line-height:1.6}
 
 /* ---------- misc ---------- */
-.empty{text-align:center;padding:52px 20px;color:var(--dim)}
-.empty .ic{font-size:32px;margin-bottom:12px;opacity:.5}
+.empty{text-align:center;padding:48px 20px;color:var(--dim)}
+.empty .ic{font-size:30px;margin-bottom:12px;opacity:.5}
 .empty h3{color:var(--txt2);font-size:15px;margin:0 0 8px;font-weight:650}
 .empty p{font-size:12.5px;margin:0 auto;max-width:300px;line-height:1.7}
-.note{font-size:11.5px;color:var(--dim);text-align:center;padding:22px 10px 10px;line-height:1.8}
+.note{font-size:11.5px;color:var(--dim);padding:14px 2px 10px;line-height:1.8}
 .note b{color:var(--txt2)}
-.sec-title{display:flex;align-items:baseline;justify-content:space-between;margin:22px 0 10px}
+.sec-title{display:flex;align-items:baseline;justify-content:space-between;margin:20px 0 10px}
 .sec-title h2{font-size:15px;margin:0;font-weight:750;letter-spacing:-.01em}
 .sec-title .rc{font-size:11.5px;color:var(--dim)}
-footer{text-align:center;font-size:11px;color:var(--dim);padding:18px 0 8px;line-height:1.9}
+.hint{display:flex;gap:9px;align-items:flex-start;background:rgba(91,200,255,.07);
+  border:1px solid rgba(91,200,255,.2);border-radius:11px;padding:10px 12px;margin-bottom:14px;
+  font-size:12px;color:var(--txt2);line-height:1.6}
+.hint b{color:var(--txt)}
+.hint .x{margin-left:auto;flex:none;color:var(--dim);cursor:pointer;font-size:14px;
+  background:none;border:none;padding:0 2px;font-family:inherit}
+footer{text-align:center;font-size:11px;color:var(--dim);padding:22px 0 8px;line-height:1.9}
 footer a{color:var(--dim)}
-@media (max-width:360px){h1{font-size:20px}.money td:first-child{width:42%}}
+footer .fl{display:flex;gap:14px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
+@media (max-width:360px){
+  h1{font-size:20px}
+  .tab{font-size:12px}
+  .st .v{font-size:17px}
+}
 </style>
 </head>
 <body>
@@ -221,10 +298,13 @@ footer a{color:var(--dim)}
   <div class="wrap">
     <div class="hd-top">
       <div class="brand"><span class="dot"></span><b>GITHUB 涨星雷达</b></div>
-      <button class="icon-btn" id="themeBtn" aria-label="切换配色">◐</button>
+      <div class="hd-btns">
+        <button class="icon-btn" id="shareBtn" aria-label="分享这一期">⤴</button>
+        <button class="icon-btn" id="themeBtn" aria-label="切换配色">◐</button>
+      </div>
     </div>
     <div class="hd-hero">
-      <h1>今天涨得最快的项目，<br>哪个<em>能变成钱</em></h1>
+      <h1>今天涨得最快的 10 个新项目，<br>哪个你<em>现在就能用上</em></h1>
       <div class="hd-sub" id="hdSub"></div>
     </div>
     <div class="dates" id="dateStrip"></div>
@@ -233,23 +313,33 @@ footer a{color:var(--dim)}
 
 <div class="wrap">
   <div class="tabs" id="tabs">
-    <button class="tab on" data-view="board">涨星榜</button>
-    <button class="tab" data-view="hustle">副业方案</button>
-    <button class="tab" data-view="history">历史存档</button>
+    <button class="tab on" data-view="board">榜单</button>
+    <button class="tab" data-view="mine">清单<span class="badge hide" id="tabBadge">0</span></button>
+    <button class="tab" data-view="free">免费</button>
+    <button class="tab" data-view="history">历史</button>
   </div>
   <div id="view"></div>
 </div>
 
 <footer>
-  数据来源 GitHub Trending · 每日 09:00 自动更新<br>
+  <div class="fl">
+    <a href="feed.xml">RSS 订阅</a>
+    <a href="https://github.com/fishseven/SideStar" target="_blank" rel="noopener">源码</a>
+    <a href="#" id="footShare">分享给朋友</a>
+  </div>
+  数据来源 GitHub 公开 API · 每日 09:00 自动更新<br>
+  不注册、不登录、没有广告 · 觉得有用就存个书签<br>
   <span id="footMeta"></span>
 </footer>
+
+<div class="toast" id="toast"></div>
 
 <script src="data.js"></script>
 <script>
 (function(){
-  var DB = window.RADAR || {days:[], index:[]};
-  var state = {date: (DB.days[0]||{}).date || "", view: "board"};
+  var DB = window.RADAR || {days:[], res:{groups:[]}, site:""};
+  var SITE = DB.site || "https://fishseven.github.io/SideStar/";
+  var state = {date: (DB.days[0]||{}).date || "", view: "board", filter: "all"};
   var $ = function(s){ return document.querySelector(s); };
 
   /* ---------- theme ---------- */
@@ -262,16 +352,56 @@ footer a{color:var(--dim)}
   };
 
   function fmt(n){ return (n||0).toLocaleString("en-US"); }
-  function kfmt(n){ n=n||0; return n>=1000 ? (n/1000).toFixed(n>=10000?0:1)+"k" : String(n); }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   function day(){ return DB.days.filter(function(d){return d.date===state.date;})[0] || DB.days[0] || null; }
   function wd(s){ var d=new Date(s+"T00:00:00"); return "周"+"日一二三四五六"[d.getDay()]; }
 
+  /* ---------- 本地清单：唯一能在静态站上做出来的「留存」 ---------- */
+  var SKEY = "radar-saved-v1";
+  function saves(){
+    try{ var a = JSON.parse(localStorage.getItem(SKEY)||"[]"); return a instanceof Array ? a : []; }
+    catch(e){ return []; }
+  }
+  function persist(a){ try{ localStorage.setItem(SKEY, JSON.stringify(a)); }catch(e){} }
+  function isSaved(fn){ return saves().some(function(x){ return x.fn===fn; }); }
+  function toggleSave(p){
+    var a = saves(), i = a.findIndex(function(x){ return x.fn===p.full_name; });
+    if(i>=0){ a.splice(i,1); } else {
+      a.unshift({fn:p.full_name, name:p.name||p.full_name, date:state.date,
+                 effort:(p.try||{}).effort||"", url:p.url||"", why:(p.try||{}).why||""});
+    }
+    persist(a); return i<0;
+  }
+  function syncBadge(){
+    var n = saves().length, b = $("#tabBadge");
+    b.textContent = n; b.classList.toggle("hide", n===0);
+  }
+
+  /* ---------- toast / copy ---------- */
+  var tmr;
+  function toast(msg){
+    var el = $("#toast"); el.textContent = msg; el.classList.add("on");
+    clearTimeout(tmr); tmr = setTimeout(function(){ el.classList.remove("on"); }, 2000);
+  }
+  function copy(text){
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try{ ok = document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta); return ok;
+    }
+    if(navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(text).then(function(){return true;}, function(){return fallback();});
+    }
+    return Promise.resolve(fallback());
+  }
+
   /* ---------- date strip ---------- */
   function renderDates(){
     var el = $("#dateStrip"), today = new Date().toISOString().slice(0,10);
-    el.innerHTML = DB.days.map(function(d,i){
+    el.innerHTML = DB.days.map(function(d){
       var mmdd = d.date.slice(5);
       var lab = d.date===today ? "今天" : wd(d.date);
       return '<div class="date-chip '+(d.date===state.date?"on":"")+'" data-d="'+d.date+'">'+
@@ -286,40 +416,64 @@ footer a{color:var(--dim)}
   /* ---------- header sub ---------- */
   function renderSub(){
     var d = day(); if(!d){ $("#hdSub").innerHTML=""; return; }
+    var s = d.stats || {};
     $("#hdSub").innerHTML =
       '<span>📅 '+esc(d.date)+'</span>'+
-      '<span>扫描 '+fmt(d.scanned)+' 个</span>'+
-      '<span>入选 '+fmt((d.picks||[]).length)+' 个</span>'+
-      '<span>排除 '+fmt((d.excluded||[]).length)+' 个</span>';
+      '<span>扫了 '+fmt(d.scanned)+' 个</span>'+
+      '<span>'+fmt((d.picks||[]).length)+' 个入选</span>'+
+      (s.quick?'<span>'+fmt(s.quick)+' 个 10 分钟内能试</span>':'');
   }
 
-  /* ---------- board ---------- */
-  function tagCls(v){ return v; }
+  /* ---------- card ---------- */
+  function levelCls(l){ return l===0?"fast":l===1?"mid":"slow"; }
+
+  function tryBlock(p){
+    var tr = p.try || {}, cls = levelCls(tr.level||0);
+    var h = '<div class="trybox'+(tr.caution?' warn':'')+'">'+
+      '<div class="try-h">'+
+        '<span class="tb '+cls+'">'+(tr.level===0?'⚡ ':'')+esc(tr.effort||"")+
+          ((tr.level||0)>=3?'才能试':'能试')+'</span>'+
+        '<span class="tb">'+esc(tr.needLabel||"")+'</span>'+
+        '<span class="tb where">'+esc(tr.where||"")+'</span>'+
+        (tr.caution?'<span class="tb stop">不建议现在上手</span>':'')+
+      '</div>';
+    if(tr.why) h += '<div class="try-w">'+esc(tr.why)+'</div>';
+    if(tr.first) h += '<div class="try-f"><b>第 1 步</b><span>'+esc(tr.first)+'</span></div>';
+    return h + '</div>';
+  }
 
   function cardHtml(p, i){
-    var g = p.grade||"C";
+    var g = p.grade||"C", tr = p.try || {};
+    var sv = isSaved(p.full_name);
     var tags = [];
+    (tr.roles||[]).forEach(function(r){ tags.push('<span class="tag">'+esc(r)+'</span>'); });
     if(p.lang) tags.push('<span class="tag">'+esc(p.lang)+'</span>');
     if(p.license) tags.push('<span class="tag '+(/MIT|Apache|BSD|ISC|Unlicense|CC0/.test(p.license)?"blu":"red")+'">'+esc(p.license)+'</span>');
-    tags.push('<span class="tag">'+kfmt(p.stars)+' ★</span>');
-    if(p.form) tags.push('<span class="tag">'+esc(p.form)+'</span>');
-    if(p.hours) tags.push('<span class="tag">约 '+p.hours+' 小时跑起来</span>');
+    tags.push('<span class="tag">'+fmt(p.stars)+' ★</span>');
     if(p.suspect) tags.push('<span class="tag wrn">星速可疑</span>');
 
-    var body = '<div class="sec"><h4>原文</h4><p class="quote">'+esc(p.desc_en||"")+'</p></div>'+
-      '<div class="sec"><h4>直译</h4><p>'+esc(p.title||"")+'</p></div>'+
-      '<div class="sec"><h4>能干什么</h4><ul>'+
-      (p.usage||[]).map(function(u){return "<li>"+esc(u)+"</li>";}).join("")+'</ul></div>'+
-      (p.how&&p.how.length?'<div class="sec"><h4>怎么用起来</h4><ol class="steps">'+
-        p.how.map(function(s){return "<li>"+esc(s)+"</li>";}).join("")+'</ol></div>':'')+
-      '<div class="sec"><h4>差哪一步就能卖</h4><div class="hl">'+esc(p.gap||"")+'</div></div>'+
-      '<div class="sec"><h4>卖给谁 · 为什么买</h4><p><b>'+esc(p.buyer||"")+'</b>　'+
-        esc(p.why||"")+'</p></div>'+
-      '<div class="sec"><h4>自用能省什么</h4><p>'+esc(p.self||"")+'</p></div>'+
-      '<div class="sec"><h4>怎么打包出售</h4><p>'+esc(p.pack||"")+'</p></div>';
-    if(p.risk) body += '<div class="risk">⚠ '+esc(p.risk)+'</div>';
+    var earn = "";
+    if(p.hustle && p.hustle.verdict){
+      var v = p.hustle.verdict, vc = v==="强"?"v-strong":v==="中"?"v-mid":"v-weak";
+      var m0 = (p.hustle.money||[])[0];
+      earn = '<div class="earn"><div class="eh"><span class="t">想靠它接活？</span>'+
+        '<span class="vd '+vc+'">'+esc(v)+'</span></div>'+
+        '<p>'+esc(p.hustle.hook||"")+'</p>'+
+        (m0?'<div class="mr"><span>'+esc(m0.model||"")+'</span><span class="p">'+esc(m0.price||"")+'</span></div>':'')+
+        '</div>';
+    }
 
-    return '<article class="card g'+g+'">'+
+    var body =
+      '<div class="sec"><h4>能干什么</h4><ul>'+
+        (p.usage||[]).map(function(u){return "<li>"+esc(u)+"</li>";}).join("")+'</ul></div>'+
+      (p.how&&p.how.length?'<div class="sec"><h4>怎么装 · 怎么用</h4><ol class="steps">'+
+        p.how.map(function(s){return "<li>"+esc(s)+"</li>";}).join("")+'</ol></div>':'')+
+      ((p.risk||tr.note)?'<div class="sec"><h4>试之前要知道</h4><p>'+
+        (p.risk?esc(p.risk):"")+(p.risk&&tr.note?"　":"")+(tr.note?esc(tr.note):"")+'</p></div>':'')+
+      (p.gap?'<div class="sec"><h4>它现在缺什么</h4><p>'+esc(p.gap)+'</p></div>':'')+
+      earn;
+
+    return '<article class="card g'+g+'" id="c-'+i+'">'+
       '<div class="card-top">'+
         '<div class="rank '+(i<3?"top":"")+'">'+String(i+1).padStart(2,"0")+'</div>'+
         '<div class="ttl"><h3>'+esc(p.name||p.full_name)+'</h3>'+
@@ -327,37 +481,86 @@ footer a{color:var(--dim)}
         '<div class="gain"><div class="n">'+(p.gained>0?"+"+fmt(p.gained):"—")+'</div>'+
           '<div class="l">今日涨星</div></div>'+
       '</div>'+
-      '<p class="plain">'+esc(p.plain||p.desc_zh||p.desc_en||"")+'</p>'+
-      '<div class="meta">'+tags.join("")+'</div>'+
-      '<details class="expand"><summary>展开：能干什么 / 卖给谁 / 怎么卖</summary>'+
+      '<p class="plain">'+esc(p.plain||p.title||"")+'</p>'+
+      tryBlock(p)+
+      '<div class="meta">'+tags.join("")+
+        '<button class="tag '+(sv?"acc":"")+'" data-star="'+esc(p.full_name)+'">'+(sv?"★ 已收藏":"☆ 收藏")+'</button>'+
+        '<a class="tag blu" href="'+esc(p.url)+'" target="_blank" rel="noopener">GitHub ↗</a>'+
+        (p.hustle&&p.hustle.assetUrl?'<a class="tag acc" href="'+esc(p.hustle.assetUrl)+'">📦 '+esc(p.hustle.asset||"启动包")+' ›</a>':'')+
+      '</div>'+
+      '<details class="expand"><summary>展开：能干什么 / 怎么装 / 要注意什么</summary>'+
         '<div class="exp-body">'+body+'</div></details>'+
     '</article>';
   }
 
+  /* ---------- board ---------- */
+  var FILTERS = [
+    {k:"all",      t:"全部"},
+    {k:"quick",    t:"⚡ 10 分钟内"},
+    {k:"nocode",   t:"不写代码"},
+    {k:"noinstall",t:"免安装"}
+  ];
+  function pass(p, f){
+    var tr = p.try || {};
+    if(f==="quick") return tr.level===0 && !tr.caution;
+    if(f==="nocode") return (tr.roles||[]).indexOf("不写代码")>=0;
+    if(f==="noinstall") return tr.need==="ai";
+    return true;
+  }
+
   function renderBoard(){
     var d = day();
-    if(!d) return emptyHtml("还没有数据","第一次抓取完成后，这里会出现当天的涨星榜。");
-    var picks = d.picks||[];
-    var totalGain = picks.reduce(function(a,b){return a+(b.gained||0);},0);
-    var hot = picks.filter(function(p){return (p.hustle&&p.hustle.verdict!=="弱")||p.grade==="S"||p.grade==="A";}).length;
-    var h = '<div class="summary">'+
-      '<div class="st"><div class="k">今日总涨星</div><div class="v a">+'+fmt(totalGain)+'</div></div>'+
-      '<div class="st"><div class="k">值得动手</div><div class="v b">'+hot+'</div></div>'+
-      '<div class="st"><div class="k">平均变现分</div><div class="v w">'+
-        (picks.length?Math.round(picks.reduce(function(a,b){return a+(b.score||0);},0)/picks.length):0)+'</div></div>'+
-      '</div>';
-    // 今日结论：只挑一个说出来。挑错的代价，远小于让用户自己挑。
-    var best = picks.filter(function(p){return p.hustle&&p.hustle.verdict==="强";})
-      .sort(function(a,b){return (b.gained||0)-(a.gained||0);})[0];
-    if(best){
-      h += '<div class="pick" id="pickCard">'+
-        '<div class="pk-l">今晚就干这个</div>'+
-        '<div class="pk-n">'+esc(best.name||best.full_name)+'</div>'+
-        '<div class="pk-w">'+esc((best.hustle.hook||"").split("。")[0])+'。</div>'+
-        '<div class="pk-go">看具体方案 ›</div></div>';
+    if(!d) return '<div class="empty"><div class="ic">◎</div><h3>还没有数据</h3><p>第一次抓取完成后，这里会出现当天的榜单。</p></div>';
+    var picks = d.picks||[], s = d.stats||{};
+
+    var h = "";
+    var seen = 0; try{ seen = localStorage.getItem("radar-hint")==="1"; }catch(e){}
+    if(!seen){
+      h += '<div class="hint" id="hint"><span>先看每张卡片里的 <b>⚡ 多久能试</b>，顺手点 <b>☆ 收藏</b> 存成自己的清单——下次直接从这里接着干。</span>'+
+           '<button class="x" id="hintX" aria-label="关闭">✕</button></div>';
     }
-    h += '<div class="sec-title"><h2>涨星 TOP '+picks.length+'</h2><div class="rc">按今日新增 star 排序</div></div>';
-    h += picks.map(cardHtml).join("");
+
+    h += '<div class="summary">'+
+      '<div class="st"><div class="k">今日总涨星</div><div class="v a">+'+fmt(s.gain||0)+'</div></div>'+
+      '<div class="st"><div class="k">10 分钟内能试</div><div class="v b">'+fmt(s.quick||0)+' 个</div></div>'+
+      '<div class="st"><div class="k">不写代码也能用</div><div class="v w">'+fmt(s.nocode||0)+' 个</div></div>'+
+      '</div>';
+
+    // 今天先试这个：在「10 分钟内 + 无风险」里挑，优先能让不写代码的人上手的，
+    // 再看涨星——否则榜上最猛的那个往往是红队工具，把普通人直接劝退。
+    var cands = picks.filter(function(p){ return (p.try||{}).level===0 && !(p.try||{}).caution; })
+      .sort(function(a,b){
+        var na = (a.try.roles||[]).indexOf("不写代码")>=0 ? 1:0;
+        var nb = (b.try.roles||[]).indexOf("不写代码")>=0 ? 1:0;
+        return nb-na || (b.gained||0)-(a.gained||0);
+      });
+    if(cands.length){
+      var b = cands[0];
+      h += '<div class="pick" data-jump="'+esc(b.full_name)+'">'+
+        '<div class="pk-l">今天就试这个</div>'+
+        '<div class="pk-n">'+esc(b.name||b.full_name)+'</div>'+
+        '<div class="pk-w">'+esc((b.try||{}).why||b.plain||"").slice(0,90)+'</div>'+
+        '<div class="pk-go">'+esc((b.try||{}).effort||"")+'能试出来 · 看怎么试 ›</div></div>';
+    }
+
+    var counts = {all:picks.length, quick:0, nocode:0, noinstall:0};
+    picks.forEach(function(p){
+      if(pass(p,"quick")) counts.quick++;
+      if(pass(p,"nocode")) counts.nocode++;
+      if(pass(p,"noinstall")) counts.noinstall++;
+    });
+    h += '<div class="chips" id="chips">'+FILTERS.map(function(f){
+      return '<button class="chip '+(state.filter===f.k?"on":"")+'" data-f="'+f.k+'">'+
+        esc(f.t)+'<span class="c">'+counts[f.k]+'</span></button>';
+    }).join("")+'</div>';
+
+    var list = picks.filter(function(p){ return pass(p, state.filter); });
+    h += '<div class="sec-title"><h2>'+(state.filter==="all"?"涨星 TOP":"筛出 ")+list.length+
+      (state.filter==="all"?" 个项目":' 个')+'</h2>'+
+      '<div class="rc">按今日新增 star 排序</div></div>';
+    h += list.length ? list.map(function(p){ return cardHtml(p, p.rank-1); }).join("")
+      : '<div class="empty"><div class="ic">◎</div><h3>没有符合这个条件的</h3><p>换一个筛选项，或者看全部。</p></div>';
+
     if((d.excluded||[]).length){
       h += '<div class="sec-title"><h2>被排掉的</h2><div class="rc">为什么没进榜</div></div>'+
         '<div class="exc">'+ d.excluded.map(function(e){
@@ -366,86 +569,163 @@ footer a{color:var(--dim)}
                  '<span class="rs'+(bad?' bad':'')+'">'+esc(e.reason)+'</span></summary>'+
                  (e.desc?'<p>'+esc(e.desc)+'</p>':'')+'</details>';
         }).join("") + '</div>';
+      h += '<div class="note">官方机构、开源基金会、大厂和高校的仓库不进榜，纯清单合集和破解类也不进——'+
+           '这些对你没用，排掉比排进来更有价值。</div>';
     }
     return h;
   }
 
-  /* ---------- hustle ---------- */
-  function renderHustle(){
-    var d = day();
-    if(!d) return emptyHtml("还没有数据","");
-    var hs = (d.picks||[]).filter(function(p){ return p.hustle && p.hustle.verdict; });
-    if(!hs.length) return emptyHtml("今天没有适合副业的项目","不是每天都有能立刻变现的项目——这时候空着，比硬凑三个更诚实。");
-    hs.sort(function(a,b){ var r={强:0,中:1,弱:2}; return (r[a.hustle.verdict]||3)-(r[b.hustle.verdict]||3); });
-    var anyAuto = hs.some(function(p){ return p.hustle.auto; });
-    var manual = hs.filter(function(p){ return !p.hustle.auto; }).length;
-    var h = '<div class="note" style="padding:0 0 14px;text-align:left;font-size:12.5px">'+
-      (anyAuto
-        ? (manual?"本期 <b>"+manual+" 条人工精修</b>，其余由机器判定（标「自动版」），报价待补。"
-                 :"本期为<b>自动抓取</b>：方向由机器按评分判定（标「自动版」），报价和路径等人工精修后再更新。")
-        : "只列<b>真能收钱</b>的。每条给出变现口径、报价、第一步和 7 天路径——照着做就行。")+'</div>';
-    h += hs.map(function(p){
-      var v = p.hustle, vc = v.verdict==="强"?"v-strong":v.verdict==="中"?"v-mid":"v-weak";
-      var money = (v.money||[]).map(function(m){
-        return '<div class="mrow"><div class="mh"><span class="mn">'+esc(m.model)+'</span>'+
-               '<span class="mp">'+esc(m.price)+'</span></div>'+
-               '<div class="md">'+esc(m.how)+'</div></div>';
-      }).join("");
-      return '<section class="hcard">'+
-        '<div class="hhead"><h3>'+esc(p.name||p.full_name)+'</h3>'+
-          (v.auto?'<span class="tag blu" style="margin-left:auto;flex:none">自动版</span>':'')+
-          '<span class="verdict '+vc+'">副业潜力 '+esc(v.verdict)+'</span></div>'+
-        '<div class="hsub">'+esc(p.full_name)+' · '+(p.gained?"+"+fmt(p.gained)+" star/日 · ":"")+
-          (p.license||"")+'</div>'+
-        '<p class="hook">'+esc(v.hook)+'</p>'+
-        (money?'<div class="sec"><h4>怎么收钱 · 报多少</h4><div class="money">'+money+'</div></div>':'')+
-        (v.first_step?'<div class="sec"><h4>第一件事（今晚 90 分钟）</h4><p>'+esc(v.first_step)+'</p></div>':'')+
-        (v.steps&&v.steps.length?'<div class="sec"><h4>7 天路径</h4><ol class="steps">'+
-          v.steps.map(function(s){return "<li>"+esc(s)+"</li>";}).join("")+'</ol></div>':'')+
-        (v.risk?'<div class="risk">⚠ '+esc(v.risk)+'</div>':'')+
-        '<div class="meta" style="margin-top:12px"><a class="tag acc" href="'+esc(p.url)+'" target="_blank" rel="noopener">GitHub 仓库 ↗</a>'+
-        (v.asset?(v.assetUrl?'<a class="tag acc" href="'+esc(v.assetUrl)+'">📦 '+esc(v.asset)+' ›</a>'
-          :'<span class="tag blu">已备好：'+esc(v.asset)+'</span>'):'')+'</div>'+
-      '</section>';
+  /* ---------- 清单 ---------- */
+  function renderMine(){
+    var a = saves();
+    if(!a.length) return '<div class="empty"><div class="ic">☆</div><h3>清单还是空的</h3>'+
+      '<p>在榜单里点卡片上的「☆ 收藏」，这里就会攒成你的试用待办。存在你自己的浏览器里，不会上传。</p></div>';
+    var h = '<div class="savebar"><div class="n"><b>'+a.length+'</b> 个待试<br>'+
+      '<span style="font-size:11.5px;color:var(--dim)">按收藏顺序，最新的在上面</span></div>'+
+      '<button class="btn" id="copyList">复制清单</button></div>';
+    h += a.map(function(x){
+      return '<div class="srow"><div class="si"><div class="sn">'+esc(x.name)+'</div>'+
+        '<div class="sm">'+esc(x.effort||"")+' · '+esc(x.date||"")+'</div></div>'+
+        (x.url?'<a class="tag blu" href="'+esc(x.url)+'" target="_blank" rel="noopener">打开 ↗</a>':'')+
+        '<button class="sx" data-del="'+esc(x.fn)+'" aria-label="移出清单">✕</button></div>';
     }).join("");
+    h += '<div class="note" style="text-align:left">清单只存在这台设备的浏览器里。换设备看不到，清缓存会丢——'+
+      '重要的东西先复制出去再清。</div>';
+    return h;
+  }
+
+  /* ---------- 免费资源 ---------- */
+  function renderFree(){
+    var res = DB.res || {}, gs = res.groups || [];
+    if(!gs.length) return '<div class="empty"><div class="ic">◎</div><h3>还没有整理</h3><p></p></div>';
+    var h = '<div class="note" style="padding:0 0 6px;text-align:left">这一页不随日期变，是常驻的。<b>先把免费的用起来</b>，'+
+      '确定值得再花钱——顺序反过来，钱就白花了。</div>';
+    h += gs.map(function(g){
+      return '<div class="grp"><h2>'+esc(g.title)+'</h2><div class="gs">'+esc(g.sub||"")+'</div></div>'+
+        (g.items||[]).map(function(it){
+          return '<div class="ritem">'+
+            '<div class="rn"><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.name)+'</a>'+
+              '<span class="fa">↗</span></div>'+
+            (it.for?'<div class="who">'+esc(it.for)+'</div>':'')+
+            '<div class="rf">'+esc(it.free||"")+'</div>'+
+            (it.note?'<div class="rz">'+esc(it.note)+'</div>':'')+
+          '</div>';
+        }).join("");
+    }).join("");
+    h += '<div class="note">额度政策随时会变，以各家官网为准；这里不写死数字，就是为了不给你过期信息。</div>';
     return h;
   }
 
   /* ---------- history ---------- */
   function renderHistory(){
-    if(!DB.days.length) return emptyHtml("还没有存档","");
-    var h = '<div class="note" style="padding:0 0 14px;text-align:left;font-size:12.5px">'+
-      '每天 09:00 自动建档，一天一份。点开任意一天，回到那天的榜单。<b>攒得越久越像一本选品库。</b></div>';
+    if(!DB.days.length) return '<div class="empty"><div class="ic">◎</div><h3>还没有存档</h3><p></p></div>';
+    var h = '<div class="note" style="padding:0 0 12px;text-align:left">每天 09:00 自动建档，一天一份。'+
+      '翻回去看的时候，注意 star 数只是当天的快照。</div>';
     h += DB.days.map(function(d){
-      var top = (d.picks||[])[0];
-      var g = (d.picks||[]).reduce(function(a,b){return a+(b.gained||0);},0);
+      var top = (d.picks||[])[0], s = d.stats||{};
       return '<div class="hrow" data-d="'+d.date+'">'+
         '<div class="dt"><div class="d">'+esc(d.date.slice(8))+'</div>'+
           '<div class="m">'+esc(d.date.slice(5,7))+' 月</div></div>'+
         '<div class="in"><div class="t">'+(top?esc(top.name||top.full_name):"无入选项目")+'</div>'+
-          '<div class="s">'+fmt((d.picks||[]).length)+' 个项目 · 合计 +'+fmt(g)+' star · 排除 '+fmt((d.excluded||[]).length)+'</div></div>'+
+          '<div class="s">'+fmt(s.count||0)+' 个 · 10 分钟内能试 '+fmt(s.quick||0)+
+            ' 个 · 合计 +'+fmt(s.gain||0)+'</div></div>'+
         '<div class="go">›</div></div>';
     }).join("");
     return h;
   }
 
-  function emptyHtml(t,p){
-    return '<div class="empty"><div class="ic">◎</div><h3>'+esc(t)+'</h3><p>'+esc(p||"")+'</p></div>';
+  /* ---------- share ---------- */
+  function shareText(){
+    var d = day(); if(!d) return SITE;
+    var ps = d.picks||[], s = d.stats||{};
+    var quicks = ps.filter(function(p){ return (p.try||{}).level===0 && !(p.try||{}).caution; });
+    var names = quicks.slice(0,3).map(function(p){ return p.name||p.full_name; }).join("、");
+    return d.date.slice(5)+" 的 GitHub 涨星榜：10 个项目里 "+quicks.length+
+      " 个 10 分钟内就能试"+(names?"（"+names+"）":"")+
+      "，每个都标了要多久、要不要装环境。\n" + SITE;
   }
+  function doShare(){
+    copy(shareText()).then(function(ok){
+      toast(ok ? "已复制，粘到群里就行" : "复制失败，长按页面地址手动复制");
+    });
+  }
+  $("#shareBtn").onclick = doShare;
+  $("#footShare").onclick = function(e){ e.preventDefault(); doShare(); };
 
   /* ---------- render ---------- */
   function render(){
     var el = $("#view");
-    el.innerHTML = state.view==="board"?renderBoard():state.view==="hustle"?renderHustle():renderHistory();
-    if(state.view==="history"){
-      [].forEach.call(el.querySelectorAll(".hrow"), function(r){
-        r.onclick = function(){ state.date=r.dataset.d; state.view="board"; syncTabs(); render(); renderDates(); renderSub(); window.scrollTo({top:0,behavior:"smooth"}); };
-      });
-    }
-    var pk = el.querySelector("#pickCard");
-    if(pk) pk.onclick = function(){ state.view="hustle"; syncTabs(); render(); window.scrollTo({top:0,behavior:"smooth"}); };
+    var hd = document.querySelector("header");
+    hd.classList.toggle("aux", state.view!=="board");
+    hd.classList.toggle("nodate", state.view==="mine" || state.view==="free");
+    el.innerHTML = state.view==="board"?renderBoard()
+      : state.view==="mine"?renderMine()
+      : state.view==="free"?renderFree()
+      : renderHistory();
+    bind(el);
     updateFoot();
+    syncBadge();
   }
+
+  function bind(el){
+    // 筛选
+    var chips = el.querySelector("#chips");
+    if(chips) [].forEach.call(chips.children, function(c){
+      c.onclick = function(){ state.filter = c.dataset.f; render(); };
+    });
+    // 收藏
+    [].forEach.call(el.querySelectorAll("[data-star]"), function(b){
+      b.onclick = function(){
+        var d = day(), p = (d.picks||[]).filter(function(x){ return x.full_name===b.dataset.star; })[0];
+        if(!p) return;
+        var added = toggleSave(p);
+        b.textContent = added ? "★ 已收藏" : "☆ 收藏";
+        b.classList.toggle("acc", added);
+        syncBadge();
+        toast(added ? "已加入清单，切到「清单」看" : "已移出清单");
+      };
+    });
+    // 跳到卡片
+    [].forEach.call(el.querySelectorAll("[data-jump]"), function(b){
+      b.onclick = function(){
+        var fn = b.dataset.jump;
+        var card = [].filter.call(el.querySelectorAll(".card"), function(c){
+          return c.querySelector(".repo") && c.querySelector(".repo").textContent===fn;
+        })[0];
+        if(!card) return;
+        var det = card.querySelector("details"); if(det) det.open = true;
+        card.scrollIntoView({behavior:"smooth",block:"start"});
+      };
+    });
+    // 清单操作
+    var cp = el.querySelector("#copyList");
+    if(cp) cp.onclick = function(){
+      var txt = "我的试用清单（"+saves().length+" 个）：\n" + saves().map(function(x,i){
+        return (i+1)+". "+(x.name||x.fn)+(x.effort?"（"+x.effort+"）":"")+"\n   "+(x.url||"");
+      }).join("\n");
+      copy(txt).then(function(ok){ toast(ok?"清单已复制":"复制失败"); });
+    };
+    [].forEach.call(el.querySelectorAll("[data-del]"), function(b){
+      b.onclick = function(){
+        persist(saves().filter(function(x){ return x.fn!==b.dataset.del; }));
+        render();
+      };
+    });
+    // 历史跳转
+    [].forEach.call(el.querySelectorAll(".hrow"), function(r){
+      r.onclick = function(){
+        state.date = r.dataset.d; state.view = "board"; state.filter = "all";
+        syncTabs(); renderAll(); window.scrollTo({top:0,behavior:"smooth"});
+      };
+    });
+    // 首次提示
+    var hx = el.querySelector("#hintX");
+    if(hx) hx.onclick = function(){
+      try{ localStorage.setItem("radar-hint","1"); }catch(e){}
+      var h = el.querySelector("#hint"); if(h) h.remove();
+    };
+  }
+
   /* 页脚：说清这一天是怎么来的，别把机器生成的写成人工精修 */
   function updateFoot(){
     var d = day(), ps = (d && d.picks) || [];
@@ -464,10 +744,14 @@ footer a{color:var(--dim)}
   function renderAll(){ renderDates(); renderSub(); render(); }
 
   [].forEach.call(document.querySelectorAll(".tab"), function(b){
-    b.onclick = function(){ state.view = b.dataset.view; syncTabs(); render(); };
+    b.onclick = function(){
+      state.view = b.dataset.view;
+      syncTabs(); render();
+      window.scrollTo({top:0,behavior:"smooth"});
+    };
   });
 
-  updateFoot();
+  syncBadge();
   // 滚下去就把大标题收起来，只留品牌和日期条——手机上一屏就那么多地方
   var lastMini = false;
   window.addEventListener("scroll", function(){

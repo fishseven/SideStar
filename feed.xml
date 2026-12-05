@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GitHub 涨星雷达 · 每日试用清单</title>
+    <link>https://fishseven.github.io/SideStar/</link>
+    <description>每天 10 个 GitHub 新项目，哪些你现在就能用上</description>
+    <language>zh-CN</language>
+    <atom:link href="https://fishseven.github.io/SideStar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-04 · orca · Claude-BugHunter · superpowers</title>
+      <link>https://fishseven.github.io/SideStar/</link>
+      <guid isPermaLink="false">sidestar-2026-12-04</guid>
+      <pubDate>2026-12-04T09:00:00+08:00</pubDate>
+      <description>今日 10 个项目，合计 +48,299 star，其中 4 个 10 分钟内能试。头部：orca · Claude-BugHunter · superpowers。</description>
+    </item>
+  </channel>
+</rss>

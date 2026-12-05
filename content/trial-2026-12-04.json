@@ -1,0 +1,97 @@
+{
+  "_说明": "每个项目的「试一下」信息：多久能试出效果、要什么前置、适合谁。build.py 会把它并到榜单里；缺的项目用 how[0] + 工时自动兜底。",
+  "items": [
+    {
+      "full_name": "stablyai/orca",
+      "time_min": 30,
+      "need": "local",
+      "roles": ["写代码"],
+      "where": "本地桌面端",
+      "why_try": "半小时后你能同时开五六个 agent 各干各的活，手机上还能看进度",
+      "note": "要你手上已经有一个 Claude Code / Codex 订阅，它自己不卖模型"
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "time_min": 10,
+      "need": "ai",
+      "roles": ["写代码", "做研究"],
+      "where": "Claude Code 里",
+      "why_try": "10 分钟对你自己的项目跑一遍 24 类漏洞自查，比等安全扫描排期快",
+      "note": "只查自己有权限的项目，别拿去扫别人的站"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "time_min": 10,
+      "need": "ai",
+      "roles": ["写代码"],
+      "where": "Claude Code 里",
+      "why_try": "看它把一个需求拆成计划 → 测试 → 代码 → 评审，而不是吐一堆半成品",
+      "note": "装完先拿一个真实小需求试，别拿大项目当第一次"
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "time_min": 5,
+      "need": "ai",
+      "roles": ["做方案", "不写代码"],
+      "where": "Claude Code / Cursor",
+      "why_try": "5 分钟出一张能直接放进报告、不用返工的架构图",
+      "note": "装完直接说「给我的系统画一张架构图」，不用学新语法"
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "time_min": 30,
+      "need": "local",
+      "roles": ["做内容", "不写代码"],
+      "where": "本地桌面端",
+      "why_try": "半小时把一场直播回放变成 10 条能直接发的竖屏短片",
+      "note": "Python 和 FFmpeg 已内置，不用另装环境；第一次跑建议用短一点的视频"
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "time_min": 15,
+      "need": "ai",
+      "roles": ["做研究", "做内容"],
+      "where": "Claude Code 里",
+      "why_try": "15 分钟摸清一个话题过去 30 天在 15 个平台上被怎么说",
+      "note": "Reddit / HN 免配置，X 和 YouTube 要填一次凭据"
+    },
+    {
+      "full_name": "p-e-w/heretic",
+      "time_min": 240,
+      "need": "heavy",
+      "roles": ["做研究"],
+      "where": "本地 + GPU",
+      "why_try": "拿来对比不同对齐程度的模型输出差异，属于研究向",
+      "note": "要 GPU、要本地模型，且改的是模型安全对齐，别用在对外产品上",
+      "caution": true
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "time_min": 5,
+      "need": "ai",
+      "roles": ["写代码"],
+      "where": "拷进 .claude/skills",
+      "why_try": "5 分钟抄走一个资深工程师拆问题的方式，比看教程快",
+      "note": "没有安装脚本，就是拷目录，最省事的一个"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "time_min": 30,
+      "need": "local",
+      "roles": ["做方案", "不写代码"],
+      "where": "本地桌面端",
+      "why_try": "半小时搭一个资料不出本机、能读合同和报表的 AI 助手",
+      "note": "没有模型 key 也能用，接本地 Ollama 就是纯免费"
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "time_min": 240,
+      "need": "heavy",
+      "roles": ["做研究"],
+      "where": "本地 + API key",
+      "why_try": "看它为一个标的跑出多空辩论记录，重点看反方理由",
+      "note": "要 LLM API key（花钱），输出不能当投资建议用",
+      "caution": true
+    }
+  ]
+}
