@@ -97,14 +97,14 @@ FULL = """
   <div class="how">
     <b>怎么装</b>：在你的 Agent 里搜「{alias}」，装完说一句"跑一下今天的副业雷达"就行。<br>
     <b>想每天自动</b>：让它建一个每天早上的定时任务，报告会自己躺到你的目录里。<br>
-    <b>找我</b>：公众号「{wechat}」 · SkillHub 搜「{skillhub}」 · 作者 {author}
+    <b>数据来源</b>：GitHub 公开 API，仅作选品参考，不构成收益承诺
   </div>
 </section>
 """
 
 MINI = """
 <div class="signature">
-  <p>「{name}」生成 · 作者 <b>{author}</b> · 公众号 <b>{wechat}</b> · SkillHub <b>{skillhub}</b></p>
+  <p>涨星雷达 · 每日自动更新</p>
 </div>
 """
 
