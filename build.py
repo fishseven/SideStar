@@ -338,6 +338,22 @@ def low_gain_reason(day):
     return ""
 
 
+def source_mix(picks):
+    """当天榜单的来源构成。
+
+    这是排查「榜单为什么全是 +0」最直接的一行：trending 来的项目才带
+    今日涨星，search_new 来的只带星数不带涨星。12-05 那天是 trending 1 个 +
+    search_new 9 个，所以十个卡里九个写着 +0。
+    比「与上期重合率」有用 —— 那种指标遇到「整批被换成没见过的项目」反而显示 0%，
+    看起来还挺新鲜。
+    """
+    mix = {}
+    for p in picks or []:
+        k = p.get("source") or "未知"
+        mix[k] = mix.get(k, 0) + 1
+    return mix
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default="")
@@ -395,6 +411,13 @@ def main():
         if bad:
             print(f"[!] 榜单自检没过但已放行：{bad}")
         dump(DAYS / f"{date}.json", day)
+        mix = source_mix(lp.get("picks"))
+        if mix:
+            print("[*] 来源构成：" + "、".join(f"{k} {v}" for k, v in sorted(mix.items())))
+            n = len(lp.get("picks") or [])
+            if mix.get("trending", 0) * 2 < n:
+                print("[!] 半数以上不是 trending 来的 —— 这些项目没有真实涨星，"
+                      "多半是定时任务跑晚了")
         print(f"[OK] {date}：{len(day['picks'])} 个项目，"
               f"合计 +{day['stats']['gain']:,} star，排除 {len(day['excluded'])}，"
               f"10 分钟内可试 {day['stats']['quick']} 个")
