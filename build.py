@@ -65,6 +65,12 @@ FORM_NEED = {"Agent技能": "ai", "web应用": "local", "引擎库": "local", "�
 FORM_ROLES = {"Agent技能": ["写代码"], "引擎库": ["写代码"], "命令行工具": ["写代码"],
               "web应用": ["不写代码"]}
 
+# 榜单自检的门槛。一天 10 个项目的涨星加起来低于 500，或者一半以上的项目
+# 涨星是 0，都说明拿到的数据源不对（通常是 search 接口替了 trending）。
+# 宁可让 workflow 红一次，也不要把一份「9 个 +0」的榜单推上线。
+MIN_DAY_GAIN = 500
+MAX_ZERO_RATIO = 0.5
+
 
 def effort_of(minutes):
     """把上手时间压成人话。用户在手机上看，只想扫一眼「多久」。"""
@@ -76,6 +82,29 @@ def effort_of(minutes):
     if m <= 120:
         return "两小时内", 2
     return "半天以上", 3
+
+
+def hook_of(r, p):
+    """一句话说「凭什么值得看一眼」：谁，卡在哪。
+
+    雷达的 pitch.change 是「你可以补什么」的动作（把 README 翻成中文……），
+    跟 gap 字段同源。2026-12-05 的自动版把它直接当 hook，十个卡片的开头
+    全变成一道作业题 —— 那是做法，不是理由。
+    真正该说缺口的字段是 pitch.gap_key（「没有中文上手文档」），短、六种不重样，
+    配上买家就是一句人话：
+        「要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。」
+    """
+    buyer = (p.get("buyer") or "").strip()
+    key = (p.get("gap_key") or "").strip()
+    if buyer and key:
+        return f"{buyer}，卡在「{key}」。"
+    for src in (r.get("analy") or {}, r):
+        why = (src.get("why") or "").strip()
+        if why:
+            first = re.split(r"[。！？]", why)[0].strip()
+            if first:
+                return first if len(first) <= 40 else first[:38].rstrip("，、；：,;: ") + "…"
+    return f"买家是{buyer}。" if buyer else ""
 
 
 def auto_hustle(r):
@@ -95,7 +124,7 @@ def auto_hustle(r):
         money.append({"model": "长期服务", "price": "按月报价", "how": p["deliver_alt"]})
     return {
         "verdict": VERDICT_BY_GRADE.get(r.get("grade") or "C", "弱"),
-        "hook": p.get("change") or f"买家是{p.get('buyer')}。",
+        "hook": hook_of(r, p),
         "money": money,
         "first_step": "",
         "steps": [],
@@ -284,6 +313,28 @@ def write_feed(items):
     (HERE / "feed.xml").write_text(xml, encoding="utf-8")
 
 
+def low_gain_reason(day):
+    """判断今天这份榜单是不是「跑成功了，但抓歪了」。
+
+    2026-12-05 踩过一次，值得记下来：GitHub 的定时任务被推迟了将近 8 小时，
+    爬起来时 trending 还是昨天那一批，10 个项目全撞在 7 天冷却里，被 search_new
+    补了位 —— 而 search 接口不带涨星字段。于是 10 个卡里 9 个写着 +0，
+    页面顶部一行「今天涨星 28」，新用户点进来只会以为这站坏了。
+
+    workflow 全绿、页面正常发布，这种坏只有人肉看才发现，所以要让机器自己拦。
+    """
+    picks = day.get("picks") or []
+    if not picks:
+        return "今天一个项目都没有"
+    total = (day.get("stats") or {}).get("gain", 0)
+    if total < MIN_DAY_GAIN:
+        return f"涨星合计只有 +{total:,}（低于 {MIN_DAY_GAIN:,}）"
+    zero = sum(1 for p in picks if not (p.get("gained") or 0))
+    if zero / len(picks) > MAX_ZERO_RATIO:
+        return f"{zero}/{len(picks)} 个项目涨星为 0，超过一半"
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default="")
@@ -330,6 +381,16 @@ def main():
             print(f"[*] 试用信息：{len(tm)} 条（人工写的「多久能试出来」）")
         day = build_day(date, lp.get("picks") or [], lp.get("dropped"),
                         lp.get("scanned", 0), lp.get("mode"), hm, am, tm)
+        bad = low_gain_reason(day)
+        if bad and not os.environ.get("RADAR_ALLOW_LOW_GAIN"):
+            print(f"[!] {date} 榜单自检没过：{bad}", file=sys.stderr)
+            print("[!] 数据源大概率退化了，已停止发布（没写 data/，也没 rebuild）。",
+                  file=sys.stderr)
+            print("[!] 确认这份数据就是要发，设 RADAR_ALLOW_LOW_GAIN=1 再跑一次。",
+                  file=sys.stderr)
+            sys.exit(2)
+        if bad:
+            print(f"[!] 榜单自检没过但已放行：{bad}")
         dump(DAYS / f"{date}.json", day)
         print(f"[OK] {date}：{len(day['picks'])} 个项目，"
               f"合计 +{day['stats']['gain']:,} star，排除 {len(day['excluded'])}，"

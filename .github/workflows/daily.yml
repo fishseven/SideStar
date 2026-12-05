@@ -61,6 +61,10 @@ jobs:
 
       - name: 生成页面数据
         if: steps.gate.outputs.skip != 'true'
+        env:
+          # build.py 会核对当天涨星：合计太低或半数项目为 +0 就退出，不发布。
+          # 手动勾了 force 才放行（断网补数据这类情况）。定时任务一律严格。
+          RADAR_ALLOW_LOW_GAIN: ${{ inputs.force && '1' || '' }}
         run: python build.py
 
       - name: 提交并推送
