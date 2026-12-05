@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080b10">
 <title>GitHub 涨星雷达 · 每日试用清单</title>
-<meta name="description" content="每天 10 个 GitHub 上涨得最快的新项目，标清多久能试出来、要不要装环境、适不适合不写代码的人。免费、不用注册、每天 9 点更新。">
+<meta name="description" content="每天 10 个 GitHub 上涨得最快的新项目，标清多久能试出来、要不要装环境、适不适合不写代码的人。免费、不用注册、每天 6 点更新。">
 <link rel="alternate" type="application/rss+xml" title="GitHub 涨星雷达" href="feed.xml">
 <style>
 :root{
@@ -328,10 +328,11 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
 <footer>
   <div class="fl">
     <a href="feed.xml">RSS 订阅</a>
+    <a href="share/">分享卡片</a>
     <a href="https://github.com/fishseven/SideStar" target="_blank" rel="noopener">源码</a>
     <a href="#" id="footShare">分享给朋友</a>
   </div>
-  数据来源 GitHub 公开 API · 每日 09:00 自动更新<br>
+  数据来源 GitHub 公开 API · 每日 06:00 自动更新<br>
   不注册、不登录、没有广告 · 觉得有用就存个书签<br>
   <span id="footMeta"></span>
 </footer>
@@ -629,7 +630,7 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
   /* ---------- history ---------- */
   function renderHistory(){
     if(!DB.days.length) return '<div class="empty"><div class="ic">◎</div><h3>还没有存档</h3><p></p></div>';
-    var h = '<div class="note" style="padding:0 0 12px;text-align:left">每天 09:00 自动建档，一天一份。'+
+    var h = '<div class="note" style="padding:0 0 12px;text-align:left">每天 06:00 自动建档，一天一份。'+
       '翻回去看的时候，注意 star 数只是当天的快照。</div>';
     h += DB.days.map(function(d){
       var top = (d.picks||[])[0], s = d.stats||{};

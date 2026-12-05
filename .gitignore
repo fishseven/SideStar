@@ -12,3 +12,6 @@ tools/radar/data/translate.json
 # 本地凭据：token 只放 GitHub Secrets，绝不入库
 tools/radar/config.local.json
 .env
+
+# 封面图渲染用的中间文件，脚本自己会删，失败时可能残留
+share/.cover.html

@@ -293,7 +293,7 @@ def write_feed(items):
     from xml.sax.saxutils import escape
 
     def rfc822(date_str):
-        return f"{date_str}T09:00:00+08:00"
+        return f"{date_str}T06:00:00+08:00"
 
     rows = []
     for d in items[:20]:
