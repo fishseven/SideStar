@@ -54,6 +54,29 @@ def clean(s):
 
 VERDICT_BY_GRADE = {"S": "强", "A": "中", "B": "弱", "C": "弱"}
 
+SITE = "https://fishseven.github.io/SideStar/"
+
+# 「试一下」的三档前置条件。写实话比写「免费」有用：
+# 这些项目本身不收费，真正拦人的是「你有没有一个 AI 客户端」。
+NEED_LABEL = {"ai": "要 AI 客户端", "local": "要装到本地", "heavy": "要 GPU / API key"}
+FORM_NEED = {"Agent技能": "ai", "web应用": "local", "引擎库": "local", "命令行工具": "local"}
+# 引擎库是给开发者的，别因为「不是 Agent 技能」就默认成不写代码——那会让
+# 「不写代码也能用」这个数字虚高，用户点进去发现要写代码就走了。
+FORM_ROLES = {"Agent技能": ["写代码"], "引擎库": ["写代码"], "命令行工具": ["写代码"],
+              "web应用": ["不写代码"]}
+
+
+def effort_of(minutes):
+    """把上手时间压成人话。用户在手机上看，只想扫一眼「多久」。"""
+    m = minutes or 0
+    if m <= 10:
+        return "10 分钟内", 0
+    if m <= 30:
+        return "半小时左右", 1
+    if m <= 120:
+        return "两小时内", 2
+    return "半天以上", 3
+
 
 def auto_hustle(r):
     """没人精修的日子，用雷达自己的 pitch 兜出一层「往哪收钱」。
@@ -83,11 +106,34 @@ def auto_hustle(r):
     }
 
 
-def pick_payload(r, rank, hustle_map):
-    a = r.get("analy") or {}
+def pick_payload(r, rank, hustle_map, ana_map=None, trial_map=None):
+    """一份榜单项目 → 页面能直接渲染的扁平结构。
+
+    内容的优先级：content/analysis-<日期>.json（人工写） > 雷达自带 analy（机翻）
+    > 仓库原始 desc。analy 在合并时只保留少数字段，usage/how 这些会丢，
+    所以这里必须再读一遍原始内容文件，不能只信 analy。
+    """
+    a = dict(r.get("analy") or {})
+    for k, v in (ana_map or {}).get(r.get("full_name", ""), {}).items():
+        if v:
+            a[k] = v
     p = r.get("pitch") or {}
     fn = r.get("full_name", "")
     h = hustle_map.get(fn) or auto_hustle(r)
+
+    t = (trial_map or {}).get(fn) or {}
+    hours = p.get("hours") or 0
+    time_min = t.get("time_min") or (10 if hours <= 1 else 30 if hours <= 2 else 120 if hours <= 3 else 240)
+    form = r.get("form") or ""
+    need = t.get("need") or FORM_NEED.get(form, "local")
+    effort, level = effort_of(time_min)
+    roles = [x for x in (t.get("roles") or []) if x] or FORM_ROLES.get(form, ["写代码"])
+    how = [clean(x) for x in (a.get("how") or []) if x]
+    # 没人工写「第 1 步」的日子，给一句永远成立的话，别留空——空着等于让用户自己摸。
+    first = clean(t.get("first") or (how[0] if how else ""))
+    if not first:
+        first = "打开仓库，照 README 的 Install / Getting started 段跑第一条命令"
+
     return {
         "rank": rank,
         "full_name": fn,
@@ -103,17 +149,32 @@ def pick_payload(r, rank, hustle_map):
         "gained": r.get("gained") or 0,
         "score": r.get("score") or 0,
         "grade": r.get("grade") or "C",
-        "form": r.get("form") or "",
-        "hours": p.get("hours") or 0,
+        "form": form,
+        "hours": hours,
         "risk": clean(a.get("risk") or r.get("risk") or ""),
         "suspect": clean(r.get("suspect") or ""),
-        "usage": [clean(x) for x in (a.get("usage") or [])],
-        "how": [clean(x) for x in (a.get("how") or [])],
+        "usage": [clean(x) for x in (a.get("usage") or []) if x],
+        "how": how,
         "gap": clean(a.get("gap") or p.get("change") or ""),
         "buyer": clean(a.get("buyer") or p.get("buyer") or ""),
         "why": clean(a.get("why") or ""),
         "self": clean(a.get("self") or ""),
         "pack": clean(a.get("pack") or ""),
+        # ---- 试一下：这一层是给「想用的人」看的，不是给「想卖的人」看的 ----
+        "try": {
+            "minutes": time_min,
+            "effort": effort,
+            "level": level,
+            "need": need,
+            "needLabel": NEED_LABEL[need],
+            "where": clean(t.get("where") or "") or ("在你的 AI 客户端里" if need == "ai" else "在本地"),
+            "why": clean(t.get("why_try") or ""),
+            "first": first,
+            "note": clean(t.get("note") or ""),
+            "caution": bool(t.get("caution")),
+            "roles": roles,
+            "link": t.get("link") or r.get("url") or f"https://github.com/{fn}",
+        },
         "hustle": {
             "verdict": h.get("verdict", ""),
             "hook": clean(h.get("hook", "")),
@@ -128,8 +189,8 @@ def pick_payload(r, rank, hustle_map):
     }
 
 
-def build_day(date, picks, dropped, scanned, mode, hustle_map):
-    ps = [pick_payload(r, i, hustle_map) for i, r in enumerate(picks, 1)]
+def build_day(date, picks, dropped, scanned, mode, hustle_map, ana_map=None, trial_map=None):
+    ps = [pick_payload(r, i, hustle_map, ana_map, trial_map) for i, r in enumerate(picks, 1)]
     seen, exc = set(), []
     for d in dropped or []:
         fn = d.get("full_name") or ""
@@ -149,9 +210,21 @@ def build_day(date, picks, dropped, scanned, mode, hustle_map):
             "gain": sum(x["gained"] for x in ps),
             "strong": len([x for x in ps if (x["hustle"] or {}).get("verdict") == "强"]),
             "avg_score": round(sum(x["score"] for x in ps) / len(ps), 1) if ps else 0,
+            # 新增的三个数：回答「我现在能不能用」，而不是「我能不能靠它赚钱」
+            "quick": len([x for x in ps if x["try"]["level"] == 0 and not x["try"]["caution"]]),
+            "nocode": len([x for x in ps if "不写代码" in x["try"]["roles"]]),
+            "noinstall": len([x for x in ps if x["try"]["need"] == "ai"]),
         },
         "built_at": datetime.now().isoformat(timespec="seconds"),
     }
+
+
+def content_map(date, prefix):
+    """读 content/<prefix>-<日期>.json，返回 {full_name: 条目}。没有就返回空。"""
+    p = HERE / "content" / f"{prefix}-{date}.json"
+    if not p.exists():
+        return {}
+    return {x["full_name"]: x for x in (load(p) or {}).get("items", []) if x.get("full_name")}
 
 
 def rebuild_bundle():
@@ -162,14 +235,53 @@ def rebuild_bundle():
         if isinstance(d, dict) and d.get("date"):
             items.append(d)
     items.sort(key=lambda x: x["date"], reverse=True)
+    res = load(HERE / "content" / "free-resources.json", {}) or {}
     js = ("/* 自动生成，别手改。重新生成：python build.py */\n"
           "window.RADAR = " +
-          json.dumps({"days": items, "generated_at":
-                      datetime.now().isoformat(timespec="seconds")},
+          json.dumps({"days": items, "res": res, "site": SITE,
+                      "generated_at": datetime.now().isoformat(timespec="seconds")},
                      ensure_ascii=False, indent=None, separators=(",", ":")) +
           ";\n")
     (HERE / "data.js").write_text(js, encoding="utf-8")
+    write_feed(items)
     return items
+
+
+def write_feed(items):
+    """RSS —— 让人能订阅，不用天天想起来手动打开。这是留存，不是锦上添花。"""
+    from xml.sax.saxutils import escape
+
+    def rfc822(date_str):
+        return f"{date_str}T09:00:00+08:00"
+
+    rows = []
+    for d in items[:20]:
+        ps = d.get("picks") or []
+        if not ps:
+            continue
+        top = " · ".join(x["name"] for x in ps[:3])
+        quick = d.get("stats", {}).get("quick", 0)
+        desc = (f"今日 {len(ps)} 个项目，合计 +{d['stats']['gain']:,} star，"
+                f"其中 {quick} 个 10 分钟内能试。头部：{top}。")
+        rows.append(
+            "    <item>\n"
+            f"      <title>{escape(d['date'] + ' · ' + top)}</title>\n"
+            f"      <link>{SITE}</link>\n"
+            f"      <guid isPermaLink=\"false\">sidestar-{d['date']}</guid>\n"
+            f"      <pubDate>{rfc822(d['date'])}</pubDate>\n"
+            f"      <description>{escape(desc)}</description>\n"
+            "    </item>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+           '  <channel>\n'
+           '    <title>GitHub 涨星雷达 · 每日试用清单</title>\n'
+           f'    <link>{SITE}</link>\n'
+           '    <description>每天 10 个 GitHub 新项目，哪些你现在就能用上</description>\n'
+           '    <language>zh-CN</language>\n'
+           f'    <atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>\n'
+           + ("\n".join(rows) + "\n" if rows else "")
+           + '  </channel>\n</rss>\n')
+    (HERE / "feed.xml").write_text(xml, encoding="utf-8")
 
 
 def main():
@@ -195,7 +307,8 @@ def main():
                 hm = {x["full_name"]: x for x in (load(hp) or {}).get("items", [])}
             day = build_day(date, picks,
                             d.get("dropped") or (d.get("daily") or {}).get("dropped"),
-                            d.get("scanned", 0), d.get("mode"), hm)
+                            d.get("scanned", 0), d.get("mode"), hm,
+                            content_map(date, "analysis"), content_map(date, "trial"))
             dump(DAYS / f"{date}.json", day)
             n += 1
         print(f"[OK] 从档案重建 {n} 天")
@@ -209,11 +322,18 @@ def main():
         if hp.exists():
             hm = {x["full_name"]: x for x in (load(hp) or {}).get("items", [])}
             print(f"[*] 副业方案：{len(hm)} 条")
+        am = content_map(date, "analysis")
+        tm = content_map(date, "trial")
+        if am:
+            print(f"[*] 中文内容：{len(am)} 条（含能干什么 / 怎么用）")
+        if tm:
+            print(f"[*] 试用信息：{len(tm)} 条（人工写的「多久能试出来」）")
         day = build_day(date, lp.get("picks") or [], lp.get("dropped"),
-                        lp.get("scanned", 0), lp.get("mode"), hm)
+                        lp.get("scanned", 0), lp.get("mode"), hm, am, tm)
         dump(DAYS / f"{date}.json", day)
         print(f"[OK] {date}：{len(day['picks'])} 个项目，"
-              f"合计 +{day['stats']['gain']:,} star，排除 {len(day['excluded'])}")
+              f"合计 +{day['stats']['gain']:,} star，排除 {len(day['excluded'])}，"
+              f"10 分钟内可试 {day['stats']['quick']} 个")
 
     items = rebuild_bundle()
     print(f"[OK] data.js：共 {len(items)} 天")
