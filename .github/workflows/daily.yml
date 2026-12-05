@@ -1,8 +1,15 @@
 name: 每日涨星雷达
 
-# 09:00 北京时间 = 01:00 UTC
+# 主跑：北京 06:00（= 前一天 22:00 UTC）
+# 补跑：北京 09:00（= 01:00 UTC），06:00 那趟没跑成时兜底；gate 会挡住重复。
+#
+# 为什么提前：GitHub 的 schedule 经常延迟几小时。12-05 那次 01:00 UTC 拖到
+# 08:50 UTC 才跑，trending 页还是同一批项目，10 个全撞 7 天冷却，
+# 榜单被 9 个「今天 +0」的新建库顶替。06:00 跑时 UTC 才 22:00，
+# trending 刚翻完一整天，项目是新的，冷冲突概率低得多。
 on:
   schedule:
+    - cron: "0 22 * * *"
     - cron: "0 1 * * *"
   workflow_dispatch: # 手动跑一次，用来测试
     inputs:
@@ -22,6 +29,10 @@ jobs:
   radar:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    # 22:00 UTC 时北京已经是第二天。日期一律按北京时间算，
+    # 否则「北京 12-06 早上发布的榜」会被写成 12-05，直接覆盖前一天。
+    env:
+      TZ: Asia/Shanghai
 
     steps:
       - uses: actions/checkout@v4
@@ -32,13 +43,38 @@ jobs:
       - name: 检查今天是否已出过
         id: gate
         run: |
-          D=$(date -u +%F)
+          D=$(date +%F)
           if [ -f "data/days/$D.json" ] && [ "${{ inputs.force }}" != "true" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "::notice::今天（$D）已有数据，跳过。要强制重跑请勾选 force。"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
             echo "今天（$D）还没有数据，开始抓取"
+          fi
+
+      # 迟到的定时任务会拿到「还是昨天那批」的 trending。这里把启动时间摊开写进
+      # 摘要，迟得多就显式告警 —— 别让「榜单为什么这么怪」只能靠人肉翻日志。
+      - name: 运行时间自检
+        if: steps.gate.outputs.skip != 'true'
+        run: |
+          BJ=$(date +"%Y-%m-%d %H:%M")
+          UTC_H=$(date -u +%H)
+          # 两个预期触发点（UTC）：22:00 主跑、01:00 补跑，取更近的那个算延迟
+          D1=$(( (10#$UTC_H + 24 - 22) % 24 ))
+          D2=$(( (10#$UTC_H + 24 - 1) % 24 ))
+          if [ "$D1" -lt "$D2" ]; then LATE=$D1; else LATE=$D2; fi
+          {
+            echo "### 运行时间"
+            echo ""
+            echo "| 项 | 值 |"
+            echo "|---|---|"
+            echo "| 北京启动 | $BJ |"
+            echo "| UTC 整点 | ${UTC_H} 时 |"
+            echo "| 距预期触发 | ${LATE} 小时 |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "启动 $BJ（UTC ${UTC_H} 时），距预期触发 ${LATE}h"
+          if [ "$LATE" -ge 4 ]; then
+            echo "::warning::定时任务迟到 ${LATE} 小时，trending 可能还是同一批，留意榜单自检"
           fi
 
       - uses: actions/setup-python@v5
@@ -76,6 +112,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "今天没有变化，跳过提交"
           else
-            git commit -m "data: $(date -u +%F) 涨星榜"
+            git commit -m "data: $(date +%F) 涨星榜"
             git push
           fi
