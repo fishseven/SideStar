@@ -20,8 +20,13 @@ import json
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+# 页面副标题要写「数据截至北京时间 06:00」。抓取时间在 CI 里由 TZ 决定，
+# 但本地跑的时候机器时区可能是别的，所以算「截至」一律用固定的 +08:00，
+# 不信任进程时区 —— 这句话是给读者看的数据新鲜度承诺，错了比不写更糟。
+CST = timezone(timedelta(hours=8))
 
 HERE = Path(__file__).resolve().parent
 # 雷达脚本跟着仓库走（vendored 在 tools/radar），不再依赖本机技能目录。
@@ -248,6 +253,10 @@ def build_day(date, picks, dropped, scanned, mode, hustle_map, ana_map=None, tri
             "noinstall": len([x for x in ps if x["try"]["need"] == "ai"]),
         },
         "built_at": datetime.now().isoformat(timespec="seconds"),
+        # 副标题上的「数据截至北京时间 HH:MM」。用真实的抓取+构建时刻，
+        # 而不是写死 06:00 —— 补跑（09:00 那趟）或者手动重跑时，
+        # 读者看到的时间才是对的。
+        "asof": datetime.now(CST).strftime("%H:%M"),
     }
 
 
