@@ -1,0 +1,1014 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 63,
+ "pools": {
+  "daily": 63,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 7351,
+    "forks": 1487,
+    "watchers": 49,
+    "open_issues": 15,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2026-12-05T08:25:51Z",
+    "updated_at": "2026-12-05T08:49:22Z",
+    "size_kb": 329208,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 28,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 28.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Eynnzerr/TelemetryCleaner",
+    "owner": "Eynnzerr",
+    "owner_type": "User",
+    "name": "TelemetryCleaner",
+    "desc": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "lang": "Kotlin",
+    "stars": 5742,
+    "forks": 368,
+    "watchers": 11,
+    "open_issues": 4,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-11T06:25:10Z",
+    "pushed_at": "2026-12-02T06:15:18Z",
+    "updated_at": "2026-12-05T08:49:48Z",
+    "size_kb": 1128,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 98,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 239.25,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "deepseek-ai/chat-demo",
+    "owner": "deepseek-ai",
+    "owner_type": "Organization",
+    "name": "chat-demo",
+    "desc": "Chat Demo",
+    "lang": "TypeScript",
+    "stars": 5662,
+    "forks": 1375,
+    "watchers": 21,
+    "open_issues": 1,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-12T08:08:19Z",
+    "pushed_at": "2026-11-24T11:20:28Z",
+    "updated_at": "2026-12-05T07:15:06Z",
+    "size_kb": 279,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://deepseek-ai.github.io/chat-demo/",
+    "url": "https://github.com/deepseek-ai/chat-demo",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 246.17391304347825,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Chat Demo",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Chat Demo",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Chat Demo",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "owner_type": "User",
+    "name": "fast-anything",
+    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "lang": "Rust",
+    "stars": 6532,
+    "forks": 511,
+    "watchers": 21,
+    "open_issues": 4,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools",
+     "ffi",
+     "mcp",
+     "mcp-server",
+     "napi-rs",
+     "nodejs",
+     "optimization",
+     "performance",
+     "profiler",
+     "pyo3",
+     "python",
+     "rewrite-it-in-rust",
+     "ruby",
+     "rust",
+     "typescript"
+    ],
+    "created_at": "2026-11-21T14:40:27Z",
+    "pushed_at": "2026-12-04T13:18:47Z",
+    "updated_at": "2026-12-05T08:49:05Z",
+    "size_kb": 1841,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 502.46153846153845,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Don't re 写作它在 Rust. Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Don't re 写作它在 Rust. Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "simplexai-labs/linger",
+    "owner": "simplexai-labs",
+    "owner_type": "Organization",
+    "name": "linger",
+    "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "lang": "TypeScript",
+    "stars": 6137,
+    "forks": 553,
+    "watchers": 24,
+    "open_issues": 151,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "agent-teams",
+     "ai-agent",
+     "desktop-app",
+     "local-ai",
+     "local-llm",
+     "mcp",
+     "memory",
+     "open-source",
+     "personal-agent",
+     "polystrata",
+     "proactive-agent",
+     "proactive-ai",
+     "self-hosted",
+     "voice-assistant"
+    ],
+    "created_at": "2026-11-10T03:50:38Z",
+    "pushed_at": "2026-12-05T08:44:29Z",
+    "updated_at": "2026-12-05T08:46:23Z",
+    "size_kb": 82251,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://heylinger.com",
+    "url": "https://github.com/simplexai-labs/linger",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 245.48,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Linger 是开源个人智能体运行 Fully 在你的 PC。We aim 到 break Big Tech’s grip 在 AI 由 bringing 强大本地 AI 到 everyday computers through efficient 模型–harness co-设计, so everyone 能运行 their own。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Linger 是开源个人智能体运行 Fully 在你的 PC。We aim 到 break Big Tech’s grip 在 AI 由 bringing 强大本地 AI 到 everyday computers through efficient 模型–harness co-设计, so everyone 能运行 their own。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "4lwayz/portwatch-vi",
+    "owner": "4lwayz",
+    "owner_type": "User",
+    "name": "portwatch-vi",
+    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "lang": "JavaScript",
+    "stars": 8494,
+    "forks": 257,
+    "watchers": 119,
+    "open_issues": 376,
+    "license": "",
+    "license_name": "",
+    "topics": [],
+    "created_at": "2026-11-21T23:16:41Z",
+    "pushed_at": "2026-12-05T08:41:48Z",
+    "updated_at": "2026-12-05T08:33:39Z",
+    "size_kb": 7797,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "portwatch-vi.xyz",
+    "url": "https://github.com/4lwayz/portwatch-vi",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 653.3846153846154,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "没有 LICENSE 文件，严格说不能商用",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "community recompilation 与 emulation efforts, updated daily的Does GTA VI 运行在 PC yet? live 追踪 er",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：community recompilation 与 emulation efforts, updated daily的Does GTA VI 运行在 PC yet? live 追踪 er",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "owner_type": "User",
+    "name": "llm.asm",
+    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "lang": "Assembly",
+    "stars": 5913,
+    "forks": 876,
+    "watchers": 53,
+    "open_issues": 33,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "assembly",
+     "avx2",
+     "bare-metal",
+     "gpu",
+     "llm",
+     "machine-learning",
+     "nasm",
+     "nvidia",
+     "osdev",
+     "qwen",
+     "rtx3090",
+     "sass",
+     "transformer",
+     "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51Z",
+    "pushed_at": "2026-12-05T06:29:04Z",
+    "updated_at": "2026-12-05T08:50:17Z",
+    "size_kb": 5390,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 591.3,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "huami1314/GestaltX",
+    "owner": "huami1314",
+    "owner_type": "User",
+    "name": "GestaltX",
+    "desc": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+    "lang": "Swift",
+    "stars": 9326,
+    "forks": 2794,
+    "watchers": 27,
+    "open_issues": 118,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-09T05:15:48Z",
+    "pushed_at": "2026-12-03T05:31:49Z",
+    "updated_at": "2026-12-05T07:28:41Z",
+    "size_kb": 2735,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/huami1314/GestaltX",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 358.6923076923077,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "手机 Gestalt 编辑器面向 iOS 27.x, featuring region-代码 tweaks, 设备 presets, 备份",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：手机 Gestalt 编辑器面向 iOS 27.x, featuring region-代码 tweaks, 设备 presets, 备份",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "nvdriver/nvdriver",
+    "owner": "nvdriver",
+    "owner_type": "Organization",
+    "name": "nvdriver",
+    "desc": "",
+    "lang": "Rust",
+    "stars": 6737,
+    "forks": 878,
+    "watchers": 56,
+    "open_issues": 103,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-27T20:42:34Z",
+    "pushed_at": "2026-12-05T08:18:46Z",
+    "updated_at": "2026-12-05T08:46:56Z",
+    "size_kb": 73206,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "default_branch": "master",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 962.4285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：7 天涨到 6,737 星（日均 962），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 10,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "> **平台:** 这个是 **Linux** driver repository. 面向 Windows, see ****（取自 README 首段）",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：> **平台:** 这个是 **Linux** driver repository. 面向 Windows, see ****",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "owner": "krisgfx9",
+    "owner_type": "User",
+    "name": "Wireless-Device-Battery-Monitor",
+    "desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "lang": "C++",
+    "stars": 6274,
+    "forks": 534,
+    "watchers": 5,
+    "open_issues": 3581,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-16T19:28:29Z",
+    "pushed_at": "2026-11-22T18:09:36Z",
+    "updated_at": "2026-12-05T08:14:19Z",
+    "size_kb": 2411,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 348.55555555555554,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "接口太难调",
+     "change": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+     "gap": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 339871,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 339871,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333005,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333005,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 157126
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 133839
+   },
+   {
+    "full_name": "TauricResearch/TradingAgents",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 125349
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 91133
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 82441
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 80817,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 80817,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79320,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79320,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 71106
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 60727
+   },
+   {
+    "full_name": "p-e-w/heretic",
+    "reason": "项目已归档",
+    "stars": 45574
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 31528
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22194,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22194,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 21746
+   },
+   {
+    "full_name": "Universidade-Livre/ciencia-da-computacao",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 21368
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 20569,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 20569,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 17522
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16573
+   },
+   {
+    "full_name": "yc-software/qm",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16305
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 8283,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 8283,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "pithings/unkernel",
+    "stars": 6374,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "pithings/unkernel",
+    "stars": 6374,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "ravindu644/Droidspaces-OSS",
+    "stars": 3217,
+    "reason": "1 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ravindu644/Droidspaces-OSS",
+    "stars": 3217,
+    "reason": "综合 26 分（C 级），名额有限，这一期没进",
+    "score": 26
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 1965
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-05",
+ "archived_at": "2026-12-05T08:50:47"
+}

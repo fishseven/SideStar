@@ -20,7 +20,28 @@
     "ersinkoc/phonebox",
     "erkamyaman/rust-anything"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 63,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "BitterSecurity/Decepticon",
+    "Eynnzerr/TelemetryCleaner",
+    "deepseek-ai/chat-demo",
+    "EL4CTEO/fast-anything",
+    "simplexai-labs/linger",
+    "4lwayz/portwatch-vi",
+    "alesha-pro/llm.asm",
+    "huami1314/GestaltX",
+    "nvdriver/nvdriver",
+    "krisgfx9/Wireless-Device-Battery-Monitor"
+   ]
   }
  ],
- "updated_at": "2026-12-04T15:48:13"
+ "updated_at": "2026-12-05T08:50:47"
 }
