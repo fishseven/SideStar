@@ -444,6 +444,17 @@ footer a{color:var(--dim)}
     }
     var pk = el.querySelector("#pickCard");
     if(pk) pk.onclick = function(){ state.view="hustle"; syncTabs(); render(); window.scrollTo({top:0,behavior:"smooth"}); };
+    updateFoot();
+  }
+  /* 页脚：说清这一天是怎么来的，别把机器生成的写成人工精修 */
+  function updateFoot(){
+    var d = day(), ps = (d && d.picks) || [];
+    var autoN = ps.filter(function(p){ return (p.hustle||{}).auto; }).length;
+    var how = !ps.length ? "自动抓取"
+      : autoN >= ps.length ? "自动抓取生成"
+      : autoN ? "自动抓取 + 部分人工精修"
+      : "自动抓取 + 人工精修";
+    $("#footMeta").textContent = "本页由涨星雷达数据整理 · " + how;
   }
   function syncTabs(){
     [].forEach.call(document.querySelectorAll(".tab"), function(b){
@@ -456,7 +467,7 @@ footer a{color:var(--dim)}
     b.onclick = function(){ state.view = b.dataset.view; syncTabs(); render(); };
   });
 
-  $("#footMeta").textContent = "作者 夜秣 · 公众号「夜秣AI搞钱」· 本页由「夜秣git副业雷达」数据 + 人工精修生成";
+  updateFoot();
   // 滚下去就把大标题收起来，只留品牌和日期条——手机上一屏就那么多地方
   var lastMini = false;
   window.addEventListener("scroll", function(){
