@@ -442,7 +442,11 @@ def _pick_daily(cands, args, dropped):
     k = rank_key()
     cands.sort(key=k)
     why, meta = [], {}
-    head, _, _days = store.cooldown_pick(cands, args.top, "daily", why, meta)
+    # 按涨星排的日子，一半名额留给「今天真在涨」的项目，不让涨星为 0 的先到先得。
+    # 12-05 就是 9 个 +0 的新建库把名额吃满，冷却放宽档压根没轮到。
+    cap = args.top // 2 if RANK_MODE == "gained" else None
+    head, _, _days = store.cooldown_pick(cands, args.top, "daily", why, meta,
+                                         zero_cap=cap)
     dropped.extend(why)
     if meta.get("relaxed"):
         log(f"[!] 新项目不够，每日重点的冷却放宽到 "

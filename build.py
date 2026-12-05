@@ -176,6 +176,9 @@ def pick_payload(r, rank, hustle_map, ana_map=None, trial_map=None):
         "stars": r.get("stars") or 0,
         "forks": r.get("forks") or 0,
         "gained": r.get("gained") or 0,
+        # 新项目不够时被放宽冷却捞回来的，值是「几天前推过」。
+        # 页面要标出来，不然用户以为这份榜单在偷懒复读。
+        "re_pushed": int(r.get("_re_pushed") or 0),
         "score": r.get("score") or 0,
         "grade": r.get("grade") or "C",
         "form": form,
