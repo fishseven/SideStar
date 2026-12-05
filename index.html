@@ -421,10 +421,15 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
   function renderSub(){
     var d = day(); if(!d){ $("#hdSub").innerHTML=""; return; }
     var s = d.stats || {};
+    // 读者最想知道的两件事：这份榜单是什么时候的，我打开它还有没有意义。
+    // 所以「截止时间」紧跟日期，比「扫了多少个仓库」更靠前。
+    var asof = d.asof || "06:00";
     $("#hdSub").innerHTML =
       '<span>📅 '+esc(d.date)+'</span>'+
-      '<span>扫了 '+fmt(d.scanned)+' 个</span>'+
-      '<span>'+fmt((d.picks||[]).length)+' 个入选</span>'+
+      '<span>🕕 数据截至北京时间 '+esc(asof)+'</span>'+
+      // 「扫了多少 / 入选多少」原来拆成两个 span，390px 下会被换行拆散
+      // （第一行挤三个、第二个孤零零掉到下一行）。并成一句读着才连贯。
+      '<span>扫了 '+fmt(d.scanned)+' 个 · 入选 '+fmt((d.picks||[]).length)+'</span>'+
       (s.quick?'<span>'+fmt(s.quick)+' 个 10 分钟内能试</span>':'');
   }
 
