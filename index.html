@@ -134,6 +134,10 @@ h1 em{font-style:normal;color:var(--acc)}
   overflow-wrap:anywhere}
 .ttl .repo{font-size:11.5px;color:var(--dim);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
   margin-top:2px;overflow-wrap:anywhere}
+/* 复推标记：新项目不够时才会出现的「老面孔」，说清楚比装没事强 */
+.ttl .repush{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:5px;
+  font-family:inherit;font-size:10px;color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);vertical-align:1px}
 .gain{text-align:right;flex:none}
 .gain .n{font-size:15px;font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
 .gain .l{font-size:10px;color:var(--dim)}
@@ -477,7 +481,8 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
       '<div class="card-top">'+
         '<div class="rank '+(i<3?"top":"")+'">'+String(i+1).padStart(2,"0")+'</div>'+
         '<div class="ttl"><h3>'+esc(p.name||p.full_name)+'</h3>'+
-          '<div class="repo">'+esc(p.full_name)+'</div></div>'+
+          '<div class="repo">'+esc(p.full_name)+
+            (p.re_pushed?'<span class="repush">'+esc(String(p.re_pushed))+' 天前推过</span>':'')+'</div></div>'+
         '<div class="gain"><div class="n">'+(p.gained>0?"+"+fmt(p.gained):"—")+'</div>'+
           '<div class="l">今日涨星</div></div>'+
       '</div>'+

@@ -149,8 +149,11 @@ def marked_seen(r, acc=None):
 
 # ---------------------------------------------------------------- 冷却期选取
 
-def cooldown_pick(picks, need, tab="daily", why_out=None, meta=None):
+def cooldown_pick(picks, need, tab="daily", why_out=None, meta=None, zero_cap=None):
     """从排好序的候选里挑 need 个，最近推过的先跳过；不够就逐级放宽。
+
+    zero_cap：涨星为 0 的项目最多占几个名额（None 不限）。
+    这是给「涨星榜」用的底线 —— 详见下面的 2026-12-05 事故。
 
     返回 (选中, [], 实际冷却天数)。被挡下的写进 why_out。
 
@@ -164,17 +167,30 @@ def cooldown_pick(picks, need, tab="daily", why_out=None, meta=None):
     base = COOLDOWN.get(tab, 7)
     steps = [s for s in RELAX_STEPS if s is None or s >= base] or [base]
 
+    def has_gain(r):
+        return (r.get("gained") or 0) > 0
+
     chosen, taken, used, reused = [], set(), base, 0
+    rep_cap = max(1, need // 2)
+    held = []          # 被各种封顶挡下的，名额没填满时再按「有涨星优先」捞回来
     for days in steps:
         if len(chosen) >= need:
             break
         used = days
         pool = picks
         if days is None:
-            # 完全放开时改成「最久没推的优先」。
-            # 不然分数最高的那几个会永远霸榜：第 3 天推 p00，第 4 天还是 p00，
-            # 用户看到的是一份三天前就该换掉的榜单。
+            # 完全放开时的顺序，决定「名额最后到底给谁」。
+            #
+            # 原来是「最久没推的优先」，而这个排序值对从没出现过的项目是
+            # "0000-00-00"（最小）——于是 search_new 永远排第一，哪怕它们今天
+            # 一股没涨。
+            #
+            # 复推的前提是「它还在涨」。所以先按有没有涨星分组，再按涨星大小，
+            # 最后才轮到「多久没推」。这样宁可推一个昨天推过但今天又涨 3000 的，
+            # 也不推一个从没见过、今天一动不动的。
             pool = sorted(picks, key=lambda r: (
+                0 if has_gain(r) else 1,
+                -(r.get("gained") or 0),
                 info(r.get("full_name", ""), acc).get("last") or "0000-00-00"))
         for r in pool:
             if len(chosen) >= need:
@@ -184,6 +200,20 @@ def cooldown_pick(picks, need, tab="daily", why_out=None, meta=None):
                 continue
             seen, gap, last = marked_seen(r, acc)
             annotate(r, acc)
+            # 复推占比封顶：最多一半名额。不封顶的话，trending 一整天都撞冷却时
+            # 榜单会整份变成昨天的复读机 —— 用户第二天就看明白了。
+            if days is None and seen and gap < base and reused >= rep_cap:
+                held.append(r)
+                continue
+            # 🔴 没涨星的项目限额。2026-12-05 的真实事故：
+            # search_new 一次给了 9 个「30 天内新建、今天 +0」的库，它们从来没推过，
+            # 冷却期一个都挡不住，7 天档就把 10 个名额填满了 —— 后面所有放宽档位
+            # 压根没轮到。页面顶着「今天涨星 28」，workflow 全绿。
+            # 名额有限时，宁可用昨天推过但今天真在涨的，也不让 +0 的先到先得。
+            if zero_cap is not None and not has_gain(r) and \
+                    sum(1 for c in chosen if not has_gain(c)) >= zero_cap:
+                held.append(r)
+                continue
             if days is None or not seen or gap >= days:
                 chosen.append(r)
                 taken.add(fn)
@@ -191,8 +221,26 @@ def cooldown_pick(picks, need, tab="daily", why_out=None, meta=None):
                 # 隔了 30 天自然过了 7 天冷却的，是正常轮换，不叫回看。
                 if seen and gap < base:
                     reused += 1
+                    # 页面要说清楚「这不是新面孔」，否则读者只会觉得榜单在偷懒。
+                    r["_re_pushed"] = gap
         if len(chosen) >= need:
             break
+
+    # 名额还没填满，把封顶挡下的按「有涨星优先」补回来 —— 宁可重复一个，
+    # 也别让当天只有 6 个项目。
+    for r in sorted(held, key=lambda x: (0 if has_gain(x) else 1)):
+        if len(chosen) >= need:
+            break
+        fn = r.get("full_name") or ""
+        if fn in taken:
+            continue
+        chosen.append(r)
+        taken.add(fn)
+        last = info(fn, acc).get("last") or ""
+        gap = _gap_days(last, _today_str()) if last else 0
+        if 0 < gap < base:
+            reused += 1
+            r["_re_pushed"] = gap
 
     for r in picks:
         if (r.get("full_name") or "") in taken:
