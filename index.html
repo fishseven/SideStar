@@ -773,5 +773,24 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
   renderAll();
 })();
 </script>
+
+<!-- 访问统计：GitHub Pages 不提供访问日志（仓库 Insights 里的 Traffic 统计的是
+     github.com 上的仓库页面，不是这个站点），所以活跃度只能前端埋点。
+     两条规矩：① ID 空着、或本地 file:// 打开时一律不上报，别让自己调试污染数据；
+     ② 异步加载 + onerror 兜底，统计服务被墙或挂了都不拖慢页面。
+     填法：tongji.baidu.com 添加站点（域名 fishseven.github.io）→ 复制代码里
+     hm.js? 后面那串，填到下面 ID 里，别的不用改。 -->
+<script>
+  (function () {
+    var ID = "";
+    if (!ID || location.protocol === "file:") return;
+    window._hmt = window._hmt || [];
+    var hm = document.createElement("script");
+    hm.async = true;
+    hm.src = "https://hm.baidu.com/hm.js?" + ID;
+    hm.onerror = function () {};
+    (document.head || document.body).appendChild(hm);
+  })();
+</script>
 </body>
 </html>
