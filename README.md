@@ -23,6 +23,8 @@ content/
   free-resources.json    「免费」页的常驻内容
 feed.xml                RSS，build.py 生成
 build.py                把 last_picks.json + content 拼成 data.js
+make_share.py           生成小红书内容包（封面图 + 文案 + 手机页）
+share/                  上面那条的产物，随 Pages 上线
 tools/radar/            抓取与评分引擎（vendored，不依赖本机环境）
   scripts/              radar.py 主入口
   templates/            报告模板
@@ -66,6 +68,18 @@ share/index.html    手机打开：长按存图、点一下复制文案
 
 由于雷达给的项目简介是机翻的（「Don't re 写作它在 Rust」这种），文案不写简介，
 只写三件人话能说清的事：什么形态、要花多久试、第 1 步做什么。
+
+## 访问统计
+
+GitHub Pages **不提供访问日志**：仓库 Insights 里的 Traffic 统计的是 `github.com/owner/repo`
+这个仓库页面，跟 Pages 站点是两回事。所以站点活跃度只能前端埋点。
+
+当前接的是百度统计。`tongji.baidu.com` 添加站点（域名填 `fishseven.github.io`），
+复制它给的代码里 `hm.js?` 后面那串 ID，填进 `index.html` 底部 `var ID = ""` 即可，其余不用改。
+
+- 本地 `file://` 打开不上报，避免调试时污染数据
+- 脚本异步加载，加载失败（被墙、服务挂了）不影响页面
+- 数据在百度统计后台看：实时访客、趋势、来源、地域、页面路径
 
 ## 三种「试用信息」从哪来
 
