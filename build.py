@@ -285,7 +285,28 @@ def rebuild_bundle():
           ";\n")
     (HERE / "data.js").write_text(js, encoding="utf-8")
     write_feed(items)
+    stamp_datajs(items)
     return items
+
+
+def stamp_datajs(items):
+    """给 index.html 里的 data.js 引用换上版本号。
+
+    GitHub Pages 给静态文件的 Cache-Control 是 max-age=600，浏览器会自己存
+    十分钟。早上 06:00 出刊后有人打开，很可能拿到昨晚那份 —— 页面看着正常，
+    只是少了今天这一期，人根本不会想到去强制刷新。
+
+    版本号用最新一期日期，出刊时变一次，浏览器就必须重新取。
+    只改这一行，index.html 其余部分仍然是手写的。
+    """
+    latest = (items[0]["date"] if items else "").replace("-", "")
+    if not latest:
+        return
+    html = HERE / "index.html"
+    s = html.read_text(encoding="utf-8")
+    new = re.sub(r'src="data\.js(\?v=[0-9A-Za-z]+)?"', f'src="data.js?v={latest}"', s)
+    if new != s:
+        html.write_text(new, encoding="utf-8")
 
 
 def write_feed(items):
