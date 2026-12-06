@@ -41,7 +41,28 @@
     "nvdriver/nvdriver",
     "krisgfx9/Wireless-Device-Battery-Monitor"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 64,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "mjmirza/app-store-compliance",
+    "Niko1221/Strata",
+    "Alishahryar1/free-claude-code",
+    "ArnasDon/wacrm",
+    "jundot/omlx",
+    "WhiteBr1ck/agy-powertools",
+    "nexu-io/opengame",
+    "gary23w/f-ck_data_brokers",
+    "DeadInternetStudios/100x-engineer-skill",
+    "jhaizhou-ops/S2Arm"
+   ]
   }
  ],
- "updated_at": "2026-12-05T08:50:47"
+ "updated_at": "2026-12-06T09:16:41"
 }

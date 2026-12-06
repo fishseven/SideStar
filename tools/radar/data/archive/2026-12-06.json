@@ -1,0 +1,1075 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 64,
+ "pools": {
+  "daily": 64,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "mjmirza/app-store-compliance",
+    "owner": "mjmirza",
+    "owner_type": "User",
+    "name": "app-store-compliance",
+    "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "lang": "Shell",
+    "stars": 11244,
+    "forks": 955,
+    "watchers": 20,
+    "open_issues": 33,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "accessibility",
+     "ai-agents",
+     "android",
+     "app-review-guidelines",
+     "app-store",
+     "app-store-connect",
+     "app-store-rejection",
+     "app-store-review",
+     "claude-code",
+     "coppa",
+     "data-safety",
+     "eu-ai-act",
+     "gdpr",
+     "google-play",
+     "google-play-policy",
+     "ios",
+     "mobile-compliance",
+     "play-console",
+     "pre-submission-checklist",
+     "privacy-manifest"
+    ],
+    "created_at": "2026-06-06T11:29:45Z",
+    "pushed_at": "2026-12-05T11:51:35Z",
+    "updated_at": "2026-12-06T01:15:04Z",
+    "size_kb": 3703,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://mjmirza.github.io/app-store-compliance/",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "default_branch": "main",
+    "gained": 3008,
+    "since": "weekly",
+    "source": "trending",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 429.7142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Avoid common 应用 Store 与 Google 播放 rejections。Open 播放书与 pre-submission guard 带 128 文档 ed rejection patterns 与 fixes, 隐私 manifest 与数据 safety checks, 117 追踪 ed deadlines (EU AI Act, DSA, COPPA, age laws), 与技能面向 AI coding 智能体。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Avoid common 应用 Store 与 Google 播放 rejections。Open 播放书与 pre-submission guard 带 128 文档 ed rejection patterns 与 fixes, 隐私 manifest 与数据 safety checks, 117 追踪 ed deadlines (EU AI Act, DSA, COPPA, age laws), 与技能面向 AI coding 智能体。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 52019,
+    "forks": 6026,
+    "watchers": 240,
+    "open_issues": 2194,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z",
+    "pushed_at": "2026-12-05T21:13:44Z",
+    "updated_at": "2026-12-06T01:12:30Z",
+    "size_kb": 159911,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "default_branch": "main",
+    "gained": 804,
+    "since": "daily",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 804.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：72 天涨到 52,019 星（日均 722），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 13,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Alishahryar1/free-claude-code",
+    "owner": "Alishahryar1",
+    "owner_type": "User",
+    "name": "free-claude-code",
+    "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "lang": "Python",
+    "stars": 77295,
+    "forks": 12093,
+    "watchers": 505,
+    "open_issues": 460,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2026-01-28T19:02:30Z",
+    "pushed_at": "2026-12-06T00:19:51Z",
+    "updated_at": "2026-12-06T01:16:09Z",
+    "size_kb": 19748,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "default_branch": "main",
+    "gained": 397,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 397.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "使用 Claude 代码, 代码 x, Antigravity, VS 代码, Pi, 与 Open 代码 (与 6 other harnesses) 面向免费 (1.3B+ 免费 tokens) 从你的 terminal, 应用, IDE, 或 phone, 与 now 从 browser 带原生 browser sessions (multi-harness + multi-模型) like OpenClaw (语音 supported + ToS friendly)",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：使用 Claude 代码, 代码 x, Antigravity, VS 代码, Pi, 与 Open 代码 (与 6 other harnesses) 面向免费 (1.3B+ 免费 tokens) 从你的 terminal, 应用, IDE, 或 phone, 与 now 从 browser 带原生 browser sessions (multi-harness + multi-模型) like OpenClaw (语音 supported + ToS friendly)",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "owner": "ArnasDon",
+    "owner_type": "User",
+    "name": "wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": 3275,
+    "forks": 7356,
+    "watchers": 37,
+    "open_issues": 38,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "crm",
+     "crm-template",
+     "mcp-server",
+     "nextjs",
+     "no-code",
+     "open-source-crm",
+     "sales-pipeline",
+     "self-hosted",
+     "shared-inbox",
+     "supabase",
+     "team-inbox",
+     "typescript",
+     "whatsapp",
+     "whatsapp-business-api",
+     "whatsapp-cloud-api",
+     "whatsapp-crm"
+    ],
+    "created_at": "2026-04-16T14:04:40Z",
+    "pushed_at": "2026-12-04T13:25:11Z",
+    "updated_at": "2026-12-06T01:09:28Z",
+    "size_kb": 7196,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://wacrm.tech",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "default_branch": "main",
+    "gained": 167,
+    "since": "daily",
+    "source": "trending",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模板主题",
+    "velocity": 167.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jundot/omlx",
+    "owner": "jundot",
+    "owner_type": "User",
+    "name": "omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 24487,
+    "forks": 2357,
+    "watchers": 117,
+    "open_issues": 519,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "apple-silicon",
+     "inference-server",
+     "llm",
+     "macos",
+     "mlx",
+     "openai-api"
+    ],
+    "created_at": "2026-02-13T14:13:27Z",
+    "pushed_at": "2026-12-05T11:41:35Z",
+    "updated_at": "2026-12-06T01:09:15Z",
+    "size_kb": 104865,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://omlx.ai",
+    "url": "https://github.com/jundot/omlx",
+    "default_branch": "main",
+    "gained": 81,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 81.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "WhiteBr1ck/agy-powertools",
+    "owner": "WhiteBr1ck",
+    "owner_type": "User",
+    "name": "agy-powertools",
+    "desc": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+    "lang": "JavaScript",
+    "stars": 4805,
+    "forks": 235,
+    "watchers": 6,
+    "open_issues": 16,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "antigravity",
+     "antigravity-plugin",
+     "codex",
+     "telemetry",
+     "ui-enhancement"
+    ],
+    "created_at": "2026-11-16T21:35:31Z",
+    "pushed_at": "2026-12-05T20:45:01Z",
+    "updated_at": "2026-12-06T01:10:59Z",
+    "size_kb": 22011,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/WhiteBr1ck/agy-powertools",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 92,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 252.89473684210526,
+    "_gaps": [
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 1,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "nexu-io/opengame",
+    "owner": "nexu-io",
+    "owner_type": "Organization",
+    "name": "opengame",
+    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "lang": "TypeScript",
+    "stars": 5638,
+    "forks": 865,
+    "watchers": 26,
+    "open_issues": 116,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-game-generator",
+     "claude-code",
+     "codex",
+     "deepseek",
+     "deepseek-harness",
+     "dsh",
+     "game-development",
+     "game-engine",
+     "indie-game",
+     "local-first",
+     "mcp",
+     "mini-games",
+     "playable-ads",
+     "threejs",
+     "unity",
+     "unreal-engine",
+     "vibe-coding",
+     "wechat-minigame"
+    ],
+    "created_at": "2026-11-25T10:35:45Z",
+    "pushed_at": "2026-12-05T20:27:12Z",
+    "updated_at": "2026-12-06T00:33:03Z",
+    "size_kb": 1734016,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "Agent技能",
+    "velocity": 563.8,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "gary23w/f-ck_data_brokers",
+    "owner": "gary23w",
+    "owner_type": "User",
+    "name": "f-ck_data_brokers",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "lang": "Python",
+    "stars": 4692,
+    "forks": 438,
+    "watchers": 32,
+    "open_issues": 25,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ccpa",
+     "cli",
+     "data-brokers",
+     "data-deletion",
+     "gdpr",
+     "lgpd",
+     "mcp",
+     "mcp-server",
+     "opt-out",
+     "personal-data",
+     "pipeda",
+     "privacy",
+     "privacy-tools",
+     "python"
+    ],
+    "created_at": "2026-11-26T17:53:07Z",
+    "pushed_at": "2026-12-05T20:26:06Z",
+    "updated_at": "2026-12-06T01:01:52Z",
+    "size_kb": 563,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://agent.garrettstimpson.ca/remove",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "命令行",
+    "velocity": 521.3333333333334,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "f*ck_data_brokers.py 是免费, 开源 Python script sends opt-out 与 deletion requests 到数据 brokers 在你的 behalf",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：f*ck_data_brokers.py 是免费, 开源 Python script sends opt-out 与 deletion requests 到数据 brokers 在你的 behalf",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "owner": "DeadInternetStudios",
+    "owner_type": "User",
+    "name": "100x-engineer-skill",
+    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "lang": "JavaScript",
+    "stars": 4487,
+    "forks": 422,
+    "watchers": 10,
+    "open_issues": 2,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "codex",
+     "cursor",
+     "formal-verification"
+    ],
+    "created_at": "2026-11-23T11:06:07Z",
+    "pushed_at": "2026-12-05T14:28:44Z",
+    "updated_at": "2026-12-06T01:14:53Z",
+    "size_kb": 9916,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 373.9166666666667,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "100x 是技能由 former Cursor 引擎 er 把提示词变成 formally verified, production-ready 代码",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：100x 是技能由 former Cursor 引擎 er 把提示词变成 formally verified, production-ready 代码",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jhaizhou-ops/S2Arm",
+    "owner": "jhaizhou-ops",
+    "owner_type": "User",
+    "name": "S2Arm",
+    "desc": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+    "lang": "C#",
+    "stars": 4440,
+    "forks": 717,
+    "watchers": 12,
+    "open_issues": 937,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "android",
+     "apple-silicon",
+     "arm64",
+     "game-porting",
+     "ios",
+     "ipados",
+     "macos",
+     "metal",
+     "s2arm",
+     "static-recompilation",
+     "switch",
+     "vulkan"
+    ],
+    "created_at": "2026-11-08T05:49:46Z",
+    "pushed_at": "2026-12-06T01:05:53Z",
+    "updated_at": "2026-12-06T00:57:56Z",
+    "size_kb": 175789,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://s2arm.com",
+    "url": "https://github.com/jhaizhou-ops/S2Arm",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 164.44444444444446,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 340506,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 340506,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333344,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333344,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 158296
+   },
+   {
+    "full_name": "ggml-org/llama.cpp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 137647
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 134838
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 91316
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 81227
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 81070,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 81070,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79566,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79566,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 60992
+   },
+   {
+    "full_name": "p-e-w/heretic",
+    "reason": "项目已归档",
+    "stars": 45721
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 31978
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22356,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22356,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 21902
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 18230
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16720
+   },
+   {
+    "full_name": "yc-software/qm",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16360
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 9814,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 9814,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "pithings/unkernel",
+    "stars": 6504,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "pithings/unkernel",
+    "stars": 6504,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 5723,
+    "reason": "综合 44 分（C 级），名额满了"
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 5723,
+    "reason": "综合 44 分（C 级），名额有限，这一期没进",
+    "score": 44
+   },
+   {
+    "full_name": "XinaTian/MROffice",
+    "stars": 5067,
+    "reason": "综合 57 分（B 级），名额满了"
+   },
+   {
+    "full_name": "XinaTian/MROffice",
+    "stars": 5067,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "Reukix/Reloc",
+    "stars": 4912,
+    "reason": "综合 60 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Reukix/Reloc",
+    "stars": 4912,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "RMvdesi/obsidian-prism",
+    "stars": 4631,
+    "reason": "综合 62 分（B 级），名额满了"
+   },
+   {
+    "full_name": "RMvdesi/obsidian-prism",
+    "stars": 4631,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2032
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-06",
+ "archived_at": "2026-12-06T09:16:41"
+}
