@@ -783,7 +783,11 @@ footer .fl a{color:var(--txt2);text-decoration:none;font-size:12px}
 <script>
   (function () {
     var ID = "";
-    if (!ID || location.protocol === "file:") return;
+    // 只统计正式站点。本地 file:// 打开、或者起个 http-server 预览，
+    // 都不该把访问算进去 —— 自己调试一次就等于凭空多一个访客，
+    // 数据一脏，后面看什么趋势都没意义。
+    var HOST = "fishseven.github.io";
+    if (!ID || location.hostname !== HOST) return;
     window._hmt = window._hmt || [];
     var hm = document.createElement("script");
     hm.async = true;
