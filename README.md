@@ -1,6 +1,6 @@
 # SideStar · GitHub 涨星雷达
 
-每天早上 6 点抓取前一天 GitHub 新增 star 最多的 10 个**个人项目**（剔掉官方、基金会、大厂、高校仓库和纯清单合集），
+每天早上抓取前一天 GitHub 新增 star 最多的 10 个**个人项目**（剔掉官方、基金会、大厂、高校仓库和纯清单合集），
 排成一份能回看的榜，并且**回答一个问题：这些项目里，哪个你现在就能用上。**
 
 不是「哪个能拿去赚钱」——那是上一版。这一版赌的是：**先让人真的用起来，比先教人赚钱更能留住人。**
@@ -29,7 +29,7 @@ tools/radar/            抓取与评分引擎（vendored，不依赖本机环境
   scripts/              radar.py 主入口
   templates/            报告模板
   data/                 last_picks.json、archive/、seen.json（冷却记账）
-.github/workflows/daily.yml   每天 22:00 / 01:00 UTC 两次触发
+.github/workflows/daily.yml   每天 22,1,4,7,10 UTC 五档触发
 ```
 
 ## 部署
@@ -44,7 +44,8 @@ tools/radar/            抓取与评分引擎（vendored，不依赖本机环境
 
 ## 每天发生什么
 
-`cron: 0 22 * * *`（UTC）＝ 北京时间 06:00 主跑，`0 1 * * *` 是 09:00 的补跑（当天已有数据会自动跳过）：
+`cron: 0 22,1,4,7,10 * * *`（UTC）＝ 北京 06:00 起，每 3 小时一档，一直到 18:00。
+第一档成功出刊后，后面几档看到当天已有数据就跳过（只花二十几秒）：
 
 1. `radar.py run --top 10` 抓取、打分、按涨星排序，写 `tools/radar/data/last_picks.json`
 2. `build.py` 把它拼成 `data/days/<日期>.json`，重生成 `data.js` 和 `feed.xml`
@@ -107,7 +108,9 @@ git checkout main && git merge --no-ff feat/<主题> && git push
 
 ## 已知的坑
 
-- **定时不准时**：GitHub 的 cron 高峰期会延迟几分钟到半小时。要精确到分钟得换外部调度（如 Vercel Cron）。
+- **定时不准时，而且不是「几分钟」**：这个仓库实测被拖过 7h50m、5h07m、7h36m，12-07 更是一档都没触发。
+  GitHub 的 scheduled workflow 会被延迟甚至直接丢弃。所以 cron 排了五档兜底，
+  保证「当天一定有数据」，但不保证几点。要精确到点只能换外部调度器（Cloudflare Worker cron 之类）。
 - **60 天没提交会被暂停**：GitHub 会停掉长期无活动仓库的定时任务，去 Actions 页面点 Enable 即可（这个仓库每天自动提交，正常不会触发）。
 - **同一天重跑会换榜**：冷却机制会把当天已推过的项目挡掉，替补进来的往往是刚起步的弱项目。工作流默认挡掉同日重跑，要重跑必须勾 `force`。
 - **`radar.py analyze` 只合并部分字段**：`usage` / `how` 会被丢掉。`build.py` 因此额外直读 `content/analysis-*.json`，别把这段删了。
