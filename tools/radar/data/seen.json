@@ -146,27 +146,29 @@
   "elementalsouls/Claude-BugHunter": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 35126,
+   "stars": 35952,
    "focus": ""
   },
   "obra/superpowers": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 332664,
+   "stars": 333979,
    "focus": ""
   },
   "p-e-w/heretic": {
@@ -532,7 +534,111 @@
    ],
    "stars": 4440,
    "focus": ""
+  },
+  "kunkundi/crossdesk": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12105,
+   "focus": ""
+  },
+  "RinDig/icm-architect": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7434,
+   "focus": ""
+  },
+  "jesdga95/basalt": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3483,
+   "focus": ""
+  },
+  "INK-Q/agy-fast": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4395,
+   "focus": ""
+  },
+  "mxhm11cr/WSM": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4525,
+   "focus": ""
+  },
+  "RMvdesi/obsidian-prism": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4790,
+   "focus": ""
+  },
+  "Reukix/Reloc": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4994,
+   "focus": ""
+  },
+  "XinaTian/MROffice": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5091,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-06T09:16:41"
+ "updated_at": "2026-12-07T10:57:06"
 }
