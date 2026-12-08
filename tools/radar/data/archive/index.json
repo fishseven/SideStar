@@ -104,7 +104,28 @@
     "AFK-surf/xnulinux",
     "wrong-nebula/sculta"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 73,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "cathrynlavery/diagram-design",
+    "mvanhorn/last30days-skill",
+    "ruvnet/ruflo",
+    "rohitg00/ai-engineering-from-scratch",
+    "helm/helm",
+    "fluxcd/flux2",
+    "rancher/rancher",
+    "zeux/meshoptimizer",
+    "grafana/loki",
+    "goharbor/harbor"
+   ]
   }
  ],
- "updated_at": "2026-12-08T15:26:21"
+ "updated_at": "2026-12-09T03:12:52"
 }

@@ -1,0 +1,1053 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 73,
+ "pools": {
+  "daily": 73,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "owner": "cathrynlavery",
+    "owner_type": "User",
+    "name": "diagram-design",
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "lang": "HTML",
+    "stars": 80743,
+    "forks": 5549,
+    "watchers": 181,
+    "open_issues": 43,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "codex",
+     "data-visualization",
+     "diagrams",
+     "drawio",
+     "mermaid",
+     "svg"
+    ],
+    "created_at": "2026-04-16T18:01:16Z",
+    "pushed_at": "2026-12-08T19:11:16Z",
+    "updated_at": "2026-12-08T18:58:32Z",
+    "size_kb": 41927,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://diagramdesign.dev",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "default_branch": "main",
+    "gained": 4403,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 629.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-04",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "编辑器 ial 图表设计面向 Claude 代码, 代码 x, GitHub Copilot, Cursor, Factory Droid, Qoder, 与 Pi. 54 图表 types. Self-contained HTML + SVG. 无 shadows. 无 Mermaid slop",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：编辑器 ial 图表设计面向 Claude 代码, 代码 x, GitHub Copilot, Cursor, Factory Droid, Qoder, 与 Pi. 54 图表 types. Self-contained HTML + SVG. 无 shadows. 无 Mermaid slop",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "owner": "mvanhorn",
+    "owner_type": "User",
+    "name": "last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 82316,
+    "forks": 7485,
+    "watchers": 248,
+    "open_issues": 110,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "artificial-intelligence",
+     "automation",
+     "bot",
+     "command-line",
+     "data-science",
+     "dsh",
+     "dsh-plugin",
+     "golang",
+     "instagram",
+     "llms",
+     "nlp",
+     "osint",
+     "polymarket",
+     "python3",
+     "reddit",
+     "terminal",
+     "tiktok",
+     "twitter",
+     "youtube"
+    ],
+    "created_at": "2026-01-23T20:37:37Z",
+    "pushed_at": "2026-12-08T06:29:35Z",
+    "updated_at": "2026-12-08T19:12:19Z",
+    "size_kb": 59541,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "default_branch": "main",
+    "gained": 3959,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 565.5714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-04",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "#1 智能体 ic social 搜索引擎。AI 智能体技能 re 搜索任何 topic across Reddit, X, YouTube, TikTok, HN, Polymarket 和 15+ sources。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：#1 智能体 ic social 搜索引擎。AI 智能体技能 re 搜索任何 topic across Reddit, X, YouTube, TikTok, HN, Polymarket 和 15+ sources。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ruvnet/ruflo",
+    "owner": "ruvnet",
+    "owner_type": "User",
+    "name": "ruflo",
+    "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "lang": "TypeScript",
+    "stars": 83316,
+    "forks": 9852,
+    "watchers": 483,
+    "open_issues": 595,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-memory",
+     "agent-orchestration",
+     "agentic-ai",
+     "agentic-workflow",
+     "ai-agents",
+     "autonomous-agents",
+     "claude",
+     "claude-code",
+     "codex",
+     "hnsw",
+     "mcp",
+     "mcp-server",
+     "multi-agent",
+     "multi-agent-systems",
+     "plugins",
+     "rvf",
+     "swarm",
+     "swarm-intelligence",
+     "typescript",
+     "vector-search"
+    ],
+    "created_at": "2025-06-02T21:24:20Z",
+    "pushed_at": "2026-12-08T17:07:57Z",
+    "updated_at": "2026-12-08T19:07:14Z",
+    "size_kb": 763094,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://cognitum.one/ruPro",
+    "url": "https://github.com/ruvnet/ruflo",
+    "default_branch": "main",
+    "gained": 222,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 222.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "original 智能体 harness。部署 intelligent multi-播放器 swarms, coordinate autonomous 工作流, 与搭建 conversational AI 系统。Features adaptive memory, self-学习 intelligence, federation, vector RAG 集成, 与原生 Claude 代码 / 代码 x / Hermes 与 many 更多集成 d。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：original 智能体 harness。部署 intelligent multi-播放器 swarms, coordinate autonomous 工作流, 与搭建 conversational AI 系统。Features adaptive memory, self-学习 intelligence, federation, vector RAG 集成, 与原生 Claude 代码 / 代码 x / Hermes 与 many 更多集成 d。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "rohitg00/ai-engineering-from-scratch",
+    "owner": "rohitg00",
+    "owner_type": "User",
+    "name": "ai-engineering-from-scratch",
+    "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "lang": "Python",
+    "stars": 82312,
+    "forks": 14884,
+    "watchers": 481,
+    "open_issues": 76,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agents",
+     "ai-engineering",
+     "computer-vision",
+     "course",
+     "deep-learning",
+     "dsh",
+     "from-scratch",
+     "generative-ai",
+     "llm",
+     "machine-learning",
+     "mcp",
+     "python",
+     "rea",
+     "reinforcement-learning",
+     "rust",
+     "transformers",
+     "tutorial",
+     "typescript"
+    ],
+    "created_at": "2026-03-18T18:38:02Z",
+    "pushed_at": "2026-12-08T10:31:44Z",
+    "updated_at": "2026-12-08T19:02:27Z",
+    "size_kb": 206356,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://aiengineeringfromscratch.com",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "default_branch": "main",
+    "gained": 219,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 219.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "学习 AI 引擎 ering! 学习它。生成它。面向others的Ship 它。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：学习 AI 引擎 ering! 学习它。生成它。面向others的Ship 它。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "helm/helm",
+    "owner": "helm",
+    "owner_type": "Organization",
+    "name": "helm",
+    "desc": "The Kubernetes Package Manager",
+    "lang": "Go",
+    "stars": 30692,
+    "forks": 7989,
+    "watchers": 524,
+    "open_issues": 539,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "chart",
+     "charts",
+     "cncf",
+     "helm",
+     "kubernetes"
+    ],
+    "created_at": "2015-10-06T01:07:32Z",
+    "pushed_at": "2026-12-08T16:18:05Z",
+    "updated_at": "2026-12-08T19:03:20Z",
+    "size_kb": 30618,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://helm.sh",
+    "url": "https://github.com/helm/helm",
+    "default_branch": "main",
+    "gained": 60,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 60.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The Kubernetes Package Manager",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Kubernetes 包管理器",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Kubernetes 包管理器",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "fluxcd/flux2",
+    "owner": "fluxcd",
+    "owner_type": "Organization",
+    "name": "flux2",
+    "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "lang": "Go",
+    "stars": 8652,
+    "forks": 864,
+    "watchers": 91,
+    "open_issues": 252,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "continuous-delivery",
+     "gitops",
+     "gitops-toolkit",
+     "helm",
+     "kubernetes",
+     "kustomize"
+    ],
+    "created_at": "2020-04-24T09:38:21Z",
+    "pushed_at": "2026-12-07T10:20:22Z",
+    "updated_at": "2026-12-08T19:02:29Z",
+    "size_kb": 12679,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://fluxcd.io",
+    "url": "https://github.com/fluxcd/flux2",
+    "default_branch": "main",
+    "gained": 58,
+    "since": "daily",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 58.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Open 与可扩展 continuous delivery solution 面向 Kubernetes。驱动由 GitOps 工具包。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Open 与可扩展 continuous delivery solution 面向 Kubernetes。驱动由 GitOps 工具包。",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "rancher/rancher",
+    "owner": "rancher",
+    "owner_type": "Organization",
+    "name": "rancher",
+    "desc": "Complete container management platform",
+    "lang": "Go",
+    "stars": 26179,
+    "forks": 3277,
+    "watchers": 625,
+    "open_issues": 3422,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "cattle",
+     "containers",
+     "docker",
+     "kubernetes",
+     "orchestration",
+     "rancher"
+    ],
+    "created_at": "2014-11-07T20:49:31Z",
+    "pushed_at": "2026-12-08T19:06:18Z",
+    "updated_at": "2026-12-08T19:02:43Z",
+    "size_kb": 190025,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "http://rancher.com",
+    "url": "https://github.com/rancher/rancher",
+    "default_branch": "main",
+    "gained": 58,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 58.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 7,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Complete container management platform",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Complete 容器管理 ment 平台",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Complete 容器管理 ment 平台",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "zeux/meshoptimizer",
+    "owner": "zeux",
+    "owner_type": "User",
+    "name": "meshoptimizer",
+    "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+    "lang": "C++",
+    "stars": 9272,
+    "forks": 823,
+    "watchers": 132,
+    "open_issues": 6,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "compression",
+     "gltf",
+     "gpu",
+     "mesh-processing",
+     "optimization",
+     "simplification"
+    ],
+    "created_at": "2016-09-09T05:24:56Z",
+    "pushed_at": "2026-12-08T17:39:42Z",
+    "updated_at": "2026-12-08T19:03:37Z",
+    "size_kb": 6267,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://meshoptimizer.org/",
+    "url": "https://github.com/zeux/meshoptimizer",
+    "default_branch": "master",
+    "gained": 54,
+    "since": "daily",
+    "source": "trending",
+    "score": 47,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 54.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Mesh optimization library that makes meshes smaller and faster to render",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Mesh optimization 库制作 meshes 小巧 er 与快速 er 到渲染",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Mesh optimization 库制作 meshes 小巧 er 与快速 er 到渲染",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "grafana/loki",
+    "owner": "grafana",
+    "owner_type": "Organization",
+    "name": "loki",
+    "desc": "Like Prometheus, but for logs.",
+    "lang": "Go",
+    "stars": 29468,
+    "forks": 4265,
+    "watchers": 399,
+    "open_issues": 1080,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "cloudnative",
+     "grafana",
+     "hacktoberfest",
+     "logging",
+     "loki",
+     "prometheus"
+    ],
+    "created_at": "2018-04-16T09:22:48Z",
+    "pushed_at": "2026-12-08T19:01:06Z",
+    "updated_at": "2026-12-08T19:03:42Z",
+    "size_kb": 586085,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://grafana.com/oss/loki",
+    "url": "https://github.com/grafana/loki",
+    "default_branch": "main",
+    "gained": 28,
+    "since": "daily",
+    "source": "trending",
+    "score": 40,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 28.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "接口太难调",
+     "change": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Like Prometheus, but for logs.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Like Prometheus, but 面向日志",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Like Prometheus, but 面向日志",
+     "gap": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "goharbor/harbor",
+    "owner": "goharbor",
+    "owner_type": "Organization",
+    "name": "harbor",
+    "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "lang": "Go",
+    "stars": 29975,
+    "forks": 5493,
+    "watchers": 544,
+    "open_issues": 1111,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "cloud-native",
+     "cncf",
+     "cncf-project",
+     "container",
+     "container-management",
+     "container-registry",
+     "containers",
+     "docker",
+     "hacktoberfest",
+     "helm",
+     "kubernetes",
+     "registry"
+    ],
+    "created_at": "2016-01-28T21:10:28Z",
+    "pushed_at": "2026-12-07T11:22:42Z",
+    "updated_at": "2026-12-08T19:02:08Z",
+    "size_kb": 267780,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://goharbor.io",
+    "url": "https://github.com/goharbor/harbor",
+    "default_branch": "main",
+    "gained": 22,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 22.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Harbor 是 CNCF graduated 开源容器 registry 到管理容器图片与 other OCI artifacts 安全 ly 带 policies, role-基于 access control, vulnerability scans 与 signing",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Harbor 是 CNCF graduated 开源容器 registry 到管理容器图片与 other OCI artifacts 安全 ly 带 policies, role-基于 access control, vulnerability scans 与 signing",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 166138
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 137416
+   },
+   {
+    "full_name": "nodejs/node",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 123718
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 92213
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 82470
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 79058
+   },
+   {
+    "full_name": "prometheus/prometheus",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 68360
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 62152
+   },
+   {
+    "full_name": "prettier/prettier",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 52612
+   },
+   {
+    "full_name": "p-e-w/heretic",
+    "reason": "项目已归档",
+    "stars": 46409
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33342
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 32680,
+    "reason": "1 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 32680,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25135,
+    "reason": "3 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25135,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 23322,
+    "reason": "5 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 23322,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 22529
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22103,
+    "reason": "5 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22103,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 21389
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 12860,
+    "reason": "1 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 12860,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12727,
+    "reason": "2 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12727,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 9868,
+    "reason": "2 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 9868,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9093,
+    "reason": "4 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9093,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7854
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 4519,
+    "reason": "2 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 4519,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2305
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-09",
+ "archived_at": "2026-12-09T03:12:52"
+}

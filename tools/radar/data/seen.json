@@ -29,14 +29,15 @@
   "cathrynlavery/diagram-design": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-09"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-09",
    "tabs": [
     "daily"
    ],
-   "stars": 79045,
+   "stars": 80743,
    "focus": ""
   },
   "google-labs-code/stitch-skills": {
@@ -55,14 +56,15 @@
   "mvanhorn/last30days-skill": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-09"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-09",
    "tabs": [
     "daily"
    ],
-   "stars": 80568,
+   "stars": 82316,
    "focus": ""
   },
   "HKUDS/CLI-Anything": {
@@ -744,7 +746,111 @@
    ],
    "stars": 13146,
    "focus": ""
+  },
+  "ruvnet/ruflo": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 83316,
+   "focus": ""
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 82312,
+   "focus": ""
+  },
+  "helm/helm": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 30692,
+   "focus": ""
+  },
+  "fluxcd/flux2": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8652,
+   "focus": ""
+  },
+  "rancher/rancher": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 26179,
+   "focus": ""
+  },
+  "zeux/meshoptimizer": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9272,
+   "focus": ""
+  },
+  "grafana/loki": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 29468,
+   "focus": ""
+  },
+  "goharbor/harbor": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 29975,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-08T15:26:21"
+ "updated_at": "2026-12-09T03:12:52"
 }
