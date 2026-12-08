@@ -1,0 +1,1058 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 68,
+ "pools": {
+  "daily": 68,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "owner": "elementalsouls",
+    "owner_type": "User",
+    "name": "Claude-BugHunter",
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "lang": "Python",
+    "stars": 36476,
+    "forks": 3450,
+    "watchers": 128,
+    "open_issues": 5,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-security",
+     "anthropic",
+     "application-security",
+     "bug-bounty",
+     "bugbounty",
+     "bugcrowd",
+     "claude",
+     "claude-code",
+     "claude-skills",
+     "ethical-hacking",
+     "hackerone",
+     "offensive-security",
+     "pentesting",
+     "red-team",
+     "security-tools",
+     "web-security"
+    ],
+    "created_at": "2026-05-05T11:22:32Z",
+    "pushed_at": "2026-12-08T06:50:44Z",
+    "updated_at": "2026-12-08T07:18:07Z",
+    "size_kb": 6913,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "default_branch": "main",
+    "gained": 6959,
+    "since": "weekly",
+    "source": "trending",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 994.1428571428571,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-07",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Claude 代码技能 bundle 面向 bug hunting 与 external red-team work - 85 技能, 16 slash commands, 681 disclosed-report patterns 精选 across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Claude 代码技能 bundle 面向 bug hunting 与 external red-team work - 85 技能, 16 slash commands, 681 disclosed-report patterns 精选 across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "owner_type": "User",
+    "name": "superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 334615,
+    "forks": 29898,
+    "watchers": 1216,
+    "open_issues": 382,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "subagent-driven-development",
+     "superpowers"
+    ],
+    "created_at": "2025-10-09T19:45:18Z",
+    "pushed_at": "2026-12-08T04:44:40Z",
+    "updated_at": "2026-12-08T07:25:57Z",
+    "size_kb": 8462,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/obra/superpowers",
+    "default_branch": "main",
+    "gained": 5405,
+    "since": "weekly",
+    "source": "trending",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 772.1428571428571,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agentic skills framework & software development methodology that works.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-07",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "智能体 ic 技能框架和 software development methodo 日志 y works",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体 ic 技能框架和 software development methodo 日志 y works",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "owner": "magnitudedev",
+    "owner_type": "Organization",
+    "name": "magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 12160,
+    "forks": 1002,
+    "watchers": 54,
+    "open_issues": 71,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-06-12T09:06:26Z",
+    "pushed_at": "2026-12-08T06:46:17Z",
+    "updated_at": "2026-12-08T07:25:38Z",
+    "size_kb": 208974,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://magnitude.dev",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "default_branch": "main",
+    "gained": 1026,
+    "since": "daily",
+    "source": "trending",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1026.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "owner": "tt-a1i",
+    "owner_type": "User",
+    "name": "archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 105840,
+    "forks": 7321,
+    "watchers": 247,
+    "open_issues": 373,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code",
+     "claude-skills",
+     "code-analysis",
+     "codex",
+     "coding-agents",
+     "deepseek-harness",
+     "developer-tools",
+     "diagrams",
+     "diagrams-as-code",
+     "dsh-plugin",
+     "flowchart",
+     "llm",
+     "mermaid",
+     "opencode",
+     "software-architecture",
+     "system-design",
+     "visualization"
+    ],
+    "created_at": "2026-04-15T05:27:37Z",
+    "pushed_at": "2026-12-08T06:52:38Z",
+    "updated_at": "2026-12-08T07:25:25Z",
+    "size_kb": 2090060,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://archify.si",
+    "url": "https://github.com/tt-a1i/archify",
+    "default_branch": "main",
+    "gained": 712,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 712.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "flectar/mail",
+    "owner": "flectar",
+    "owner_type": "Organization",
+    "name": "mail",
+    "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "lang": "Rust",
+    "stars": 3286,
+    "forks": 296,
+    "watchers": 11,
+    "open_issues": 57,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "android",
+     "caldav",
+     "calendar",
+     "contacts",
+     "cross-platform",
+     "desktop-app",
+     "email",
+     "email-client",
+     "groupware",
+     "imap",
+     "ios",
+     "jmap",
+     "lightweight",
+     "linux",
+     "macos",
+     "mail-client",
+     "rust",
+     "slint",
+     "smtp",
+     "windows"
+    ],
+    "created_at": "2026-09-03T00:12:32Z",
+    "pushed_at": "2026-12-08T07:14:24Z",
+    "updated_at": "2026-12-08T07:26:07Z",
+    "size_kb": 320399,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "http://flectar.com/mail/",
+    "url": "https://github.com/flectar/mail",
+    "default_branch": "main",
+    "gained": 270,
+    "since": "daily",
+    "source": "trending",
+    "score": 42,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 270.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向速度的构建从 ground up。私密 memory at idle的FlectAR Mail delivers 原生性能, 即时 startup, 与 about 20 MB。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向速度的构建从 ground up。私密 memory at idle的FlectAR Mail delivers 原生性能, 即时 startup, 与 about 20 MB。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "owner": "jackwener",
+    "owner_type": "User",
+    "name": "OpenCLI",
+    "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "lang": "JavaScript",
+    "stars": 32416,
+    "forks": 3239,
+    "watchers": 65,
+    "open_issues": 364,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-browser",
+     "ai-agent",
+     "ai-agents",
+     "ai-tools",
+     "automation",
+     "browser-automation",
+     "browser-use",
+     "chrome-extension",
+     "claude-code",
+     "cli",
+     "cursor",
+     "developer-tools",
+     "mcp",
+     "opencli",
+     "playwright",
+     "web-automation"
+    ],
+    "created_at": "2026-03-14T22:10:23Z",
+    "pushed_at": "2026-12-08T06:47:40Z",
+    "updated_at": "2026-12-08T07:26:13Z",
+    "size_kb": 17938,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://opencli.info/",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "default_branch": "main",
+    "gained": 124,
+    "since": "daily",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 124.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "生成任何网站你的命令行工具和自动化你的日志 ged-在 Chrome 面向 AI 智能体 (Claude 代码, Cursor, MCP)。170+ 构建-在 site adapters + general browser primitives。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：生成任何网站你的命令行工具和自动化你的日志 ged-在 Chrome 面向 AI 智能体 (Claude 代码, Cursor, MCP)。170+ 构建-在 site adapters + general browser primitives。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "larpcity/larp",
+    "owner": "larpcity",
+    "owner_type": "Organization",
+    "name": "larp",
+    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "lang": "HLSL",
+    "stars": 10006,
+    "forks": 1738,
+    "watchers": 99,
+    "open_issues": 939,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-05T11:09:19Z",
+    "pushed_at": "2026-12-08T06:48:15Z",
+    "updated_at": "2026-12-08T07:26:11Z",
+    "size_kb": 23704,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/larpcity/larp",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 5003.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：2 天涨到 10,006 星（日均 5,003），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "larp (CNF 搭建) - GPL-3.0-或-later Xbox Series 到 Windows D3D12 compatibility layer source (commit 1c2a608)。无游戏文件, 代码, 或资产。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：larp (CNF 搭建) - GPL-3.0-或-later Xbox Series 到 Windows D3D12 compatibility layer source (commit 1c2a608)。无游戏文件, 代码, 或资产。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "pithings/unkernel",
+    "owner": "pithings",
+    "owner_type": "Organization",
+    "name": "unkernel",
+    "desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+    "lang": "TypeScript",
+    "stars": 6837,
+    "forks": 526,
+    "watchers": 21,
+    "open_issues": 82,
+    "license": "GPL-2.0",
+    "license_name": "GNU General Public License v2.0",
+    "topics": [],
+    "created_at": "2026-11-12T22:06:00Z",
+    "pushed_at": "2026-12-08T03:18:09Z",
+    "updated_at": "2026-12-08T06:58:39Z",
+    "size_kb": 13227,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://unkernel.dev",
+    "url": "https://github.com/pithings/unkernel",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 48,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "命令行",
+    "velocity": 273.48,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向WebAssembly的real Linux kernel, compiled。它 boots 到 shell 在 less than second。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：面向WebAssembly的real Linux kernel, compiled。它 boots 到 shell 在 less than second。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "owner": "AFK-surf",
+    "owner_type": "Organization",
+    "name": "xnulinux",
+    "desc": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+    "lang": "C",
+    "stars": 5916,
+    "forks": 351,
+    "watchers": 31,
+    "open_issues": 54,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2026-11-20T10:18:31Z",
+    "pushed_at": "2026-12-07T16:37:44Z",
+    "updated_at": "2026-12-08T06:54:02Z",
+    "size_kb": 4379,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/AFK-surf/xnulinux",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 44,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 348.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "XNU as loadable kernel 模块 inside Linux (macOS 个人 ity 面向 arm64 Linux)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：XNU as loadable kernel 模块 inside Linux (macOS 个人 ity 面向 arm64 Linux)",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "owner_type": "User",
+    "name": "sculta",
+    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": 13146,
+    "forks": 1067,
+    "watchers": 40,
+    "open_issues": 130,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp",
+     "rust",
+     "step"
+    ],
+    "created_at": "2026-12-02T18:09:07Z",
+    "pushed_at": "2026-12-08T06:28:12Z",
+    "updated_at": "2026-12-08T07:25:56Z",
+    "size_kb": 19653,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 40,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "命令行",
+    "velocity": 2629.2,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：5 天涨到 13,146 星（日均 2,629），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "headless Blender 构建面向 AI 智能体 — 3D B-rep 模型 ing 引擎, 命令行工具, 与 MCP 服务器的1.2 MB pure-Rust re 写作",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：headless Blender 构建面向 AI 智能体 — 3D B-rep 模型 ing 引擎, 命令行工具, 与 MCP 服务器的1.2 MB pure-Rust re 写作",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "avelino/awesome-go",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 198323
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 164506
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 137035
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 92141
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 82248
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 82078,
+    "reason": "4 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 82078,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 80526,
+    "reason": "4 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 80526,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 61896
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 56812,
+    "reason": "2 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 56812,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "lukasz-madon/awesome-remote-job",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 54714
+   },
+   {
+    "full_name": "p-e-w/heretic",
+    "reason": "项目已归档",
+    "stars": 46317
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33207
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25069,
+    "reason": "2 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25069,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 23137,
+    "reason": "4 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 23137,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 22383
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 20958
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 17246
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12563,
+    "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12563,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 9296,
+    "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 9296,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 8751,
+    "reason": "3 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 8751,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 6635
+   },
+   {
+    "full_name": "ZiChuanLan/freebie-radar",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 5130
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 4235,
+    "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 4235,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2255
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-08",
+ "archived_at": "2026-12-08T15:26:21"
+}

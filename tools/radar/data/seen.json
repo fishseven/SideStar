@@ -147,28 +147,30 @@
    "first": "2026-12-04",
    "dates": [
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
-   "times": 2,
-   "last": "2026-12-07",
+   "times": 3,
+   "last": "2026-12-08",
    "tabs": [
     "daily"
    ],
-   "stars": 35952,
+   "stars": 36476,
    "focus": ""
   },
   "obra/superpowers": {
    "first": "2026-12-04",
    "dates": [
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
-   "times": 2,
-   "last": "2026-12-07",
+   "times": 3,
+   "last": "2026-12-08",
    "tabs": [
     "daily"
    ],
-   "stars": 333979,
+   "stars": 334615,
    "focus": ""
   },
   "p-e-w/heretic": {
@@ -638,7 +640,111 @@
    ],
    "stars": 5091,
    "focus": ""
+  },
+  "magnitudedev/magnitude": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12160,
+   "focus": ""
+  },
+  "tt-a1i/archify": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 105840,
+   "focus": ""
+  },
+  "flectar/mail": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3286,
+   "focus": ""
+  },
+  "jackwener/OpenCLI": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 32416,
+   "focus": ""
+  },
+  "larpcity/larp": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10006,
+   "focus": ""
+  },
+  "pithings/unkernel": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6837,
+   "focus": ""
+  },
+  "AFK-surf/xnulinux": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5916,
+   "focus": ""
+  },
+  "wrong-nebula/sculta": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 13146,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-07T10:57:06"
+ "updated_at": "2026-12-08T15:26:21"
 }

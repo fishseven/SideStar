@@ -83,7 +83,28 @@
     "Reukix/Reloc",
     "XinaTian/MROffice"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "elementalsouls/Claude-BugHunter",
+    "obra/superpowers",
+    "magnitudedev/magnitude",
+    "tt-a1i/archify",
+    "flectar/mail",
+    "jackwener/OpenCLI",
+    "larpcity/larp",
+    "pithings/unkernel",
+    "AFK-surf/xnulinux",
+    "wrong-nebula/sculta"
+   ]
   }
  ],
- "updated_at": "2026-12-07T10:57:06"
+ "updated_at": "2026-12-08T15:26:21"
 }
