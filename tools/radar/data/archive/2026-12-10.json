@@ -1,0 +1,1115 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 70,
+ "pools": {
+  "daily": 70,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Niko1221/Strata",
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 58651,
+    "forks": 6786,
+    "watchers": 264,
+    "open_issues": 2170,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z",
+    "pushed_at": "2026-12-08T18:45:13Z",
+    "updated_at": "2026-12-09T17:32:13Z",
+    "size_kb": 168355,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "default_branch": "main",
+    "gained": 8036,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1148.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：76 天涨到 58,651 星（日均 771），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 13,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "_re_pushed": 4,
+    "analy": {
+     "zh": "Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "owner": "tt-a1i",
+    "owner_type": "User",
+    "name": "archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 106748,
+    "forks": 7391,
+    "watchers": 247,
+    "open_issues": 391,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code",
+     "claude-skills",
+     "code-analysis",
+     "codex",
+     "coding-agents",
+     "deepseek-harness",
+     "developer-tools",
+     "diagrams",
+     "diagrams-as-code",
+     "dsh-plugin",
+     "flowchart",
+     "llm",
+     "mermaid",
+     "opencode",
+     "software-architecture",
+     "system-design",
+     "visualization"
+    ],
+    "created_at": "2026-04-15T05:27:37Z",
+    "pushed_at": "2026-12-09T15:34:55Z",
+    "updated_at": "2026-12-09T17:32:27Z",
+    "size_kb": 2100575,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://archify.si",
+    "url": "https://github.com/tt-a1i/archify",
+    "default_branch": "main",
+    "gained": 4283,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 611.8571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-08",
+    "_re_pushed": 2,
+    "analy": {
+     "zh": "任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "owner": "mvanhorn",
+    "owner_type": "User",
+    "name": "last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 82733,
+    "forks": 7511,
+    "watchers": 250,
+    "open_issues": 115,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "artificial-intelligence",
+     "automation",
+     "bot",
+     "command-line",
+     "data-science",
+     "dsh",
+     "dsh-plugin",
+     "golang",
+     "instagram",
+     "llms",
+     "nlp",
+     "osint",
+     "polymarket",
+     "python3",
+     "reddit",
+     "terminal",
+     "tiktok",
+     "twitter",
+     "youtube"
+    ],
+    "created_at": "2026-01-23T20:37:37Z",
+    "pushed_at": "2026-12-09T06:35:59Z",
+    "updated_at": "2026-12-09T17:30:40Z",
+    "size_kb": 59542,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "default_branch": "main",
+    "gained": 3692,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 527.4285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-09",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "#1 智能体 ic social 搜索引擎。AI 智能体技能 re 搜索任何 topic across Reddit, X, YouTube, TikTok, HN, Polymarket 和 15+ sources。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：#1 智能体 ic social 搜索引擎。AI 智能体技能 re 搜索任何 topic across Reddit, X, YouTube, TikTok, HN, Polymarket 和 15+ sources。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Asymptote-Labs/agent-beacon",
+    "owner": "Asymptote-Labs",
+    "owner_type": "Organization",
+    "name": "agent-beacon",
+    "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "lang": "Go",
+    "stars": 4320,
+    "forks": 392,
+    "watchers": 9,
+    "open_issues": 52,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-ai-cli",
+     "agent-harnesses",
+     "agent-security",
+     "browser-extension",
+     "ci",
+     "claude-code",
+     "cloud",
+     "codex",
+     "cursor",
+     "detection-engineering",
+     "jev",
+     "knowledge-base",
+     "memory",
+     "mobile-device-management",
+     "observability",
+     "security",
+     "security-information-and-event-management",
+     "security-tools",
+     "telemetry",
+     "traces"
+    ],
+    "created_at": "2026-05-12T02:49:33Z",
+    "pushed_at": "2026-12-09T16:42:29Z",
+    "updated_at": "2026-12-09T17:28:12Z",
+    "size_kb": 78112,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://beacon.sh",
+    "url": "https://github.com/Asymptote-Labs/agent-beacon",
+    "default_branch": "main",
+    "gained": 604,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 86.28571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "cross-harness, self-improving memory layer 面向 AI 智能体. Join our community: https://discord.com/invite/zdNChS2fBu",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：cross-harness, self-improving memory layer 面向 AI 智能体. Join our community: https://discord.com/invite/zdNChS2fBu",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "owner": "PurpleDoubleD",
+    "owner_type": "User",
+    "name": "locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 6065,
+    "forks": 934,
+    "watchers": 64,
+    "open_issues": 41,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agent",
+     "ai-chat",
+     "ai-studio",
+     "all-in-one",
+     "coding-agent",
+     "desktop-app",
+     "flux",
+     "image-generation",
+     "linux",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "open-source",
+     "privacy",
+     "self-hosted",
+     "stable-diffusion",
+     "uncensored",
+     "uncensored-ai",
+     "video-generation",
+     "windows"
+    ],
+    "created_at": "2026-03-24T21:52:47Z",
+    "pushed_at": "2026-12-09T01:36:09Z",
+    "updated_at": "2026-12-09T17:33:23Z",
+    "size_kb": 82409,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://locallyuncensored.com",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "default_branch": "master",
+    "gained": 463,
+    "since": "daily",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 463.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 4,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "一站式本地 AI studio 给你的桌面: chat, 图片与视频生成与 coding 智能体在 one 免费, 开源应用. Windows 与 Linux. 无 Docker, 无 terminal, 无云端 required",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：一站式本地 AI studio 给你的桌面: chat, 图片与视频生成与 coding 智能体在 one 免费, 开源应用. Windows 与 Linux. 无 Docker, 无 terminal, 无云端 required",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "owner": "langbot-app",
+    "owner_type": "Organization",
+    "name": "LangBot",
+    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "lang": "Python",
+    "stars": 20459,
+    "forks": 1936,
+    "watchers": 218,
+    "open_issues": 72,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "coze",
+     "deepseek",
+     "dify",
+     "dingtalk",
+     "discord",
+     "feishu",
+     "kook",
+     "langbot",
+     "lark",
+     "line",
+     "llm",
+     "n8n",
+     "ollama",
+     "openai",
+     "plugins",
+     "qq",
+     "rag",
+     "telegram",
+     "wechat"
+    ],
+    "created_at": "2022-12-07T08:48:02Z",
+    "pushed_at": "2026-12-09T16:29:31Z",
+    "updated_at": "2026-12-09T17:34:50Z",
+    "size_kb": 173618,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://space.langbot.app/cloud",
+    "url": "https://github.com/langbot-app/LangBot",
+    "default_branch": "master",
+    "gained": 387,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 387.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "owner": "ethanplusai",
+    "owner_type": "User",
+    "name": "sellbird",
+    "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "lang": "Python",
+    "stars": 9572,
+    "forks": 1994,
+    "watchers": 53,
+    "open_issues": 147,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai-agent",
+     "autonomous-agent",
+     "claude",
+     "claude-code",
+     "codex",
+     "cold-email",
+     "email-verification",
+     "grok",
+     "grok-bot",
+     "harvey",
+     "lead-generation",
+     "outreach",
+     "prospecting",
+     "python",
+     "sales-agent",
+     "sales-automation",
+     "sellbird"
+    ],
+    "created_at": "2026-03-12T01:24:50Z",
+    "pushed_at": "2026-12-09T16:54:16Z",
+    "updated_at": "2026-12-09T17:21:59Z",
+    "size_kb": 25668,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://sellbird.ai",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "default_branch": "main",
+    "gained": 241,
+    "since": "daily",
+    "source": "trending",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 241.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Sellbird (formerly Harvey): 开源 outreach 平台运行在你的 Claude 或 ChatGPT plan。Finds companies 与 decision 制作 rs, verifies emails, 写作个人 cold email, sends 它与 handles replies。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Sellbird (formerly Harvey): 开源 outreach 平台运行在你的 Claude 或 ChatGPT plan。Finds companies 与 decision 制作 rs, verifies emails, 写作个人 cold email, sends 它与 handles replies。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "owner": "XiaomingX",
+    "owner_type": "User",
+    "name": "ai-money-maker-handbook",
+    "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "lang": "CSS",
+    "stars": 9542,
+    "forks": 886,
+    "watchers": 38,
+    "open_issues": 18,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "awesome",
+     "jobleap"
+    ],
+    "created_at": "2024-11-12T09:39:58Z",
+    "pushed_at": "2026-12-09T07:46:57Z",
+    "updated_at": "2026-12-09T17:32:19Z",
+    "size_kb": 4310,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://mp.jobleap4u.com/",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "default_branch": "main",
+    "gained": 217,
+    "since": "daily",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 217.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 4,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "owner": "mksglu",
+    "owner_type": "User",
+    "name": "context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 35307,
+    "forks": 2436,
+    "watchers": 115,
+    "open_issues": 11,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "antigravity",
+     "claude",
+     "claude-code",
+     "claude-code-hooks",
+     "claude-code-plugins",
+     "claude-code-skill",
+     "codex",
+     "codex-cli",
+     "context-mode",
+     "copilot",
+     "cursor-plugin",
+     "kiro",
+     "mcp",
+     "mcp-server",
+     "mcp-tools",
+     "openclaw",
+     "opencode",
+     "pi-agent",
+     "skills",
+     "zed-extension"
+    ],
+    "created_at": "2026-02-23T05:56:28Z",
+    "pushed_at": "2026-12-09T03:32:46Z",
+    "updated_at": "2026-12-09T17:29:45Z",
+    "size_kb": 66534,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://contextmode.ai",
+    "url": "https://github.com/mksglu/context-mode",
+    "default_branch": "main",
+    "gained": 175,
+    "since": "daily",
+    "source": "trending",
+    "score": 45,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "Agent技能",
+    "velocity": 175.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "你的 coding 智能体's context 窗口. Sandbox 与 SQLite FTS5 搜索, 99% fewer bytes 在 context. Works 带 Claude 代码, 代码 x, Pi, OMP, Open 代码, Gemini 命令行工具, Copilot 命令行工具与 4 更多智能体. Zero telemetry的免费, 本地插件 keeps 工具 output out",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：你的 coding 智能体's context 窗口. Sandbox 与 SQLite FTS5 搜索, 99% fewer bytes 在 context. Works 带 Claude 代码, 代码 x, Pi, OMP, Open 代码, Gemini 命令行工具, Copilot 命令行工具与 4 更多智能体. Zero telemetry的免费, 本地插件 keeps 工具 output out",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "FrigadeHQ/yogurt",
+    "owner": "FrigadeHQ",
+    "owner_type": "Organization",
+    "name": "yogurt",
+    "desc": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+    "lang": "TypeScript",
+    "stars": 4461,
+    "forks": 431,
+    "watchers": 9,
+    "open_issues": 80,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-meeting-assistant",
+     "ai-notetaker",
+     "electron",
+     "granola-alternative",
+     "linux",
+     "llama-cpp",
+     "local-ai",
+     "local-first",
+     "macos",
+     "mcp",
+     "meeting-minutes",
+     "meeting-notes",
+     "offline-first",
+     "open-source",
+     "privacy",
+     "speech-to-text",
+     "transcription",
+     "whisper",
+     "whisper-cpp",
+     "windows"
+    ],
+    "created_at": "2026-11-10T20:01:01Z",
+    "pushed_at": "2026-12-09T17:34:49Z",
+    "updated_at": "2026-12-09T17:06:25Z",
+    "size_kb": 35101,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://yogurt.so",
+    "url": "https://github.com/FrigadeHQ/yogurt",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 159.32142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "私密 AI meeting 笔记 stay 在你的 computer。无 meeting 机器人。面向Mac, Windows 与 Linux的免费与开源。替代品到 Granola, Otter 与 Fireflies。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：私密 AI meeting 笔记 stay 在你的 computer。无 meeting 机器人。面向Mac, Windows 与 Linux的免费与开源。替代品到 Granola, Otter 与 Fireflies。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 169002
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 138019
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 92257
+   },
+   {
+    "full_name": "ruvnet/ruflo",
+    "stars": 83721,
+    "reason": "1 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ruvnet/ruflo",
+    "stars": 83721,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 82776
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 79170
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 68157
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 62823
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33483
+   },
+   {
+    "full_name": "rancher/rancher",
+    "stars": 26336,
+    "reason": "1 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "rancher/rancher",
+    "stars": 26336,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25254,
+    "reason": "4 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25254,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 22718
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22490,
+    "reason": "6 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22490,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 21991
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 14450,
+    "reason": "2 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 14450,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 13047,
+    "reason": "3 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 13047,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9701,
+    "reason": "5 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9701,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9137
+   },
+   {
+    "full_name": "ZiChuanLan/freebie-radar",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 5310
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 5014,
+    "reason": "3 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 5014,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 4391
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4012,
+    "reason": "4 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4012,
+    "reason": "综合 73 分（A 级），名额有限，这一期没进",
+    "score": 73
+   },
+   {
+    "full_name": "figma/mcp-server-guide",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2516
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2363
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-10",
+ "archived_at": "2026-12-10T01:35:07"
+}

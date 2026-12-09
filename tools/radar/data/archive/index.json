@@ -125,7 +125,28 @@
     "grafana/loki",
     "goharbor/harbor"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Niko1221/Strata",
+    "tt-a1i/archify",
+    "mvanhorn/last30days-skill",
+    "Asymptote-Labs/agent-beacon",
+    "PurpleDoubleD/locally-uncensored",
+    "langbot-app/LangBot",
+    "ethanplusai/sellbird",
+    "XiaomingX/ai-money-maker-handbook",
+    "mksglu/context-mode",
+    "FrigadeHQ/yogurt"
+   ]
   }
  ],
- "updated_at": "2026-12-09T03:12:52"
+ "updated_at": "2026-12-10T01:35:07"
 }

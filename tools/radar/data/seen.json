@@ -57,14 +57,15 @@
    "first": "2026-12-04",
    "dates": [
     "2026-12-04",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
-   "times": 2,
-   "last": "2026-12-09",
+   "times": 3,
+   "last": "2026-12-10",
    "tabs": [
     "daily"
    ],
-   "stars": 82316,
+   "stars": 82733,
    "focus": ""
   },
   "HKUDS/CLI-Anything": {
@@ -425,14 +426,15 @@
   "Niko1221/Strata": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-10"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-10",
    "tabs": [
     "daily"
    ],
-   "stars": 52019,
+   "stars": 58651,
    "focus": ""
   },
   "Alishahryar1/free-claude-code": {
@@ -659,14 +661,15 @@
   "tt-a1i/archify": {
    "first": "2026-12-08",
    "dates": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-10"
    ],
-   "times": 1,
-   "last": "2026-12-08",
+   "times": 2,
+   "last": "2026-12-10",
    "tabs": [
     "daily"
    ],
-   "stars": 105840,
+   "stars": 106748,
    "focus": ""
   },
   "flectar/mail": {
@@ -850,7 +853,98 @@
    ],
    "stars": 29975,
    "focus": ""
+  },
+  "Asymptote-Labs/agent-beacon": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4320,
+   "focus": ""
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6065,
+   "focus": ""
+  },
+  "langbot-app/LangBot": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 20459,
+   "focus": ""
+  },
+  "ethanplusai/sellbird": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9572,
+   "focus": ""
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9542,
+   "focus": ""
+  },
+  "mksglu/context-mode": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 35307,
+   "focus": ""
+  },
+  "FrigadeHQ/yogurt": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4461,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-09T03:12:52"
+ "updated_at": "2026-12-10T01:35:07"
 }
