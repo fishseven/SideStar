@@ -1,0 +1,1037 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Niko1221/Strata",
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 59670,
+    "forks": 6893,
+    "watchers": 266,
+    "open_issues": 2281,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z",
+    "pushed_at": "2026-12-10T04:19:13Z",
+    "updated_at": "2026-12-10T19:09:06Z",
+    "size_kb": 170048,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "default_branch": "main",
+    "gained": 8593,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1227.5714285714287,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：77 天涨到 59,670 星（日均 774），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 13,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-10",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "owner": "tt-a1i",
+    "owner_type": "User",
+    "name": "archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 107356,
+    "forks": 7431,
+    "watchers": 249,
+    "open_issues": 390,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code",
+     "claude-skills",
+     "code-analysis",
+     "codex",
+     "coding-agents",
+     "deepseek-harness",
+     "developer-tools",
+     "diagrams",
+     "diagrams-as-code",
+     "dsh-plugin",
+     "flowchart",
+     "llm",
+     "mermaid",
+     "opencode",
+     "software-architecture",
+     "system-design",
+     "visualization"
+    ],
+    "created_at": "2026-04-15T05:27:37Z",
+    "pushed_at": "2026-12-10T01:53:08Z",
+    "updated_at": "2026-12-10T19:06:21Z",
+    "size_kb": 2097778,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://archify.si",
+    "url": "https://github.com/tt-a1i/archify",
+    "default_branch": "main",
+    "gained": 4378,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 625.4285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-10",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "owner": "andrewyng",
+    "owner_type": "User",
+    "name": "openworker",
+    "desc": "",
+    "lang": "Python",
+    "stars": 22847,
+    "forks": 3359,
+    "watchers": 148,
+    "open_issues": 491,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-07-20T01:52:32Z",
+    "pushed_at": "2026-12-10T01:13:08Z",
+    "updated_at": "2026-12-10T19:07:27Z",
+    "size_kb": 50030,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "http://openworker.com",
+    "url": "https://github.com/andrewyng/openworker",
+    "default_branch": "main",
+    "gained": 2660,
+    "since": "weekly",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 380.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-04",
+    "analy": {
+     "zh": "桌面应用面向 everyday work.OpenWorker 智能体 harness 开发包到 power 你的 AI 创意（取自 README 首段）",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：桌面应用面向 everyday work.OpenWorker 智能体 harness 开发包到 power 你的 AI 创意",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 10527,
+    "forks": 1944,
+    "watchers": 64,
+    "open_issues": 28,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2026-12-09T07:36:23Z",
+    "updated_at": "2026-12-10T19:09:24Z",
+    "size_kb": 333516,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 2642,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 377.42857142857144,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-05",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "laravel/rust",
+    "owner": "laravel",
+    "owner_type": "Organization",
+    "name": "rust",
+    "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "lang": "TypeScript",
+    "stars": 3101,
+    "forks": 164,
+    "watchers": 29,
+    "open_issues": 33,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-05T12:48:56Z",
+    "pushed_at": "2026-12-10T17:42:59Z",
+    "updated_at": "2026-12-10T18:53:13Z",
+    "size_kb": 492,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/laravel/rust",
+    "default_branch": "0.x",
+    "gained": 987,
+    "since": "weekly",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 141.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Laravel Rust是一个全栈网页框架面向 ambitious 应用",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Laravel Rust是一个全栈网页框架面向 ambitious 应用",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "zed-industries/gpui",
+    "owner": "zed-industries",
+    "owner_type": "Organization",
+    "name": "gpui",
+    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "lang": "Rust",
+    "stars": 4380,
+    "forks": 120,
+    "watchers": 27,
+    "open_issues": 261,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "cross-platform",
+     "desktop",
+     "framework",
+     "gpu",
+     "gpu-acceleration",
+     "gpui",
+     "gui",
+     "mobile",
+     "rust",
+     "web"
+    ],
+    "created_at": "2022-06-20T19:43:39Z",
+    "pushed_at": "2026-12-10T18:13:53Z",
+    "updated_at": "2026-12-10T19:09:26Z",
+    "size_kb": 34334,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://gpui.rs/",
+    "url": "https://github.com/zed-industries/gpui",
+    "default_branch": "main",
+    "gained": 918,
+    "since": "daily",
+    "source": "trending",
+    "score": 29,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 918.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "GPU-accelerated, 开源界面框架面向 Rust combines im 媒体 te 与 retained modes",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：GPU-accelerated, 开源界面框架面向 Rust combines im 媒体 te 与 retained modes",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "laravel/rust-framework",
+    "owner": "laravel",
+    "owner_type": "Organization",
+    "name": "rust-framework",
+    "desc": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "lang": "Rust",
+    "stars": 1206,
+    "forks": 273,
+    "watchers": 14,
+    "open_issues": 227,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-05T12:48:53Z",
+    "pushed_at": "2026-12-10T18:11:34Z",
+    "updated_at": "2026-12-10T18:42:23Z",
+    "size_kb": 15218,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/laravel/rust-framework",
+    "default_branch": "0.x",
+    "gained": 366,
+    "since": "weekly",
+    "source": "trending",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 52.285714285714285,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Laravel是一个网页应用框架面向搭建 ambitious 应用。这个是框架 implementation 在 Rust。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Laravel是一个网页应用框架面向搭建 ambitious 应用。这个是框架 implementation 在 Rust。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "owner": "koala73",
+    "owner_type": "User",
+    "name": "worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 92164,
+    "forks": 14431,
+    "watchers": 520,
+    "open_issues": 349,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agent",
+     "ai",
+     "dashboard",
+     "gemini-cli-extension",
+     "geopolitics",
+     "mcp",
+     "mcp-server",
+     "monitoring",
+     "news",
+     "opensource",
+     "osint",
+     "palantir",
+     "situation"
+    ],
+    "created_at": "2026-01-08T17:26:06Z",
+    "pushed_at": "2026-12-10T16:30:20Z",
+    "updated_at": "2026-12-10T19:07:47Z",
+    "size_kb": 434326,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.worldmonitor.app",
+    "url": "https://github.com/koala73/worldmonitor",
+    "default_branch": "main",
+    "gained": 357,
+    "since": "daily",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 357.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "第一次配置劝退",
+     "change": "内置 3 套成品模板，省掉从空白开始那一步",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源实时 global intelligence 看板, REST 接口, 与 MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets, 与 country risk",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源实时 global intelligence 看板, REST 接口, 与 MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets, 与 country risk",
+     "gap": "内置 3 套成品模板，省掉从空白开始那一步",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "MiniMax-AI/minimax-code",
+    "owner": "MiniMax-AI",
+    "owner_type": "Organization",
+    "name": "minimax-code",
+    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "lang": "TypeScript",
+    "stars": 2918,
+    "forks": 363,
+    "watchers": 15,
+    "open_issues": 223,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "coding-agents",
+     "harness",
+     "minimax"
+    ],
+    "created_at": "2026-06-01T12:39:40Z",
+    "pushed_at": "2026-12-10T10:05:54Z",
+    "updated_at": "2026-12-10T19:09:04Z",
+    "size_kb": 41590,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://code.minimax.cn/about",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "default_branch": "main",
+    "gained": 200,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 200.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "MiniMax 代码: Delivering Intelligence Under Cost 与 Attention Constraints",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：MiniMax 代码: Delivering Intelligence Under Cost 与 Attention Constraints",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "erkamyaman/rust-anything",
+    "owner": "erkamyaman",
+    "owner_type": "User",
+    "name": "rust-anything",
+    "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "lang": "Rust",
+    "stars": 15887,
+    "forks": 1357,
+    "watchers": 47,
+    "open_issues": 18,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "cli",
+     "code-migration",
+     "codex",
+     "ffi",
+     "golang",
+     "java",
+     "javascript",
+     "mcp",
+     "migration",
+     "napi",
+     "performance",
+     "porting",
+     "pyo3",
+     "python",
+     "rewrite",
+     "ruby",
+     "rust",
+     "typescript"
+    ],
+    "created_at": "2026-11-16T12:10:36Z",
+    "pushed_at": "2026-12-10T18:36:32Z",
+    "updated_at": "2026-12-10T19:07:22Z",
+    "size_kb": 340734,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://rustanything.ai",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 661.9583333333334,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-04",
+    "analy": {
+     "zh": "Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Re 写作你的应用在 Rust, piece 由 piece, checked against original at 每个 step。Works 带 TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 与 Swift。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 270108
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 172366
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 138610
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 92311
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 83152
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 79386
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 69546
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35784,
+    "reason": "1 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35784,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33619
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25357,
+    "reason": "5 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25357,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 23034
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 22391
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 21539,
+    "reason": "1 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 21539,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 16150,
+    "reason": "3 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 16150,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 10842,
+    "reason": "1 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 10842,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9709
+   },
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 7877
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 7124,
+    "reason": "1 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 7124,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 5714
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 5578,
+    "reason": "4 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 5578,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "ZiChuanLan/freebie-radar",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 5411
+   },
+   {
+    "full_name": "baidu/Unlimited-SVG",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 4613
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4284,
+    "reason": "5 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4284,
+    "reason": "综合 73 分（A 级），名额有限，这一期没进",
+    "score": 73
+   },
+   {
+    "full_name": "figma/mcp-server-guide",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 2562
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-11",
+ "archived_at": "2026-12-11T03:09:46"
+}

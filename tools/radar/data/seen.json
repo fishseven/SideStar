@@ -110,14 +110,15 @@
   "andrewyng/openworker": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 20263,
+   "stars": 22847,
    "focus": ""
   },
   "thesysdev/openui": {
@@ -270,27 +271,29 @@
   "erkamyaman/rust-anything": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 13694,
+   "stars": 15887,
    "focus": ""
   },
   "BitterSecurity/Decepticon": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-11"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 7351,
+   "stars": 10527,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -427,14 +430,15 @@
    "first": "2026-12-06",
    "dates": [
     "2026-12-06",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
-   "times": 2,
-   "last": "2026-12-10",
+   "times": 3,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 58651,
+   "stars": 59670,
    "focus": ""
   },
   "Alishahryar1/free-claude-code": {
@@ -662,14 +666,15 @@
    "first": "2026-12-08",
    "dates": [
     "2026-12-08",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
-   "times": 2,
-   "last": "2026-12-10",
+   "times": 3,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 106748,
+   "stars": 107356,
    "focus": ""
   },
   "flectar/mail": {
@@ -944,7 +949,72 @@
    ],
    "stars": 4461,
    "focus": ""
+  },
+  "laravel/rust": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3101,
+   "focus": ""
+  },
+  "zed-industries/gpui": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4380,
+   "focus": ""
+  },
+  "laravel/rust-framework": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1206,
+   "focus": ""
+  },
+  "koala73/worldmonitor": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 92164,
+   "focus": ""
+  },
+  "MiniMax-AI/minimax-code": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2918,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-10T01:35:07"
+ "updated_at": "2026-12-11T03:09:46"
 }
