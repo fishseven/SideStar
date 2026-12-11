@@ -167,7 +167,28 @@
     "MiniMax-AI/minimax-code",
     "erkamyaman/rust-anything"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 72,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Niko1221/Strata",
+    "magnitudedev/magnitude",
+    "dmtrKovalenko/fframes",
+    "DietrichGebert/ponytail",
+    "xtool-org/xtool",
+    "KKKKhazix/khazix-skills",
+    "weave-os/router",
+    "MervinPraison/PraisonAI",
+    "4lwayz/portwatch-vi",
+    "nvdriver/nvdriver"
+   ]
   }
  ],
- "updated_at": "2026-12-11T03:09:46"
+ "updated_at": "2026-12-12T00:05:05"
 }

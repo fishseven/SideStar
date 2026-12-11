@@ -351,14 +351,15 @@
   "4lwayz/portwatch-vi": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 8494,
+   "stars": 9161,
    "focus": ""
   },
   "alesha-pro/llm.asm": {
@@ -390,14 +391,15 @@
   "nvdriver/nvdriver": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 6737,
+   "stars": 8005,
    "focus": ""
   },
   "krisgfx9/Wireless-Device-Battery-Monitor": {
@@ -431,14 +433,15 @@
    "dates": [
     "2026-12-06",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
-   "times": 3,
-   "last": "2026-12-11",
+   "times": 4,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 59670,
+   "stars": 60449,
    "focus": ""
   },
   "Alishahryar1/free-claude-code": {
@@ -652,14 +655,15 @@
   "magnitudedev/magnitude": {
    "first": "2026-12-08",
    "dates": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-08",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 12160,
+   "stars": 17333,
    "focus": ""
   },
   "tt-a1i/archify": {
@@ -1014,7 +1018,85 @@
    ],
    "stars": 2918,
    "focus": ""
+  },
+  "dmtrKovalenko/fframes": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6712,
+   "focus": ""
+  },
+  "DietrichGebert/ponytail": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 209048,
+   "focus": ""
+  },
+  "xtool-org/xtool": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 17282,
+   "focus": ""
+  },
+  "KKKKhazix/khazix-skills": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 23381,
+   "focus": ""
+  },
+  "weave-os/router": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5910,
+   "focus": ""
+  },
+  "MervinPraison/PraisonAI": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9980,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-11T03:09:46"
+ "updated_at": "2026-12-12T00:05:05"
 }
