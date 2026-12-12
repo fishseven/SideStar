@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-13",
+ "scanned": 66,
+ "mode": "FULL",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "twobirdsfly/Hentai-Park",
+   "name": "Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "title": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "license": "AGPL-3.0",
+   "stars": 9650,
+   "forks": 1223,
+   "gained": 1638,
+   "re_pushed": 0,
+   "score": 69,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 3,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "批量出素材/封面/字幕，一个晚上干完一周的量",
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+   "buyer": "做短视频的剪辑号",
+   "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+   "try": {
+    "minutes": 120,
+    "effort": "两小时内",
+    "level": 2,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/twobirdsfly/Hentai-Park"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "做短视频的剪辑号，卡在「没有中文界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包部署到客户自己的服务器/域名，收一次部署费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成在线服务，按月收使用费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "ArnasDon/wacrm",
+   "name": "wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "title": "Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+   "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 4508,
+   "forks": 7906,
+   "gained": 1497,
+   "re_pushed": 0,
+   "score": 73,
+   "grade": "A",
+   "form": "模板主题",
+   "hours": 3,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "换成自己的内容直接发布，不用等设计",
+    "按行业改造成多套，一套一个价",
+    "当引流钩子：免费给一套，私信换全套"
+   ],
+   "how": [
+    "下载模板",
+    "把文字和图片换成自己的",
+    "按平台要求的尺寸导出"
+   ],
+   "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+   "buyer": "要自动回消息的商家",
+   "why": "要自动回消息的商家不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+   "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+   "try": {
+    "minutes": 120,
+    "effort": "两小时内",
+    "level": 2,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "下载模板",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/ArnasDon/wacrm"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要自动回消息的商家，卡在「只是通用模板」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "换 logo 配色文案，出一套同名 zip 直接卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成「开箱即用版」发网盘，附中文说明"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "jundot/omlx",
+   "name": "omlx",
+   "url": "https://github.com/jundot/omlx",
+   "title": "LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+   "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "stars": 25565,
+   "forks": 2582,
+   "gained": 1236,
+   "re_pushed": 0,
+   "score": 68,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 3,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 120,
+    "effort": "两小时内",
+    "level": 2,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/jundot/omlx"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "BaaRai/ARTEX",
+   "name": "ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "title": "Autumn-27/ARTEX, AGPL-3.0的ARTEX: AI autonomous penetration 测试系统. 可自建, 模型-agnostic, evidence-backed findings. Community continuation",
+   "desc_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Autumn-27/ARTEX, AGPL-3.0的ARTEX: AI autonomous penetration 测试系统. 可自建, 模型-agnostic, evidence-backed findings. Community continuation",
+   "lang": "Go",
+   "license": "AGPL-3.0",
+   "stars": 38925,
+   "forks": 14263,
+   "gained": 1068,
+   "re_pushed": 0,
+   "score": 49,
+   "grade": "C",
+   "form": "web应用",
+   "hours": 3,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "部署一个公开 demo，让人先玩再决定买不买",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+   "try": {
+    "minutes": 120,
+    "effort": "两小时内",
+    "level": 2,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/BaaRai/ARTEX"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有在线演示」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成在线服务，按月收使用费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "CopilotKit/OpenBot",
+   "name": "OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "title": "open, self-托管 able 替代品到 closed AI 机器人。Production-ready, fully 可自定义, 与 plugs 变成每个 stack: 任何智能体, 任何模型, 任何工具。",
+   "desc_en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：open, self-托管 able 替代品到 closed AI 机器人。Production-ready, fully 可自定义, 与 plugs 变成每个 stack: 任何智能体, 任何模型, 任何工具。",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 15451,
+   "forks": 2217,
+   "gained": 223,
+   "re_pushed": 0,
+   "score": 70,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 7,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/CopilotKit/OpenBot"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要用这套能力但搞不定环境的人，卡在「只有代码没有界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "name": "PathOfBuilding-PoE2",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "title": "Head over 到 page 到下载安装 wizard 或便携 zip（取自 README 首段）",
+   "desc_en": "Head over to the page to download the install wizard or portable zip.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Head over 到 page 到下载安装 wizard 或便携 zip",
+   "lang": "Lua",
+   "license": "NOASSERTION",
+   "stars": 2174,
+   "forks": 897,
+   "gained": 108,
+   "re_pushed": 0,
+   "score": 45,
+   "grade": "C",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "许可证不明，动手前去 README 确认一遍",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「没有现成案例」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "nexu-io/opengame",
+   "name": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "title": "Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+   "desc_en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "stars": 6767,
+   "forks": 1016,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 85,
+   "grade": "S",
+   "form": "Agent技能",
+   "hours": 6,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "日常更新时用它顶掉最耗时的那一步",
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+   "buyer": "做自媒体的人",
+   "why": "做自媒体的人不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/nexu-io/opengame"
+   },
+   "hustle": {
+    "verdict": "强",
+    "hook": "做自媒体的人，卡在「只有英文指令」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包成技能文件，配使用教程一起卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成付费专栏的一章，当引流钩子"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "EL4CTEO/fast-anything",
+   "name": "fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "title": "Don't re 写作它在 Rust。Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same。",
+   "desc_en": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Don't re 写作它在 Rust。Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same。",
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "stars": 7337,
+   "forks": 578,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 73,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 7,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人",
+    "当课程或付费专栏的核心案例，边讲边演示"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "整理成可直接安装的技能包，附使用截图",
+   "buyer": "天天用 AI 干活、但不知道装什么的人",
+   "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/EL4CTEO/fast-anything"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "天天用 AI 干活、但不知道装什么的人，卡在「没有打包成技能」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成付费专栏的一章，当引流钩子"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接企业内训，教团队把这套装上"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "alesha-pro/llm.asm",
+   "name": "llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "title": "Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+   "desc_en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+   "lang": "Assembly",
+   "license": "MIT",
+   "stars": 7110,
+   "forks": 1050,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 62,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 4,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/alesha-pro/llm.asm"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「环境装不上」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "封装成 API 出租，按调用量收费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "name": "Wireless-Device-Battery-Monitor",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "title": "wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+   "desc_en": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+   "lang": "C++",
+   "license": "GPL-3.0",
+   "stars": 7214,
+   "forks": 605,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 55,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "做一组前后对比图，让人一眼看出值不值",
+   "buyer": "团队里没人会配环境的项目负责人",
+   "why": "团队里没人会配环境的项目负责人不是不会做，是懒得为这一步花两三天试错。你把「做一组前后对比图，让人一眼看出值不值」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "团队里没人会配环境的项目负责人，卡在「没有效果对比」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "DietrichGebert/ponytail",
+   "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "stablyai/orca",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "VoltAgent/awesome-design-md",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "desc": ""
+  },
+  {
+   "full_name": "koala73/worldmonitor",
+   "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "cloudflare/security-audit-skill",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Niko1221/Strata",
+   "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "Infisical/infisical",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "langbot-app/LangBot",
+   "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "andrewyng/openworker",
+   "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "microsoft/FreeHand",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "tiann/iDroid",
+   "reason": "综合 45 分（C 级），名额满了",
+   "desc": ""
+  },
+  {
+   "full_name": "Hut-hzf/ung220z-tool",
+   "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+   "desc": ""
+  },
+  {
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "reason": "6 天前（2026-12-07）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "weave-os/router",
+   "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "zed-industries/gpui",
+   "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 5770,
+  "strong": 1,
+  "avg_score": 64.9,
+  "quick": 0,
+  "nocode": 2,
+  "noinstall": 2
+ },
+ "built_at": "2026-12-13T03:13:12",
+ "asof": "03:13"
+}

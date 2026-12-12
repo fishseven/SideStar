@@ -188,7 +188,28 @@
     "4lwayz/portwatch-vi",
     "nvdriver/nvdriver"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "twobirdsfly/Hentai-Park",
+    "ArnasDon/wacrm",
+    "jundot/omlx",
+    "BaaRai/ARTEX",
+    "CopilotKit/OpenBot",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "nexu-io/opengame",
+    "EL4CTEO/fast-anything",
+    "alesha-pro/llm.asm",
+    "krisgfx9/Wireless-Device-Battery-Monitor"
+   ]
   }
  ],
- "updated_at": "2026-12-12T00:05:05"
+ "updated_at": "2026-12-13T03:13:12"
 }

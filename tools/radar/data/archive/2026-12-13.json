@@ -1,0 +1,1086 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "owner": "twobirdsfly",
+    "owner_type": "User",
+    "name": "Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 9650,
+    "forks": 1223,
+    "watchers": 30,
+    "open_issues": 31,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-10-11T04:00:54Z",
+    "pushed_at": "2026-12-12T16:33:13Z",
+    "updated_at": "2026-12-12T19:12:15Z",
+    "size_kb": 31255,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "default_branch": "main",
+    "gained": 1638,
+    "since": "daily",
+    "source": "trending",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1638.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "owner": "ArnasDon",
+    "owner_type": "User",
+    "name": "wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": 4508,
+    "forks": 7906,
+    "watchers": 39,
+    "open_issues": 12,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "crm",
+     "crm-template",
+     "mcp-server",
+     "nextjs",
+     "no-code",
+     "open-source-crm",
+     "sales-pipeline",
+     "self-hosted",
+     "shared-inbox",
+     "supabase",
+     "team-inbox",
+     "typescript",
+     "whatsapp",
+     "whatsapp-business-api",
+     "whatsapp-cloud-api",
+     "whatsapp-crm"
+    ],
+    "created_at": "2026-04-16T14:04:40Z",
+    "pushed_at": "2026-12-12T17:13:06Z",
+    "updated_at": "2026-12-12T19:11:24Z",
+    "size_kb": 7528,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://wacrm.tech",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "default_branch": "main",
+    "gained": 1497,
+    "since": "weekly",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模板主题",
+    "velocity": 213.85714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：Self-托管 able CRM 模板面向 Whats 应用 — 分享 d inbox, contacts, sales 流水线, broadcasts, 与零代码自动化。Fork 它, brand 它, 托管它。",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jundot/omlx",
+    "owner": "jundot",
+    "owner_type": "User",
+    "name": "omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 25565,
+    "forks": 2582,
+    "watchers": 118,
+    "open_issues": 582,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "apple-silicon",
+     "inference-server",
+     "llm",
+     "macos",
+     "mlx",
+     "openai-api"
+    ],
+    "created_at": "2026-02-13T14:13:27Z",
+    "pushed_at": "2026-12-11T09:51:55Z",
+    "updated_at": "2026-12-12T17:43:18Z",
+    "size_kb": 106353,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://omlx.ai",
+    "url": "https://github.com/jundot/omlx",
+    "default_branch": "main",
+    "gained": 1236,
+    "since": "weekly",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 176.57142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LLM 推理服务器带 continuous 批量 ing 和 SSD 缓存面向应用 le Sil 图标 — 管理 d 从 macOS menu bAR",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "BaaRai/ARTEX",
+    "owner": "BaaRai",
+    "owner_type": "User",
+    "name": "ARTEX",
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "lang": "Go",
+    "stars": 38925,
+    "forks": 14263,
+    "watchers": 241,
+    "open_issues": 181,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "artex",
+     "autonomous-agents",
+     "bug-bounty",
+     "docker",
+     "golang",
+     "linux",
+     "llm",
+     "mcp",
+     "nextjs",
+     "penetration-testing",
+     "pentest",
+     "postgresql",
+     "rea",
+     "red-team",
+     "security",
+     "security-automation",
+     "sqlite",
+     "typescript"
+    ],
+    "created_at": "2026-10-08T21:14:39Z",
+    "pushed_at": "2026-12-12T19:11:50Z",
+    "updated_at": "2026-12-12T19:12:41Z",
+    "size_kb": 25996,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "default_branch": "main",
+    "gained": 1068,
+    "since": "daily",
+    "source": "trending",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 1068.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有在线演示"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 3,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Autumn-27/ARTEX, AGPL-3.0的ARTEX: AI autonomous penetration 测试系统. 可自建, 模型-agnostic, evidence-backed findings. Community continuation",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Autumn-27/ARTEX, AGPL-3.0的ARTEX: AI autonomous penetration 测试系统. 可自建, 模型-agnostic, evidence-backed findings. Community continuation",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "CopilotKit/OpenBot",
+    "owner": "CopilotKit",
+    "owner_type": "Organization",
+    "name": "OpenBot",
+    "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "lang": "TypeScript",
+    "stars": 15451,
+    "forks": 2217,
+    "watchers": 56,
+    "open_issues": 406,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ag-ui",
+     "agent-governance",
+     "ai-agents",
+     "browser-automation",
+     "copilotkit",
+     "generative-ui",
+     "mcp"
+    ],
+    "created_at": "2026-08-17T00:44:59Z",
+    "pushed_at": "2026-12-12T19:03:58Z",
+    "updated_at": "2026-12-12T19:12:04Z",
+    "size_kb": 226121,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://open.bot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "default_branch": "main",
+    "gained": 223,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 223.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "open, self-托管 able 替代品到 closed AI 机器人。Production-ready, fully 可自定义, 与 plugs 变成每个 stack: 任何智能体, 任何模型, 任何工具。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：open, self-托管 able 替代品到 closed AI 机器人。Production-ready, fully 可自定义, 与 plugs 变成每个 stack: 任何智能体, 任何模型, 任何工具。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "owner": "PathOfBuildingCommunity",
+    "owner_type": "Organization",
+    "name": "PathOfBuilding-PoE2",
+    "desc": "",
+    "lang": "Lua",
+    "stars": 2174,
+    "forks": 897,
+    "watchers": 30,
+    "open_issues": 237,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2024-12-02T13:05:35Z",
+    "pushed_at": "2026-12-12T17:11:16Z",
+    "updated_at": "2026-12-12T19:05:07Z",
+    "size_kb": 1896904,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "default_branch": "dev",
+    "gained": 108,
+    "since": "daily",
+    "source": "trending",
+    "score": 45,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 108.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Head over 到 page 到下载安装 wizard 或便携 zip（取自 README 首段）",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Head over 到 page 到下载安装 wizard 或便携 zip",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "nexu-io/opengame",
+    "owner": "nexu-io",
+    "owner_type": "Organization",
+    "name": "opengame",
+    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "lang": "TypeScript",
+    "stars": 6767,
+    "forks": 1016,
+    "watchers": 28,
+    "open_issues": 165,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-game-generator",
+     "claude-code",
+     "codex",
+     "deepseek",
+     "deepseek-harness",
+     "dsh",
+     "game-development",
+     "game-engine",
+     "indie-game",
+     "local-first",
+     "mcp",
+     "mini-games",
+     "playable-ads",
+     "threejs",
+     "unity",
+     "unreal-engine",
+     "vibe-coding",
+     "wechat-minigame"
+    ],
+    "created_at": "2026-11-25T10:35:45Z",
+    "pushed_at": "2026-12-12T17:35:36Z",
+    "updated_at": "2026-12-12T18:44:46Z",
+    "size_kb": 1808404,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "Agent技能",
+    "velocity": 398.05882352941177,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Super 游戏智能体——ship 你的先 $100K 游戏带 AI。Unity 和 Unreal 面向 20+ coding 智能体 (Claude 代码, 代码 x, DeepSeek) 带 100+ viral 游戏到 remix。发布 3D 和 mini-游戏到 TapTap, WeChat, Douyin, Telegram 和 itch.io, 与播放 able ads 到 9 networks (应用 Lovin, Meta, TikTok 和更多)。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "owner_type": "User",
+    "name": "fast-anything",
+    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+    "lang": "Rust",
+    "stars": 7337,
+    "forks": 578,
+    "watchers": 22,
+    "open_issues": 4,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools",
+     "ffi",
+     "mcp",
+     "mcp-server",
+     "napi-rs",
+     "nodejs",
+     "optimization",
+     "performance",
+     "profiler",
+     "pyo3",
+     "python",
+     "rewrite-it-in-rust",
+     "ruby",
+     "rust",
+     "typescript"
+    ],
+    "created_at": "2026-11-21T14:40:27Z",
+    "pushed_at": "2026-12-12T00:39:21Z",
+    "updated_at": "2026-12-12T18:21:14Z",
+    "size_kb": 2343,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://fastanything.com",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 349.3809523809524,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-05",
+    "analy": {
+     "zh": "Don't re 写作它在 Rust。Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Don't re 写作它在 Rust。Re 写作 5% 's slow: pro 文件你的应用, port hot functions 带你的 coding 智能体, prove they behave same。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "owner_type": "User",
+    "name": "llm.asm",
+    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "lang": "Assembly",
+    "stars": 7110,
+    "forks": 1050,
+    "watchers": 56,
+    "open_issues": 39,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "assembly",
+     "avx2",
+     "bare-metal",
+     "gpu",
+     "llm",
+     "machine-learning",
+     "nasm",
+     "nvidia",
+     "osdev",
+     "qwen",
+     "rtx3090",
+     "sass",
+     "transformer",
+     "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51Z",
+    "pushed_at": "2026-12-12T18:24:52Z",
+    "updated_at": "2026-12-12T19:06:34Z",
+    "size_kb": 6695,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 418.2352941176471,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-05",
+    "analy": {
+     "zh": "Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Beyond Linux, CUDA, 与 OS: bare-metal UEFI Ring-0 self-evolving AI OS 运行 Qwen4-35B-A3B 在 single RTX 3090 在 pure x86-64 NASM 和 SM86 SASS (150 tok/s, 64K ctx 在 22 GB VRAM, 极小 C + hot-reload)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "owner": "krisgfx9",
+    "owner_type": "User",
+    "name": "Wireless-Device-Battery-Monitor",
+    "desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "lang": "C++",
+    "stars": 7214,
+    "forks": 605,
+    "watchers": 7,
+    "open_issues": 498,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "krispy-tools"
+    ],
+    "created_at": "2026-11-16T19:28:29Z",
+    "pushed_at": "2026-12-11T00:21:22Z",
+    "updated_at": "2026-12-12T18:57:29Z",
+    "size_kb": 3368,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 288.56,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-05",
+    "analy": {
+     "zh": "wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：wireless mice, headsets, keyboards 与 controllers 在 Windows 10/11 任务 bAR的Show battery level。轻量 tray 应用, 无 vendor software needed。Supports 日志 itech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox 与 Bluetooth 设备。",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 271025
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 210338,
+    "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 210338,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 177516
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 139568
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 93408,
+    "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 93408,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 92385
+   },
+   {
+    "full_name": "cloudflare/security-audit-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 86128
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 83616
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 61390,
+    "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 61390,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 37722,
+    "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 37722,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33864
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 23788,
+    "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 23788,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23317,
+    "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23317,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 23066
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 18264,
+    "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 18264,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 11247,
+    "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 11247,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10873
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 9847,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 9847,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 8169
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 8162,
+    "reason": "3 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 8162,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 6451
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 6392,
+    "reason": "6 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 6392,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "weave-os/router",
+    "stars": 6230,
+    "reason": "1 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "weave-os/router",
+    "stars": 6230,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "zed-industries/gpui",
+    "stars": 5876,
+    "reason": "2 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zed-industries/gpui",
+    "stars": 5876,
+    "reason": "综合 29 分（C 级），名额有限，这一期没进",
+    "score": 29
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-13",
+ "archived_at": "2026-12-13T03:13:12"
+}

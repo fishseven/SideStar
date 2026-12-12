@@ -325,14 +325,15 @@
   "EL4CTEO/fast-anything": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 6532,
+   "stars": 7337,
    "focus": ""
   },
   "simplexai-labs/linger": {
@@ -365,14 +366,15 @@
   "alesha-pro/llm.asm": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 5913,
+   "stars": 7110,
    "focus": ""
   },
   "huami1314/GestaltX": {
@@ -405,14 +407,15 @@
   "krisgfx9/Wireless-Device-Battery-Monitor": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 6274,
+   "stars": 7214,
    "focus": ""
   },
   "mjmirza/app-store-compliance": {
@@ -460,27 +463,29 @@
   "ArnasDon/wacrm": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 3275,
+   "stars": 4508,
    "focus": ""
   },
   "jundot/omlx": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 24487,
+   "stars": 25565,
    "focus": ""
   },
   "WhiteBr1ck/agy-powertools": {
@@ -499,14 +504,15 @@
   "nexu-io/opengame": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 5638,
+   "stars": 6767,
    "focus": ""
   },
   "gary23w/f-ck_data_brokers": {
@@ -1096,7 +1102,59 @@
    ],
    "stars": 9980,
    "focus": ""
+  },
+  "twobirdsfly/Hentai-Park": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9650,
+   "focus": ""
+  },
+  "BaaRai/ARTEX": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 38925,
+   "focus": ""
+  },
+  "CopilotKit/OpenBot": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 15451,
+   "focus": ""
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2174,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-12T00:05:05"
+ "updated_at": "2026-12-13T03:13:12"
 }
