@@ -1,0 +1,1016 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Niko1221/Strata",
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 62374,
+    "forks": 7028,
+    "watchers": 269,
+    "open_issues": 2633,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z",
+    "pushed_at": "2026-12-12T19:06:05Z",
+    "updated_at": "2026-12-13T18:44:56Z",
+    "size_kb": 175157,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "default_branch": "main",
+    "gained": 9798,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1399.7142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：80 天涨到 62,374 星（日均 779），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 13,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-12",
+    "_re_pushed": 2,
+    "analy": {
+     "zh": "Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "owner": "RinDig",
+    "owner_type": "User",
+    "name": "icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": 11926,
+    "forks": 1017,
+    "watchers": 134,
+    "open_issues": 34,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-07-18T14:11:04Z",
+    "pushed_at": "2026-10-24T02:19:43Z",
+    "updated_at": "2026-12-13T18:43:03Z",
+    "size_kb": 91,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/RinDig/icm-architect",
+    "default_branch": "main",
+    "gained": 6557,
+    "since": "weekly",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 936.7142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "智能体技能: 设计任何 process, 创意, 或 problem 变成 ICM workspace (文件夹 structure as 智能体 architecture), 或 restructure existing 文件夹变成 one",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能: 设计任何 process, 创意, 或 problem 变成 ICM workspace (文件夹 structure as 智能体 architecture), 或 restructure existing 文件夹变成 one",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "owner": "jesdga95",
+    "owner_type": "User",
+    "name": "basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 6719,
+    "forks": 1137,
+    "watchers": 28,
+    "open_issues": 521,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-06T22:17:02Z",
+    "pushed_at": "2026-12-13T18:23:48Z",
+    "updated_at": "2026-12-13T18:43:51Z",
+    "size_kb": 52225,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://basaltllm.com",
+    "url": "https://github.com/jesdga95/basalt",
+    "default_branch": "main",
+    "gained": 3362,
+    "since": "weekly",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 480.2857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Local inference engine optimized for NVIDIA Blackwell",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "面向NVIDIA Blackwell的本地推理引擎优化 d",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向NVIDIA Blackwell的本地推理引擎优化 d",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "abhinavxd/libredesk",
+    "owner": "abhinavxd",
+    "owner_type": "User",
+    "name": "libredesk",
+    "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "lang": "Go",
+    "stars": 4036,
+    "forks": 487,
+    "watchers": 20,
+    "open_issues": 147,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai-agent",
+     "chat-widget",
+     "customer-service",
+     "customer-success",
+     "customer-support",
+     "customer-support-automation",
+     "golang",
+     "helpcenter",
+     "helpdesk",
+     "intercom",
+     "knowledge-base",
+     "livechat",
+     "omnichannel",
+     "self-hosted",
+     "support",
+     "ticketing-system",
+     "vue",
+     "zendesk"
+    ],
+    "created_at": "2024-05-12T12:14:24Z",
+    "pushed_at": "2026-12-13T18:19:08Z",
+    "updated_at": "2026-12-13T18:45:24Z",
+    "size_kb": 14254,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://libredesk.io",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "default_branch": "main",
+    "gained": 247,
+    "since": "daily",
+    "source": "trending",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 247.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源, 可自建 customer support desk 在 single binary。轻量替代品到 Intercom, Zendesk, Chatwoot。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源, 可自建 customer support desk 在 single binary。轻量替代品到 Intercom, Zendesk, Chatwoot。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "AlexsJones/llmfit",
+    "owner": "AlexsJones",
+    "owner_type": "User",
+    "name": "llmfit",
+    "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "lang": "Rust",
+    "stars": 40102,
+    "forks": 2701,
+    "watchers": 116,
+    "open_issues": 82,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "gguf",
+     "llm",
+     "localai",
+     "mlx",
+     "skill",
+     "unsloth"
+    ],
+    "created_at": "2026-02-15T16:11:31Z",
+    "pushed_at": "2026-12-13T13:11:32Z",
+    "updated_at": "2026-12-13T18:42:26Z",
+    "size_kb": 36170,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "default_branch": "main",
+    "gained": 193,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 193.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "owner": "shiyu-coder",
+    "owner_type": "User",
+    "name": "Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": 48995,
+    "forks": 8139,
+    "watchers": 429,
+    "open_issues": 302,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-07-01T02:54:32Z",
+    "pushed_at": "2026-04-13T12:38:49Z",
+    "updated_at": "2026-12-13T18:44:04Z",
+    "size_kb": 9539,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "default_branch": "master",
+    "gained": 65,
+    "since": "daily",
+    "source": "trending",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模型数据",
+    "velocity": 65.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Financial Markets的Kronos: Foundation 模型面向 Language",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：Financial Markets的Kronos: Foundation 模型面向 Language",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "antoniaci/blackbird",
+    "owner": "antoniaci",
+    "owner_type": "User",
+    "name": "blackbird",
+    "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+    "lang": "Python",
+    "stars": 10724,
+    "forks": 1617,
+    "watchers": 117,
+    "open_issues": 17,
+    "license": "",
+    "license_name": "",
+    "topics": [
+     "cybersecurity",
+     "osint",
+     "pentesting",
+     "python"
+    ],
+    "created_at": "2022-05-06T14:25:44Z",
+    "pushed_at": "2026-11-03T19:14:38Z",
+    "updated_at": "2026-12-13T18:44:43Z",
+    "size_kb": 14580,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+    "url": "https://github.com/antoniaci/blackbird",
+    "default_branch": "main",
+    "gained": 61,
+    "since": "daily",
+    "source": "trending",
+    "score": 46,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 61.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "没有 LICENSE 文件，严格说不能商用",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An OSINT tool to search for accounts by username and email in social networks.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向搜索面向 accounts 由 username 与 email 在 social networks的OSINT 工具",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向搜索面向 accounts 由 username 与 email 在 social networks的OSINT 工具",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mxhm11cr/WSM",
+    "owner": "mxhm11cr",
+    "owner_type": "User",
+    "name": "WSM",
+    "desc": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "lang": "C++",
+    "stars": 7304,
+    "forks": 470,
+    "watchers": 41,
+    "open_issues": 76,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-02T08:36:55Z",
+    "pushed_at": "2026-12-11T22:16:23Z",
+    "updated_at": "2026-12-13T18:26:49Z",
+    "size_kb": 38758,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 664.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "运行 macOS 应用在 Windows 在 their own windows. WSM 管理运行 time, 带 X 代码, iOS Simulator, USB 设备 forwarding 与桌面集成. macOS 27 support 是 experimental",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：运行 macOS 应用在 Windows 在 their own windows. WSM 管理运行 time, 带 X 代码, iOS Simulator, USB 设备 forwarding 与桌面集成. macOS 27 support 是 experimental",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "skuza-oss/vodka",
+    "owner": "skuza-oss",
+    "owner_type": "User",
+    "name": "vodka",
+    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "lang": "HLSL",
+    "stars": 7669,
+    "forks": 774,
+    "watchers": 71,
+    "open_issues": 1249,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-06T21:12:44Z",
+    "pushed_at": "2026-12-13T17:15:46Z",
+    "updated_at": "2026-12-13T18:44:38Z",
+    "size_kb": 16782,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/skuza-oss/vodka",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1278.1666666666667,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：6 天涨到 7,669 星（日均 1,278），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "VODKA — high-性能 Windows D3D12 Xbox Series compatibility layer 与桌面 launcher 由 skuza. Community: https://fluxer.gg/KWtkSeP9",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：VODKA — high-性能 Windows D3D12 Xbox Series compatibility layer 与桌面 launcher 由 skuza. Community: https://fluxer.gg/KWtkSeP9",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "owner": "tiann",
+    "owner_type": "User",
+    "name": "iDroid",
+    "desc": "Open an app. You're in iOS.",
+    "lang": "C++",
+    "stars": 11322,
+    "forks": 1228,
+    "watchers": 61,
+    "open_issues": 575,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "android",
+     "ios",
+     "virtual-machine"
+    ],
+    "created_at": "2026-12-09T12:52:57Z",
+    "pushed_at": "2026-12-13T14:37:21Z",
+    "updated_at": "2026-12-13T18:44:16Z",
+    "size_kb": 2322,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://idroid.run/",
+    "url": "https://github.com/tiann/iDroid",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 45,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 2830.5,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：4 天涨到 11,322 星（日均 2,830），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open an app. You're in iOS.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Open 应用。你're 在 iOS。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Open 应用。你're 在 iOS。",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 271535
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 211661,
+    "reason": "2 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 211661,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 179355
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 140061
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 109507,
+    "reason": "3 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 109507,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94007,
+    "reason": "3 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94007,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "cloudflare/security-audit-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 86860
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 83816
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 72506
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 53277
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 38769,
+    "reason": "4 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 38769,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 33994
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 33297,
+    "reason": "6 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 33297,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25644,
+    "reason": "1 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25644,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 24381,
+    "reason": "4 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 24381,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23446,
+    "reason": "3 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23446,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 23355
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 18876,
+    "reason": "2 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 18876,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 11594,
+    "reason": "3 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 11594,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 11437,
+    "reason": "1 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 11437,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 11282
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 8455,
+    "reason": "4 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 8455,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 8289
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 6964
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-14",
+ "archived_at": "2026-12-14T02:46:01"
+}

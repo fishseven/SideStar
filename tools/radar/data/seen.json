@@ -437,14 +437,15 @@
     "2026-12-06",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-14"
    ],
-   "times": 4,
-   "last": "2026-12-12",
+   "times": 5,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 60449,
+   "stars": 62374,
    "focus": ""
   },
   "Alishahryar1/free-claude-code": {
@@ -570,27 +571,29 @@
   "RinDig/icm-architect": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 7434,
+   "stars": 11926,
    "focus": ""
   },
   "jesdga95/basalt": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 3483,
+   "stars": 6719,
    "focus": ""
   },
   "INK-Q/agy-fast": {
@@ -609,14 +612,15 @@
   "mxhm11cr/WSM": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 4525,
+   "stars": 7304,
    "focus": ""
   },
   "RMvdesi/obsidian-prism": {
@@ -1154,7 +1158,85 @@
    ],
    "stars": 2174,
    "focus": ""
+  },
+  "abhinavxd/libredesk": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4036,
+   "focus": ""
+  },
+  "AlexsJones/llmfit": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40102,
+   "focus": ""
+  },
+  "shiyu-coder/Kronos": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 48995,
+   "focus": ""
+  },
+  "antoniaci/blackbird": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10724,
+   "focus": ""
+  },
+  "skuza-oss/vodka": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7669,
+   "focus": ""
+  },
+  "tiann/iDroid": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 11322,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-13T03:13:12"
+ "updated_at": "2026-12-14T02:46:01"
 }
