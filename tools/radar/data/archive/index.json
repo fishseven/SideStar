@@ -230,7 +230,28 @@
     "skuza-oss/vodka",
     "tiann/iDroid"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Niko1221/Strata",
+    "magnitudedev/magnitude",
+    "tt-a1i/archify",
+    "RinDig/icm-architect",
+    "langbot-app/LangBot",
+    "Alishahryar1/free-claude-code",
+    "horizon-rust/horizon",
+    "qbittorrent/qBittorrent",
+    "larpcity/larp",
+    "wrong-nebula/sculta"
+   ]
   }
  ],
- "updated_at": "2026-12-14T02:46:01"
+ "updated_at": "2026-12-15T04:20:22"
 }

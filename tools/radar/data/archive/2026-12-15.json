@@ -1,0 +1,1048 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 70,
+ "pools": {
+  "daily": 70,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Niko1221/Strata",
+    "owner": "Niko1221",
+    "owner_type": "User",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 63405,
+    "forks": 7102,
+    "watchers": 272,
+    "open_issues": 2689,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z",
+    "pushed_at": "2026-12-14T10:37:42Z",
+    "updated_at": "2026-12-14T20:19:47Z",
+    "size_kb": 175820,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "default_branch": "main",
+    "gained": 9653,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1379.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：81 天涨到 63,405 星（日均 782），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 13,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "_bucket": "",
+    "seen_times": 5,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-14",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Big AI 模型在任何 consumer hardware: 一键安装面向 Windows / Linux / Mac。Strata 推理引擎 supports 全部 Intel, AMD, Nvidia 与应用 le hardware。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "owner": "magnitudedev",
+    "owner_type": "Organization",
+    "name": "magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 19535,
+    "forks": 1628,
+    "watchers": 82,
+    "open_issues": 109,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-06-12T09:06:26Z",
+    "pushed_at": "2026-12-14T20:08:32Z",
+    "updated_at": "2026-12-14T20:15:57Z",
+    "size_kb": 213335,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://magnitude.dev",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "default_branch": "main",
+    "gained": 8800,
+    "since": "weekly",
+    "source": "trending",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1257.142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-12",
+    "_re_pushed": 3,
+    "analy": {
+     "zh": "开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "owner": "tt-a1i",
+    "owner_type": "User",
+    "name": "archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 110247,
+    "forks": 7611,
+    "watchers": 246,
+    "open_issues": 387,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code",
+     "claude-skills",
+     "code-analysis",
+     "codex",
+     "coding-agents",
+     "deepseek-harness",
+     "developer-tools",
+     "diagrams",
+     "diagrams-as-code",
+     "dsh-plugin",
+     "flowchart",
+     "llm",
+     "mermaid",
+     "opencode",
+     "software-architecture",
+     "system-design",
+     "visualization"
+    ],
+    "created_at": "2026-04-15T05:27:37Z",
+    "pushed_at": "2026-12-14T13:57:55Z",
+    "updated_at": "2026-12-14T20:15:37Z",
+    "size_kb": 1718174,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://archify.si",
+    "url": "https://github.com/tt-a1i/archify",
+    "default_branch": "main",
+    "gained": 5253,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 750.4285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-11",
+    "_re_pushed": 4,
+    "analy": {
+     "zh": "任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "owner": "RinDig",
+    "owner_type": "User",
+    "name": "icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": 12326,
+    "forks": 1048,
+    "watchers": 136,
+    "open_issues": 35,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-07-18T14:11:04Z",
+    "pushed_at": "2026-10-24T02:19:43Z",
+    "updated_at": "2026-12-14T20:19:08Z",
+    "size_kb": 91,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/RinDig/icm-architect",
+    "default_branch": "main",
+    "gained": 5251,
+    "since": "weekly",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 750.1428571428571,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-14",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "智能体技能: 设计任何 process, 创意, 或 problem 变成 ICM workspace (文件夹 structure as 智能体 architecture), 或 restructure existing 文件夹变成 one",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能: 设计任何 process, 创意, 或 problem 变成 ICM workspace (文件夹 structure as 智能体 architecture), 或 restructure existing 文件夹变成 one",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "owner": "langbot-app",
+    "owner_type": "Organization",
+    "name": "LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 24735,
+    "forks": 2425,
+    "watchers": 261,
+    "open_issues": 89,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "coze",
+     "deepseek",
+     "dify",
+     "dingtalk",
+     "discord",
+     "feishu",
+     "kook",
+     "langbot",
+     "lark",
+     "line",
+     "llm",
+     "n8n",
+     "ollama",
+     "openai",
+     "plugins",
+     "qq",
+     "rag",
+     "telegram",
+     "wechat"
+    ],
+    "created_at": "2022-12-07T08:48:02Z",
+    "pushed_at": "2026-12-14T19:59:14Z",
+    "updated_at": "2026-12-14T20:17:40Z",
+    "size_kb": 185843,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://space.langbot.app/cloud",
+    "url": "https://github.com/langbot-app/LangBot",
+    "default_branch": "master",
+    "gained": 4981,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 711.5714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-10",
+    "seen_last": "2026-12-10",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Alishahryar1/free-claude-code",
+    "owner": "Alishahryar1",
+    "owner_type": "User",
+    "name": "free-claude-code",
+    "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "lang": "Python",
+    "stars": 79915,
+    "forks": 12425,
+    "watchers": 528,
+    "open_issues": 487,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2026-01-28T19:02:30Z",
+    "pushed_at": "2026-12-14T19:36:28Z",
+    "updated_at": "2026-12-14T20:18:26Z",
+    "size_kb": 20203,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "default_branch": "main",
+    "gained": 500,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 500.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "使用 Claude 代码, 代码 x, Antigravity, VS 代码, Pi, 与 Open 代码 (与 6 other harnesses) 面向免费 (1.3B+ 免费 tokens) 从你的 terminal, 应用, IDE, 或 phone, 与 now 从 browser 带原生 browser sessions (multi-harness + multi-模型) like OpenClaw (语音 supported + ToS friendly)",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：使用 Claude 代码, 代码 x, Antigravity, VS 代码, Pi, 与 Open 代码 (与 6 other harnesses) 面向免费 (1.3B+ 免费 tokens) 从你的 terminal, 应用, IDE, 或 phone, 与 now 从 browser 带原生 browser sessions (multi-harness + multi-模型) like OpenClaw (语音 supported + ToS friendly)",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "owner": "horizon-rust",
+    "owner_type": "Organization",
+    "name": "horizon",
+    "desc": "Minecraft 26.3 rewritten in Rust.",
+    "lang": "Rust",
+    "stars": 12734,
+    "forks": 2488,
+    "watchers": 63,
+    "open_issues": 1682,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "game-engine",
+     "gamedev",
+     "linux",
+     "minecraft",
+     "minecraft-java",
+     "reimplementation",
+     "rust",
+     "voxel",
+     "vulkan",
+     "wgpu"
+    ],
+    "created_at": "2026-10-03T17:08:48Z",
+    "pushed_at": "2026-12-14T20:19:34Z",
+    "updated_at": "2026-12-14T20:20:17Z",
+    "size_kb": 774067,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://playhorizon.dev",
+    "url": "https://github.com/horizon-rust/horizon",
+    "default_branch": "main",
+    "gained": 131,
+    "since": "daily",
+    "source": "trending",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 131.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Minecraft 26.3 rewritten in Rust.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Minecraft 26.3 re 编写在 Rust",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Minecraft 26.3 re 编写在 Rust",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "qbittorrent/qBittorrent",
+    "owner": "qbittorrent",
+    "owner_type": "Organization",
+    "name": "qBittorrent",
+    "desc": "qBittorrent BitTorrent client",
+    "lang": "C++",
+    "stars": 42562,
+    "forks": 5141,
+    "watchers": 430,
+    "open_issues": 2824,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "bittorrent",
+     "bittorrent-client",
+     "c-plus-plus",
+     "crossplatform",
+     "torrent",
+     "torrent-client"
+    ],
+    "created_at": "2012-02-04T09:37:46Z",
+    "pushed_at": "2026-12-14T14:27:25Z",
+    "updated_at": "2026-12-14T20:07:40Z",
+    "size_kb": 342350,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.qbittorrent.org",
+    "url": "https://github.com/qbittorrent/qBittorrent",
+    "default_branch": "master",
+    "gained": 110,
+    "since": "daily",
+    "source": "trending",
+    "score": 35,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 110.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "qBittorrent BitTorrent client",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "qBittorrent BitTorrent 客户端",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：qBittorrent BitTorrent 客户端",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "larpcity/larp",
+    "owner": "larpcity",
+    "owner_type": "Organization",
+    "name": "larp",
+    "desc": "LarpCity main repository.",
+    "lang": "HLSL",
+    "stars": 16946,
+    "forks": 2679,
+    "watchers": 169,
+    "open_issues": 518,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-05T11:09:19Z",
+    "pushed_at": "2026-12-14T20:17:44Z",
+    "updated_at": "2026-12-14T20:17:41Z",
+    "size_kb": 51182,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/larpcity/larp",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1882.888888888889,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：9 天涨到 16,946 星（日均 1,882），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LarpCity main repository.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-08",
+    "analy": {
+     "zh": "LarpCity main repository",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LarpCity main repository",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "owner_type": "User",
+    "name": "sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": 25981,
+    "forks": 2020,
+    "watchers": 78,
+    "open_issues": 257,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp",
+     "rust",
+     "step"
+    ],
+    "created_at": "2026-12-02T18:09:07Z",
+    "pushed_at": "2026-12-14T15:15:39Z",
+    "updated_at": "2026-12-14T20:19:07Z",
+    "size_kb": 31160,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 37,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "命令行",
+    "velocity": 2165.0833333333335,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：12 天涨到 25,981 星（日均 2,165），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-08",
+    "analy": {
+     "zh": "1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 272215
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 182670
+   },
+   {
+    "full_name": "Genymobile/scrcpy",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 157700
+   },
+   {
+    "full_name": "heygen-com/hyperframes",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 103822
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94733,
+    "reason": "4 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94733,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 84008
+   },
+   {
+    "full_name": "openai/openai-cookbook",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 78065
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 73205
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 53980
+   },
+   {
+    "full_name": "AlexsJones/llmfit",
+    "stars": 40689,
+    "reason": "1 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "AlexsJones/llmfit",
+    "stars": 40689,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 40189,
+    "reason": "5 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 40189,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "openai/skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 29795
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 23666
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23559,
+    "reason": "4 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23559,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "xtool-org/xtool",
+    "stars": 18203,
+    "reason": "3 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "xtool-org/xtool",
+    "stars": 18203,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 14811,
+    "reason": "2 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 14811,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 13635,
+    "reason": "4 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 13635,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 11746
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "stars": 11226,
+    "reason": "5 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "stars": 11226,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 9006,
+    "reason": "5 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 9006,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "reason": "涉及绕过平台限制或破解，能跑但不能拿去做商品，跳过",
+    "stars": 8352
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7076,
+    "reason": "1 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7076,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "abhinavxd/libredesk",
+    "stars": 4862,
+    "reason": "1 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "abhinavxd/libredesk",
+    "stars": 4862,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "forcedotcom/sf-skills",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 1630
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-15",
+ "archived_at": "2026-12-15T04:20:22"
+}
