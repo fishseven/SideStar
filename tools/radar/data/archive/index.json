@@ -251,7 +251,28 @@
     "larpcity/larp",
     "wrong-nebula/sculta"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "magnitudedev/magnitude",
+    "flectar/mail",
+    "mattpocock/skills",
+    "danieldaeschle/rusty-teams",
+    "obra/superpowers",
+    "WhiteBr1ck/agy-powertools",
+    "51bodila/all-uncensored-ai",
+    "gary23w/f-ck_data_brokers",
+    "DeadInternetStudios/100x-engineer-skill",
+    "rokartur/rscode"
+   ]
   }
  ],
- "updated_at": "2026-12-15T04:20:22"
+ "updated_at": "2026-12-16T04:00:38"
 }

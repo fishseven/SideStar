@@ -1,0 +1,1066 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 65,
+ "pools": {
+  "daily": 65,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "magnitudedev/magnitude",
+    "owner": "magnitudedev",
+    "owner_type": "Organization",
+    "name": "magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 20381,
+    "forks": 1681,
+    "watchers": 89,
+    "open_issues": 100,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-06-12T09:06:26Z",
+    "pushed_at": "2026-12-15T19:24:14Z",
+    "updated_at": "2026-12-15T19:59:33Z",
+    "size_kb": 205897,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://magnitude.dev",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "default_branch": "main",
+    "gained": 8440,
+    "since": "weekly",
+    "source": "trending",
+    "score": 39,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 1205.7142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-15",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：开源推理引擎 spreads 模型 across 你的 GPU, RAM, 与 SSD so they 运行在 everyday Macs 与 PCs。Works 在应用 le Sil 图标, NVIDIA, AMD, Intel, 或 just CPU。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "flectar/mail",
+    "owner": "flectar",
+    "owner_type": "Organization",
+    "name": "mail",
+    "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "lang": "Rust",
+    "stars": 4750,
+    "forks": 325,
+    "watchers": 18,
+    "open_issues": 135,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "android",
+     "caldav",
+     "calendar",
+     "contacts",
+     "cross-platform",
+     "desktop-app",
+     "email",
+     "email-client",
+     "groupware",
+     "imap",
+     "ios",
+     "jmap",
+     "lightweight",
+     "linux",
+     "macos",
+     "mail-client",
+     "rust",
+     "slint",
+     "smtp",
+     "windows"
+    ],
+    "created_at": "2026-09-03T00:12:32Z",
+    "pushed_at": "2026-12-15T19:57:34Z",
+    "updated_at": "2026-12-15T19:58:02Z",
+    "size_kb": 340364,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "http://flectar.com/mail/",
+    "url": "https://github.com/flectar/mail",
+    "default_branch": "main",
+    "gained": 1889,
+    "since": "weekly",
+    "source": "trending",
+    "score": 44,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 269.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-08",
+    "analy": {
+     "zh": "面向速度的构建从 ground up。私密 memory at idle的FlectAR Mail delivers 原生性能, 即时 startup, 与 about 20 MB。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向速度的构建从 ground up。私密 memory at idle的FlectAR Mail delivers 原生性能, 即时 startup, 与 about 20 MB。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "owner_type": "User",
+    "name": "skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 348103,
+    "forks": 29569,
+    "watchers": 1742,
+    "open_issues": 228,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-03T11:15:53Z",
+    "pushed_at": "2026-12-15T13:20:28Z",
+    "updated_at": "2026-12-15T19:57:36Z",
+    "size_kb": 2729,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://aihero.dev/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "default_branch": "main",
+    "gained": 904,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 904.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-04",
+    "analy": {
+     "zh": "面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "owner": "danieldaeschle",
+    "owner_type": "User",
+    "name": "rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": 1719,
+    "forks": 205,
+    "watchers": 11,
+    "open_issues": 184,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "artcraft",
+     "gpui",
+     "ms-teams",
+     "rust"
+    ],
+    "created_at": "2026-10-07T16:00:48Z",
+    "pushed_at": "2026-12-15T19:52:59Z",
+    "updated_at": "2026-12-15T19:59:47Z",
+    "size_kb": 57139,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "default_branch": "main",
+    "gained": 616,
+    "since": "daily",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 616.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A fast, native Microsoft Teams chat client.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "快速, 原生 Microsoft Teams chat 客户端",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：快速, 原生 Microsoft Teams chat 客户端",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "owner_type": "User",
+    "name": "superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 338415,
+    "forks": 30200,
+    "watchers": 1204,
+    "open_issues": 242,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "subagent-driven-development",
+     "superpowers"
+    ],
+    "created_at": "2025-10-09T19:45:18Z",
+    "pushed_at": "2026-12-12T00:33:23Z",
+    "updated_at": "2026-12-15T19:58:03Z",
+    "size_kb": 8647,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/obra/superpowers",
+    "default_branch": "main",
+    "gained": 589,
+    "since": "daily",
+    "source": "trending",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 589.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agentic skills framework & software development methodology that works.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-08",
+    "analy": {
+     "zh": "智能体 ic 技能框架和 software development methodo 日志 y works",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体 ic 技能框架和 software development methodo 日志 y works",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "WhiteBr1ck/agy-powertools",
+    "owner": "WhiteBr1ck",
+    "owner_type": "User",
+    "name": "agy-powertools",
+    "desc": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+    "lang": "JavaScript",
+    "stars": 6587,
+    "forks": 365,
+    "watchers": 8,
+    "open_issues": 27,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "antigravity",
+     "antigravity-plugin",
+     "codex",
+     "telemetry",
+     "ui-enhancement"
+    ],
+    "created_at": "2026-11-16T21:35:31Z",
+    "pushed_at": "2026-12-15T12:02:46Z",
+    "updated_at": "2026-12-15T19:54:17Z",
+    "size_kb": 27301,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/WhiteBr1ck/agy-powertools",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 92,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 235.25,
+    "_gaps": [
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 1,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "owner_type": "User",
+    "name": "all-uncensored-ai",
+    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "lang": "Python",
+    "stars": 6970,
+    "forks": 715,
+    "watchers": 37,
+    "open_issues": 68,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "abliterated",
+     "cli",
+     "gguf",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "offline-ai",
+     "ollama",
+     "privacy",
+     "python",
+     "self-hosted",
+     "uncensored",
+     "uncensored-ai"
+    ],
+    "created_at": "2026-12-10T16:25:28Z",
+    "pushed_at": "2026-12-14T08:12:37Z",
+    "updated_at": "2026-12-15T19:53:32Z",
+    "size_kb": 5160,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 80,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "模型数据",
+    "velocity": 1394.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：5 天涨到 6,970 星（日均 1,394），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "gary23w/f-ck_data_brokers",
+    "owner": "gary23w",
+    "owner_type": "User",
+    "name": "f-ck_data_brokers",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "lang": "Python",
+    "stars": 9050,
+    "forks": 701,
+    "watchers": 76,
+    "open_issues": 21,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ccpa",
+     "cli",
+     "data-brokers",
+     "data-deletion",
+     "gdpr",
+     "lgpd",
+     "mcp",
+     "mcp-server",
+     "opt-out",
+     "personal-data",
+     "pipeda",
+     "privacy",
+     "privacy-tools",
+     "python"
+    ],
+    "created_at": "2026-11-26T17:53:07Z",
+    "pushed_at": "2026-12-15T12:37:31Z",
+    "updated_at": "2026-12-15T20:00:28Z",
+    "size_kb": 1566,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://agent.garrettstimpson.ca/remove",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 476.3157894736842,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "f*ck_data_brokers.py 是免费, 开源 Python script sends opt-out 与 deletion requests 到数据 brokers 在你的 behalf",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：f*ck_data_brokers.py 是免费, 开源 Python script sends opt-out 与 deletion requests 到数据 brokers 在你的 behalf",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "owner": "DeadInternetStudios",
+    "owner_type": "User",
+    "name": "100x-engineer-skill",
+    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "lang": "JavaScript",
+    "stars": 7307,
+    "forks": 534,
+    "watchers": 15,
+    "open_issues": 0,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skill",
+     "agent-tools",
+     "agentic-engineering",
+     "ai-agent-skills",
+     "ai-code-review",
+     "ai-coding-agent",
+     "ai-skills",
+     "claude-code-plugins",
+     "claude-code-skill",
+     "codex-cli",
+     "codex-skill",
+     "cursor-ai",
+     "formal-methods",
+     "formal-verification",
+     "model-checking",
+     "openai-codex",
+     "property-based-testing",
+     "skill-library",
+     "verification",
+     "windsurf"
+    ],
+    "created_at": "2026-11-23T11:06:07Z",
+    "pushed_at": "2026-12-14T22:52:48Z",
+    "updated_at": "2026-12-15T19:58:37Z",
+    "size_kb": 14138,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 332.1363636363636,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-06",
+    "analy": {
+     "zh": "100x 是技能由 former Cursor 引擎 er 把提示词变成 formally verified, production-ready 代码",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：100x 是技能由 former Cursor 引擎 er 把提示词变成 formally verified, production-ready 代码",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "rokartur/rscode",
+    "owner": "rokartur",
+    "owner_type": "User",
+    "name": "rscode",
+    "desc": "Visual Studio Code, rebuilt in Rust",
+    "lang": "Rust",
+    "stars": 10632,
+    "forks": 603,
+    "watchers": 31,
+    "open_issues": 278,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-11-25T10:08:13Z",
+    "pushed_at": "2026-12-15T19:50:47Z",
+    "updated_at": "2026-12-15T20:00:06Z",
+    "size_kb": 1333821,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "rscode.app",
+    "url": "https://github.com/rokartur/rscode",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 531.6,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Visual Studio Code, rebuilt in Rust",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Visual Studio 代码, re 构建在 Rust",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Visual Studio 代码, re 构建在 Rust",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 272899
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 213815,
+    "reason": "4 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 213815,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 185708
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 110848,
+    "reason": "1 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 110848,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "heygen-com/hyperframes",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 106442
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94966,
+    "reason": "5 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 94966,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 84190
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 73652
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 64148,
+    "reason": "1 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 64148,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "stars": 49401,
+    "reason": "2 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "stars": 49401,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 41063,
+    "reason": "6 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 41063,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25018,
+    "reason": "1 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25018,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 17217,
+    "reason": "3 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 17217,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 15608,
+    "reason": "5 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 15608,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 13826,
+    "reason": "1 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 13826,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 12686,
+    "reason": "1 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 12686,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12223
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 9317,
+    "reason": "6 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "stars": 9317,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9084
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7721
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7356,
+    "reason": "2 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7356,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 6859,
+    "reason": "综合 55 分（B 级），名额满了"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 6859,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6571,
+    "reason": "8 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6571,
+    "reason": "综合 44 分（C 级），名额有限，这一期没进",
+    "score": 44
+   },
+   {
+    "full_name": "forcedotcom/sf-skills",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 1666
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-16",
+ "archived_at": "2026-12-16T04:00:38"
+}

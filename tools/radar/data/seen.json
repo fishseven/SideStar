@@ -167,14 +167,15 @@
    "dates": [
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-16"
    ],
-   "times": 3,
-   "last": "2026-12-08",
+   "times": 4,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 334615,
+   "stars": 338415,
    "focus": ""
   },
   "p-e-w/heretic": {
@@ -206,14 +207,15 @@
   "mattpocock/skills": {
    "first": "2026-12-04",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-04",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 339174,
+   "stars": 348103,
    "focus": ""
   },
   "cursor/plugins": {
@@ -494,14 +496,15 @@
   "WhiteBr1ck/agy-powertools": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 4805,
+   "stars": 6587,
    "focus": ""
   },
   "nexu-io/opengame": {
@@ -521,27 +524,29 @@
   "gary23w/f-ck_data_brokers": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 4692,
+   "stars": 9050,
    "focus": ""
   },
   "DeadInternetStudios/100x-engineer-skill": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 4487,
+   "stars": 7307,
    "focus": ""
   },
   "jhaizhou-ops/S2Arm": {
@@ -670,14 +675,15 @@
    "dates": [
     "2026-12-08",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "times": 3,
-   "last": "2026-12-15",
+   "times": 4,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 19535,
+   "stars": 20381,
    "focus": ""
   },
   "tt-a1i/archify": {
@@ -699,14 +705,15 @@
   "flectar/mail": {
    "first": "2026-12-08",
    "dates": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-08",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 3286,
+   "stars": 4750,
    "focus": ""
   },
   "jackwener/OpenCLI": {
@@ -1270,7 +1277,46 @@
    ],
    "stars": 42562,
    "focus": ""
+  },
+  "danieldaeschle/rusty-teams": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1719,
+   "focus": ""
+  },
+  "51bodila/all-uncensored-ai": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6970,
+   "focus": ""
+  },
+  "rokartur/rscode": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10632,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-15T04:20:22"
+ "updated_at": "2026-12-16T04:00:38"
 }
