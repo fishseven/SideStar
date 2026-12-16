@@ -272,7 +272,28 @@
     "DeadInternetStudios/100x-engineer-skill",
     "rokartur/rscode"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "mksglu/context-mode",
+    "PurpleDoubleD/locally-uncensored",
+    "shanraisshan/claude-code-best-practice",
+    "Zaneris/passenger",
+    "jamwithai/production-agentic-rag-course",
+    "gofiber/fiber",
+    "aquasecurity/trivy",
+    "walidboulanouar/freefall",
+    "INK-Q/agy-fast",
+    "RMvdesi/obsidian-prism"
+   ]
   }
  ],
- "updated_at": "2026-12-16T04:00:38"
+ "updated_at": "2026-12-17T01:41:11"
 }

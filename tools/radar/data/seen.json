@@ -607,14 +607,15 @@
   "INK-Q/agy-fast": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 4395,
+   "stars": 5802,
    "focus": ""
   },
   "mxhm11cr/WSM": {
@@ -634,14 +635,15 @@
   "RMvdesi/obsidian-prism": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 4790,
+   "stars": 5766,
    "focus": ""
   },
   "Reukix/Reloc": {
@@ -903,14 +905,15 @@
   "PurpleDoubleD/locally-uncensored": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 6065,
+   "stars": 9576,
    "focus": ""
   },
   "langbot-app/LangBot": {
@@ -956,14 +959,15 @@
   "mksglu/context-mode": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 35307,
+   "stars": 41689,
    "focus": ""
   },
   "FrigadeHQ/yogurt": {
@@ -1316,7 +1320,85 @@
    ],
    "stars": 10632,
    "focus": ""
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 70987,
+   "focus": ""
+  },
+  "Zaneris/passenger": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1795,
+   "focus": ""
+  },
+  "jamwithai/production-agentic-rag-course": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10791,
+   "focus": ""
+  },
+  "gofiber/fiber": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40585,
+   "focus": ""
+  },
+  "aquasecurity/trivy": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40386,
+   "focus": ""
+  },
+  "walidboulanouar/freefall": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 16378,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-16T04:00:38"
+ "updated_at": "2026-12-17T01:41:11"
 }

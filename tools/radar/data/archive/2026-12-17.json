@@ -1,0 +1,1134 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 68,
+ "pools": {
+  "daily": 68,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "mksglu/context-mode",
+    "owner": "mksglu",
+    "owner_type": "User",
+    "name": "context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 41689,
+    "forks": 2771,
+    "watchers": 131,
+    "open_issues": 23,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "antigravity",
+     "claude",
+     "claude-code",
+     "claude-code-hooks",
+     "claude-code-plugins",
+     "claude-code-skill",
+     "codex",
+     "codex-cli",
+     "context-mode",
+     "copilot",
+     "cursor-plugin",
+     "kiro",
+     "mcp",
+     "mcp-server",
+     "mcp-tools",
+     "openclaw",
+     "opencode",
+     "pi-agent",
+     "skills",
+     "zed-extension"
+    ],
+    "created_at": "2026-02-23T05:56:28Z",
+    "pushed_at": "2026-12-16T13:05:44Z",
+    "updated_at": "2026-12-16T17:34:21Z",
+    "size_kb": 69845,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://contextmode.ai",
+    "url": "https://github.com/mksglu/context-mode",
+    "default_branch": "main",
+    "gained": 5826,
+    "since": "weekly",
+    "source": "trending",
+    "score": 45,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "Agent技能",
+    "velocity": 832.2857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-10",
+    "seen_last": "2026-12-10",
+    "analy": {
+     "zh": "你的 coding 智能体's context 窗口. Sandbox 与 SQLite FTS5 搜索, 99% fewer bytes 在 context. Works 带 Claude 代码, 代码 x, Pi, OMP, Open 代码, Gemini 命令行工具, Copilot 命令行工具与 4 更多智能体. Zero telemetry的免费, 本地插件 keeps 工具 output out",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：你的 coding 智能体's context 窗口. Sandbox 与 SQLite FTS5 搜索, 99% fewer bytes 在 context. Works 带 Claude 代码, 代码 x, Pi, OMP, Open 代码, Gemini 命令行工具, Copilot 命令行工具与 4 更多智能体. Zero telemetry的免费, 本地插件 keeps 工具 output out",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "owner": "PurpleDoubleD",
+    "owner_type": "User",
+    "name": "locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 9576,
+    "forks": 1227,
+    "watchers": 76,
+    "open_issues": 51,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agent",
+     "ai-chat",
+     "ai-studio",
+     "all-in-one",
+     "coding-agent",
+     "desktop-app",
+     "flux",
+     "image-generation",
+     "linux",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "open-source",
+     "privacy",
+     "self-hosted",
+     "stable-diffusion",
+     "uncensored",
+     "uncensored-ai",
+     "video-generation",
+     "windows"
+    ],
+    "created_at": "2026-03-24T21:52:47Z",
+    "pushed_at": "2026-12-15T23:17:18Z",
+    "updated_at": "2026-12-16T17:32:25Z",
+    "size_kb": 79550,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://locallyuncensored.com",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "default_branch": "master",
+    "gained": 3996,
+    "since": "weekly",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 570.8571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 4,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-10",
+    "seen_last": "2026-12-10",
+    "analy": {
+     "zh": "一站式本地 AI studio 给你的桌面: chat, 图片与视频生成与 coding 智能体在 one 免费, 开源应用. Windows 与 Linux. 无 Docker, 无 terminal, 无云端 required",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：一站式本地 AI studio 给你的桌面: chat, 图片与视频生成与 coding 智能体在 one 免费, 开源应用. Windows 与 Linux. 无 Docker, 无 terminal, 无云端 required",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "owner": "shanraisshan",
+    "owner_type": "User",
+    "name": "claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 70987,
+    "forks": 7007,
+    "watchers": 504,
+    "open_issues": 59,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agentic-ai",
+     "agentic-coding",
+     "agentic-engineering",
+     "agentic-workflow",
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "best-practices",
+     "boris",
+     "claude",
+     "claude-ai",
+     "claude-code",
+     "claude-code-agents",
+     "claude-code-best-practices",
+     "claude-code-commands",
+     "claude-code-skills",
+     "context-engineering",
+     "pakistan",
+     "pakistani-developer",
+     "vibe-coding"
+    ],
+    "created_at": "2025-10-31T14:15:28Z",
+    "pushed_at": "2026-12-16T06:33:30Z",
+    "updated_at": "2026-12-16T17:40:29Z",
+    "size_kb": 85405,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://linkedin.com/in/shanraisshan",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "default_branch": "main",
+    "gained": 899,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 899.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Zaneris/passenger",
+    "owner": "Zaneris",
+    "owner_type": "User",
+    "name": "passenger",
+    "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "lang": "C#",
+    "stars": 1795,
+    "forks": 132,
+    "watchers": 23,
+    "open_issues": 155,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "avalonia",
+     "csharp",
+     "debugger",
+     "dotnet",
+     "ide",
+     "mcp",
+     "profiler",
+     "roslyn"
+    ],
+    "created_at": "2026-10-11T23:52:13Z",
+    "pushed_at": "2026-12-16T16:30:52Z",
+    "updated_at": "2026-12-16T17:39:34Z",
+    "size_kb": 303645,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://passenger-ide.net",
+    "url": "https://github.com/Zaneris/passenger",
+    "default_branch": "main",
+    "gained": 521,
+    "since": "daily",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 521.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源 IDE 面向 C# 与 .NET, 构建带 Avalonia, 面向 Windows, macOS 与 Linux: Roslyn-驱动编辑器, its own debugger 带 Hot Reload, CPU 与 memory pro 文件 r, XAML 工具 ing 面向 Avalonia 与 WPF, 与 MCP 服务器面向 coding 智能体",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源 IDE 面向 C# 与 .NET, 构建带 Avalonia, 面向 Windows, macOS 与 Linux: Roslyn-驱动编辑器, its own debugger 带 Hot Reload, CPU 与 memory pro 文件 r, XAML 工具 ing 面向 Avalonia 与 WPF, 与 MCP 服务器面向 coding 智能体",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jamwithai/production-agentic-rag-course",
+    "owner": "jamwithai",
+    "owner_type": "User",
+    "name": "production-agentic-rag-course",
+    "desc": "",
+    "lang": "Python",
+    "stars": 10791,
+    "forks": 2344,
+    "watchers": 94,
+    "open_issues": 28,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-08-06T19:52:50Z",
+    "pushed_at": "2026-06-05T07:23:49Z",
+    "updated_at": "2026-12-16T17:31:18Z",
+    "size_kb": 10357,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "default_branch": "main",
+    "gained": 170,
+    "since": "daily",
+    "source": "trending",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 170.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "学习 er-专注 Journey 变成 Production RAG 系统学习到搭建现代 AI 系统从 ground up through hands-在 implementation Master 最在-demand AI 引擎 ering 技能: RAG (Retrieval-Augmented 生成)（取自 README 首段）",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：学习 er-专注 Journey 变成 Production RAG 系统学习到搭建现代 AI 系统从 ground up through hands-在 implementation Master 最在-demand AI 引擎 ering 技能: RAG (Retrieval-Augmented 生成)",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "gofiber/fiber",
+    "owner": "gofiber",
+    "owner_type": "Organization",
+    "name": "fiber",
+    "desc": "⚡️ Express inspired web framework written in Go",
+    "lang": "Go",
+    "stars": 40585,
+    "forks": 2292,
+    "watchers": 296,
+    "open_issues": 23,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "express",
+     "expressjs",
+     "fast",
+     "fiber",
+     "flexible",
+     "framework",
+     "friendly",
+     "go",
+     "golang",
+     "hacktoberfest",
+     "hacktoberfest2020",
+     "nodejs",
+     "performance",
+     "rest-api",
+     "web"
+    ],
+    "created_at": "2020-01-16T03:59:20Z",
+    "pushed_at": "2026-12-16T16:48:57Z",
+    "updated_at": "2026-12-16T17:39:58Z",
+    "size_kb": 59292,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://gofiber.io",
+    "url": "https://github.com/gofiber/fiber",
+    "default_branch": "main",
+    "gained": 124,
+    "since": "daily",
+    "source": "trending",
+    "score": 48,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 124.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Express inspired web framework written in Go",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Express inspired 网页框架编写在 Go",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Express inspired 网页框架编写在 Go",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "aquasecurity/trivy",
+    "owner": "aquasecurity",
+    "owner_type": "Organization",
+    "name": "trivy",
+    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "lang": "Go",
+    "stars": 40386,
+    "forks": 1055,
+    "watchers": 229,
+    "open_issues": 377,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "containers",
+     "devsecops",
+     "docker",
+     "go",
+     "golang",
+     "hacktoberfest",
+     "iac",
+     "infrastructure-as-code",
+     "kubernetes",
+     "misconfiguration",
+     "security",
+     "security-tools",
+     "vulnerability",
+     "vulnerability-detection",
+     "vulnerability-scanners"
+    ],
+    "created_at": "2019-04-11T01:01:07Z",
+    "pushed_at": "2026-12-16T13:01:48Z",
+    "updated_at": "2026-12-16T17:33:43Z",
+    "size_kb": 950706,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://trivy.dev",
+    "url": "https://github.com/aquasecurity/trivy",
+    "default_branch": "main",
+    "gained": 77,
+    "since": "daily",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 77.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Find vulnerabilities, misconfigurations, secrets, SBOM 在容器, Kubernetes, 代码 repositories, 云端与更多",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Find vulnerabilities, misconfigurations, secrets, SBOM 在容器, Kubernetes, 代码 repositories, 云端与更多",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "owner_type": "User",
+    "name": "freefall",
+    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "lang": "Python",
+    "stars": 16378,
+    "forks": 2912,
+    "watchers": 46,
+    "open_issues": 1055,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "gemini",
+     "llm",
+     "macos",
+     "mcp",
+     "open-source",
+     "openai",
+     "swift",
+     "swiftui",
+     "voice-assistant"
+    ],
+    "created_at": "2026-12-15T00:03:35Z",
+    "pushed_at": "2026-12-16T16:58:05Z",
+    "updated_at": "2026-12-16T17:41:03Z",
+    "size_kb": 9991,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "freefall.run",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 16378.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：1 天涨到 16,378 星（日均 16,378），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "#1 开源替代品到 OpenAI Skydive. Talk, 它 clicks. 语音 + 屏幕智能体面向 macOS works 带任何模型",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：#1 开源替代品到 OpenAI Skydive. Talk, 它 clicks. 语音 + 屏幕智能体面向 macOS works 带任何模型",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "INK-Q/agy-fast",
+    "owner": "INK-Q",
+    "owner_type": "User",
+    "name": "agy-fast",
+    "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "lang": "TypeScript",
+    "stars": 5802,
+    "forks": 286,
+    "watchers": 8,
+    "open_issues": 15,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "antigravity",
+     "antigravity-cli",
+     "antigravity-ide",
+     "antigravity-plugins",
+     "coding-agent",
+     "context-optimization",
+     "developer-productivity",
+     "developer-tools",
+     "gemini",
+     "google-antigravity",
+     "latency-optimization",
+     "mcp",
+     "mcp-plugin",
+     "mcp-server",
+     "model-context-protocol",
+     "performance",
+     "plugin",
+     "token-optimization"
+    ],
+    "created_at": "2026-11-19T04:58:46Z",
+    "pushed_at": "2026-12-16T13:41:03Z",
+    "updated_at": "2026-12-16T17:20:15Z",
+    "size_kb": 4760,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/INK-Q/agy-fast",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 214.88888888888889,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "Non-invasive MCP accelerator 插件面向 Google Antigravity (命令行工具/桌面/IDE): cuts LLM 把 (-34%), token quota (-31%), 与上传 traffic (-40%) 不需要 affecting 原生界面或 diffs",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Non-invasive MCP accelerator 插件面向 Google Antigravity (命令行工具/桌面/IDE): cuts LLM 把 (-34%), token quota (-31%), 与上传 traffic (-40%) 不需要 affecting 原生界面或 diffs",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "RMvdesi/obsidian-prism",
+    "owner": "RMvdesi",
+    "owner_type": "User",
+    "name": "obsidian-prism",
+    "desc": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+    "lang": "JavaScript",
+    "stars": 5766,
+    "forks": 274,
+    "watchers": 8,
+    "open_issues": 61,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "antigravity",
+     "desktop-customization",
+     "developer-tools",
+     "gplv3",
+     "optical-ui",
+     "spring-animation",
+     "theme",
+     "ui-theme",
+     "webgl2"
+    ],
+    "created_at": "2026-11-17T02:50:21Z",
+    "pushed_at": "2026-12-15T11:09:41Z",
+    "updated_at": "2026-12-16T17:17:49Z",
+    "size_kb": 36382,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
+    "url": "https://github.com/RMvdesi/obsidian-prism",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "模板主题",
+    "velocity": 198.82758620689654,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "buyer_tag": "通用",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "Optical 界面, damped-spring choreo 图形 y, 512K shallow-water vial, pixel mascots 和 dual-mode thought suite 面向 Antigravity (GPL-3.0)",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：Optical 界面, damped-spring choreo 图形 y, 512K shallow-water vial, pixel mascots 和 dual-mode thought suite 面向 Antigravity (GPL-3.0)",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 349337,
+    "reason": "1 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 349337,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 273465
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 214528,
+    "reason": "5 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "stars": 214528,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 188362
+   },
+   {
+    "full_name": "heygen-com/hyperframes",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 108217
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 95172,
+    "reason": "6 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 95172,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 73974
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25250,
+    "reason": "2 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25250,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "KKKKhazix/khazix-skills",
+    "stars": 23948,
+    "reason": "5 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "KKKKhazix/khazix-skills",
+    "stars": 23948,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 21032,
+    "reason": "1 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 21032,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 18510,
+    "reason": "4 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 18510,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 17518,
+    "reason": "6 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 17518,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 14660,
+    "reason": "2 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 14660,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 12941,
+    "reason": "2 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "RinDig/icm-architect",
+    "stars": 12941,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "microsoft/FreeHand",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12533
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9810
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 8701,
+    "reason": "综合 49 分（C 级），名额满了"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 8701,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8008
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7646,
+    "reason": "3 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7646,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6608,
+    "reason": "9 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6608,
+    "reason": "综合 44 分（C 级），名额有限，这一期没进",
+    "score": 44
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4899,
+    "reason": "4 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ArnasDon/wacrm",
+    "stars": 4899,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "MiniMax-AI/minimax-code",
+    "stars": 3666,
+    "reason": "6 天前（2026-12-11）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "MiniMax-AI/minimax-code",
+    "stars": 3666,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "stars": 2446,
+    "reason": "1 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "stars": 2446,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "forcedotcom/sf-skills",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 1706
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-17",
+ "archived_at": "2026-12-17T01:41:11"
+}
