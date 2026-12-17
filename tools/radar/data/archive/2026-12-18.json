@@ -1,0 +1,1052 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 63,
+ "pools": {
+  "daily": 63,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "owner": "twobirdsfly",
+    "owner_type": "User",
+    "name": "Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 19153,
+    "forks": 1964,
+    "watchers": 44,
+    "open_issues": 33,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-10-11T04:00:54Z",
+    "pushed_at": "2026-12-17T11:48:34Z",
+    "updated_at": "2026-12-17T16:06:09Z",
+    "size_kb": 31678,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "default_branch": "main",
+    "gained": 12710,
+    "since": "weekly",
+    "source": "trending",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1815.7142857142858,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-13",
+    "seen_last": "2026-12-13",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "owner": "DietrichGebert",
+    "owner_type": "User",
+    "name": "ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": 215208,
+    "forks": 12609,
+    "watchers": 492,
+    "open_issues": 413,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude",
+     "claude-code",
+     "claude-code-plugin",
+     "cursor-rules",
+     "developer-tools",
+     "llm",
+     "prompt-engineering",
+     "yagni"
+    ],
+    "created_at": "2026-06-12T00:52:37Z",
+    "pushed_at": "2026-12-14T17:44:57Z",
+    "updated_at": "2026-12-17T16:08:38Z",
+    "size_kb": 14333,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://ponytail.dev",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "default_branch": "main",
+    "gained": 7014,
+    "since": "weekly",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1002.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-12",
+    "seen_last": "2026-12-12",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "制作你的 AI 智能体 think like laziest senior dev 在 room。最好的代码是代码你 never wrote。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：制作你的 AI 智能体 think like laziest senior dev 在 room。最好的代码是代码你 never wrote。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "owner": "koala73",
+    "owner_type": "User",
+    "name": "worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 95362,
+    "forks": 14613,
+    "watchers": 531,
+    "open_issues": 378,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agent",
+     "ai",
+     "dashboard",
+     "gemini-cli-extension",
+     "geopolitics",
+     "mcp",
+     "mcp-server",
+     "monitoring",
+     "news",
+     "opensource",
+     "osint",
+     "palantir",
+     "situation"
+    ],
+    "created_at": "2026-01-08T17:26:06Z",
+    "pushed_at": "2026-12-17T16:06:57Z",
+    "updated_at": "2026-12-17T16:06:00Z",
+    "size_kb": 441391,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.worldmonitor.app",
+    "url": "https://github.com/koala73/worldmonitor",
+    "default_branch": "main",
+    "gained": 3507,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 501.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-11",
+    "seen_last": "2026-12-11",
+    "analy": {
+     "zh": "开源实时 global intelligence 看板, REST 接口, 与 MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets, 与 country risk",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源实时 global intelligence 看板, REST 接口, 与 MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets, 与 country risk",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 18790,
+    "forks": 3205,
+    "watchers": 97,
+    "open_issues": 96,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2026-12-17T16:05:22Z",
+    "updated_at": "2026-12-17T16:08:54Z",
+    "size_kb": 340485,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 1432,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 1432.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-11",
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "MiniMax-AI/minimax-code",
+    "owner": "MiniMax-AI",
+    "owner_type": "Organization",
+    "name": "minimax-code",
+    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "lang": "TypeScript",
+    "stars": 3743,
+    "forks": 441,
+    "watchers": 19,
+    "open_issues": 251,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "coding-agents",
+     "harness",
+     "minimax"
+    ],
+    "created_at": "2026-06-01T12:39:40Z",
+    "pushed_at": "2026-12-12T13:53:22Z",
+    "updated_at": "2026-12-17T15:48:53Z",
+    "size_kb": 40477,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://code.minimax.cn/about",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "default_branch": "main",
+    "gained": 1071,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 153.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-11",
+    "seen_last": "2026-12-11",
+    "analy": {
+     "zh": "MiniMax 代码: Delivering Intelligence Under Cost 与 Attention Constraints",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：MiniMax 代码: Delivering Intelligence Under Cost 与 Attention Constraints",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "owner_type": "User",
+    "name": "opensky",
+    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "lang": "JavaScript",
+    "stars": 4424,
+    "forks": 626,
+    "watchers": 17,
+    "open_issues": 140,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "chatgpt",
+     "codex",
+     "computer-use",
+     "desktop-agent",
+     "desktop-automation",
+     "electron",
+     "gemini-live",
+     "hyprland",
+     "linux",
+     "macos",
+     "ollama",
+     "omarchy",
+     "openai-skydive",
+     "openrouter",
+     "skydive",
+     "skydive-alternative",
+     "voice-assistant",
+     "voice-control",
+     "windows"
+    ],
+    "created_at": "2026-12-14T22:23:08Z",
+    "pushed_at": "2026-12-17T16:07:38Z",
+    "updated_at": "2026-12-17T16:06:15Z",
+    "size_kb": 95623,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://saadkamal.github.io/opensky/",
+    "url": "https://github.com/saadkamal/opensky",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 2212.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：2 天涨到 4,424 星（日均 2,212），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Nwflower/Reims-Go",
+    "owner": "Nwflower",
+    "owner_type": "User",
+    "name": "Reims-Go",
+    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "lang": "Go",
+    "stars": 4608,
+    "forks": 385,
+    "watchers": 9,
+    "open_issues": 86,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "golang",
+     "gpu-acceleration",
+     "macos",
+     "qemu",
+     "reims-vgpu",
+     "virtual-machine",
+     "vulkan",
+     "wails",
+     "whpx",
+     "windows"
+    ],
+    "created_at": "2026-11-28T10:38:22Z",
+    "pushed_at": "2026-12-16T22:55:33Z",
+    "updated_at": "2026-12-17T16:06:57Z",
+    "size_kb": 9337,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "reims.dev",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 242.52631578947367,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "xikhar/papercraft",
+    "owner": "xikhar",
+    "owner_type": "User",
+    "name": "papercraft",
+    "desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "lang": "JavaScript",
+    "stars": 4806,
+    "forks": 472,
+    "watchers": 12,
+    "open_issues": 3,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-21T00:29:56Z",
+    "pushed_at": "2026-12-15T19:50:40Z",
+    "updated_at": "2026-12-17T15:46:35Z",
+    "size_kb": 15592,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/xikhar/papercraft",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 74,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 184.84615384615384,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "智能体技能到搭建游戏, interactive scenes, 网页与动画在 handcrafted pop-up papercraft 样式",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能到搭建游戏, interactive scenes, 网页与动画在 handcrafted pop-up papercraft 样式",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Reukix/Reloc",
+    "owner": "Reukix",
+    "owner_type": "User",
+    "name": "Reloc",
+    "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "lang": "Swift",
+    "stars": 5568,
+    "forks": 1658,
+    "watchers": 11,
+    "open_issues": 2,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-25T17:29:48Z",
+    "pushed_at": "2026-11-30T07:42:12Z",
+    "updated_at": "2026-12-17T15:48:24Z",
+    "size_kb": 3118,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Reukix/Reloc",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 265.14285714285717,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-07",
+    "analy": {
+     "zh": "iOS accessory-level 位置 simulator(iAP2 / MFi-v3 / NMEA)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：iOS accessory-level 位置 simulator(iAP2 / MFi-v3 / NMEA)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "owner": "LewisOrton",
+    "owner_type": "User",
+    "name": "tailremote",
+    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "lang": "C",
+    "stars": 9791,
+    "forks": 827,
+    "watchers": 14,
+    "open_issues": 55,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "hevc",
+     "hyprland",
+     "linux",
+     "low-latency",
+     "macos",
+     "omarchy",
+     "remote-desktop",
+     "screen-sharing",
+     "self-hosted",
+     "tailscale",
+     "virtual-display",
+     "webrtc",
+     "windows"
+    ],
+    "created_at": "2026-12-02T11:33:28Z",
+    "pushed_at": "2026-12-17T04:12:20Z",
+    "updated_at": "2026-12-17T16:08:07Z",
+    "size_kb": 2191,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://tailremote.com",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 652.7333333333333,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "团队里没人会配环境的项目负责人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 350503,
+    "reason": "2 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 350503,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 339579,
+    "reason": "2 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 339579,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 273820
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 74428
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 72150,
+    "reason": "1 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 72150,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 65094
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 42038,
+    "reason": "1 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 42038,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "gofiber/fiber",
+    "stars": 40884,
+    "reason": "1 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "gofiber/fiber",
+    "stars": 40884,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "aquasecurity/trivy",
+    "stars": 40717,
+    "reason": "1 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "aquasecurity/trivy",
+    "stars": 40717,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 30998,
+    "reason": "3 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 30998,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25527,
+    "reason": "3 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25527,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "KKKKhazix/khazix-skills",
+    "stars": 24088,
+    "reason": "6 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "KKKKhazix/khazix-skills",
+    "stars": 24088,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 21585,
+    "reason": "2 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 21585,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10930
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8187
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7924,
+    "reason": "4 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 7924,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6640,
+    "reason": "10 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "AFK-surf/xnulinux",
+    "stars": 6640,
+    "reason": "综合 44 分（C 级），名额有限，这一期没进",
+    "score": 44
+   },
+   {
+    "full_name": "google-gemini/gemini-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 5779
+   },
+   {
+    "full_name": "baidu/Unlimited-SVG",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 5554
+   },
+   {
+    "full_name": "google/anneal",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 4693
+   },
+   {
+    "full_name": "RitOnchain/awesome-claude-trading",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 4693
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "stars": 2953,
+    "reason": "2 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "stars": 2953,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "Zaneris/passenger",
+    "stars": 2083,
+    "reason": "1 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Zaneris/passenger",
+    "stars": 2083,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "forcedotcom/sf-skills",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 1744
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-18",
+ "archived_at": "2026-12-18T00:09:25"
+}

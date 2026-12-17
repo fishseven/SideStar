@@ -288,14 +288,15 @@
    "first": "2026-12-05",
    "dates": [
     "2026-12-05",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
-   "times": 2,
-   "last": "2026-12-11",
+   "times": 3,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 10527,
+   "stars": 18790,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -649,14 +650,15 @@
   "Reukix/Reloc": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 4994,
+   "stars": 5568,
    "focus": ""
   },
   "XinaTian/MROffice": {
@@ -1025,27 +1027,29 @@
   "koala73/worldmonitor": {
    "first": "2026-12-11",
    "dates": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-11",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 92164,
+   "stars": 95362,
    "focus": ""
   },
   "MiniMax-AI/minimax-code": {
    "first": "2026-12-11",
    "dates": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-11",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 2918,
+   "stars": 3743,
    "focus": ""
   },
   "dmtrKovalenko/fframes": {
@@ -1064,14 +1068,15 @@
   "DietrichGebert/ponytail": {
    "first": "2026-12-12",
    "dates": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-12",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 209048,
+   "stars": 215208,
    "focus": ""
   },
   "xtool-org/xtool": {
@@ -1129,14 +1134,15 @@
   "twobirdsfly/Hentai-Park": {
    "first": "2026-12-13",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-13",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 9650,
+   "stars": 19153,
    "focus": ""
   },
   "BaaRai/ARTEX": {
@@ -1398,7 +1404,59 @@
    ],
    "stars": 16378,
    "focus": ""
+  },
+  "saadkamal/opensky": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4424,
+   "focus": ""
+  },
+  "Nwflower/Reims-Go": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4608,
+   "focus": ""
+  },
+  "xikhar/papercraft": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4806,
+   "focus": ""
+  },
+  "LewisOrton/tailremote": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9791,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-17T01:41:11"
+ "updated_at": "2026-12-18T00:09:25"
 }
