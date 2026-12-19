@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-19",
+ "scanned": 66,
+ "mode": "FULL",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "twobirdsfly/Hentai-Park",
+   "name": "Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "title": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "license": "AGPL-3.0",
+   "stars": 19885,
+   "forks": 2021,
+   "gained": 12361,
+   "re_pushed": 1,
+   "score": 69,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 3,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "批量出素材/封面/字幕，一个晚上干完一周的量",
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+   "buyer": "做短视频的剪辑号",
+   "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+   "try": {
+    "minutes": 120,
+    "effort": "两小时内",
+    "level": 2,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/twobirdsfly/Hentai-Park"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "做短视频的剪辑号，卡在「没有中文界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包部署到客户自己的服务器/域名，收一次部署费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成在线服务，按月收使用费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "Ray-lea/Argus",
+   "name": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "title": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "license": "AGPL-3.0",
+   "stars": 26124,
+   "forks": 887,
+   "gained": 11510,
+   "re_pushed": 0,
+   "score": 48,
+   "grade": "C",
+   "form": "模板主题",
+   "hours": 9,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "换成自己的内容直接发布，不用等设计",
+    "按行业改造成多套，一套一个价",
+    "当引流钩子：免费给一套，私信换全套"
+   ],
+   "how": [
+    "下载模板",
+    "把文字和图片换成自己的",
+    "按平台要求的尺寸导出"
+   ],
+   "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+   "buyer": "想快速上线一个小产品的人",
+   "why": "想快速上线一个小产品的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+   "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "下载模板",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Ray-lea/Argus"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想快速上线一个小产品的人，卡在「只是通用模板」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "换 logo 配色文案，出一套同名 zip 直接卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成「开箱即用版」发网盘，附中文说明"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "zed-industries/gpui",
+   "name": "gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "title": "GPU-accelerated, 开源界面框架面向 Rust combines im 媒体 te 与 retained modes",
+   "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：GPU-accelerated, 开源界面框架面向 Rust combines im 媒体 te 与 retained modes",
+   "lang": "Rust",
+   "license": "NOASSERTION",
+   "stars": 7766,
+   "forks": 352,
+   "gained": 2593,
+   "re_pushed": 0,
+   "score": 29,
+   "grade": "C",
+   "form": "web应用",
+   "hours": 7,
+   "risk": "许可证不明，动手前去 README 确认一遍",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "部署一个公开 demo，让人先玩再决定买不买",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/zed-industries/gpui"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有在线演示」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成在线服务，按月收使用费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "Leonxlnx/cinetic",
+   "name": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "title": "Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+   "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 4026,
+   "forks": 274,
+   "gained": 677,
+   "re_pushed": 0,
+   "score": 72,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 7,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接单时用它出初稿，客户改的是稿子不是空白页",
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+   "buyer": "接单的设计师和电商美工",
+   "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Leonxlnx/cinetic"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接单的设计师和电商美工，卡在「只有英文指令」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包成技能文件，配使用教程一起卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成付费专栏的一章，当引流钩子"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "unitycatalog/unitycatalog",
+   "name": "unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "title": "Open, Multi-modal Cata 日志面向数据和 AI",
+   "desc_en": "Open, Multi-modal Catalog for Data & AI",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Open, Multi-modal Cata 日志面向数据和 AI",
+   "lang": "Java",
+   "license": "Apache-2.0",
+   "stars": 4020,
+   "forks": 754,
+   "gained": 68,
+   "re_pushed": 0,
+   "score": 68,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 4,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/unitycatalog/unitycatalog"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "fastrepl/anarlog",
+   "name": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "title": "面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+   "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+   "lang": "Rust",
+   "license": "MIT",
+   "stars": 10571,
+   "forks": 884,
+   "gained": 24,
+   "re_pushed": 0,
+   "score": 54,
+   "grade": "B",
+   "form": "web应用",
+   "hours": 12,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「做 10 个行业预设（餐饮/教培/门店），一键套用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：连部署带教一次，做成「一天陪跑」按次收。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/fastrepl/anarlog"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有行业预设」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "换成客户自己的数据跑一遍，按场景收定制费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "php/php-src",
+   "name": "php-src",
+   "url": "https://github.com/php/php-src",
+   "title": "PHP Interpreter",
+   "desc_en": "The PHP Interpreter",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：PHP Interpreter",
+   "lang": "C",
+   "license": "BSD-3-Clause",
+   "stars": 41984,
+   "forks": 8563,
+   "gained": 24,
+   "re_pushed": 0,
+   "score": 40,
+   "grade": "C",
+   "form": "引擎库",
+   "hours": 12,
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/php/php-src"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "要用这套能力但搞不定环境的人，卡在「只有代码没有界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "vllm-project/vllm-ascend",
+   "name": "vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "title": "Community maintained hardware 插件面向 vLLM 在 Huawei Ascend",
+   "desc_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Community maintained hardware 插件面向 vLLM 在 Huawei Ascend",
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "stars": 3511,
+   "forks": 3081,
+   "gained": 22,
+   "re_pushed": 0,
+   "score": 56,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 6,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/vllm-project/vllm-ascend"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「没有现成案例」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "nvdriver/nvdriver",
+   "name": "nvdriver",
+   "url": "https://github.com/nvdriver/nvdriver",
+   "title": "干净-room Rust Linux kernel driver 面向 NVIDIA GPUs (Maxwell through Blackwell) 带 stock 580/620 CUDA, NVML, Vulkan, 与 DRM/KMS compatibility",
+   "desc_en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：干净-room Rust Linux kernel driver 面向 NVIDIA GPUs (Maxwell through Blackwell) 带 stock 580/620 CUDA, NVML, Vulkan, 与 DRM/KMS compatibility",
+   "lang": "Rust",
+   "license": "MIT",
+   "stars": 9471,
+   "forks": 1190,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 59,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 10,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/nvdriver/nvdriver"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「环境装不上」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "封装成 API 出租，按调用量收费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "AFK-surf/xnulinux",
+   "name": "xnulinux",
+   "url": "https://github.com/AFK-surf/xnulinux",
+   "title": "XNU as loadable kernel 模块 inside Linux (macOS 个人 ity 面向 arm64 Linux)",
+   "desc_en": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：XNU as loadable kernel 模块 inside Linux (macOS 个人 ity 面向 arm64 Linux)",
+   "lang": "C",
+   "license": "NOASSERTION",
+   "stars": 6683,
+   "forks": 406,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 44,
+   "grade": "C",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "许可证不明，动手前去 README 确认一遍",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "做一组前后对比图，让人一眼看出值不值",
+   "buyer": "团队里没人会配环境的项目负责人",
+   "why": "团队里没人会配环境的项目负责人不是不会做，是懒得为这一步花两三天试错。你把「做一组前后对比图，让人一眼看出值不值」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/AFK-surf/xnulinux"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "团队里没人会配环境的项目负责人，卡在「没有效果对比」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "mattpocock/skills",
+   "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "obra/superpowers",
+   "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "stablyai/orca",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "koala73/worldmonitor",
+   "reason": "1 天前（2026-12-18）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "shiyu-coder/Kronos",
+   "reason": "5 天前（2026-12-14）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "aquasecurity/trivy",
+   "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "wrong-nebula/sculta",
+   "reason": "4 天前（2026-12-15）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "walidboulanouar/freefall",
+   "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "langbot-app/LangBot",
+   "reason": "4 天前（2026-12-15）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "reason": "1 天前（2026-12-18）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "openai/plugins",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "4lwayz/portwatch-vi",
+   "reason": "项目已归档",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "reason": "5 天前（2026-12-14）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "baidu/Unlimited-SVG",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "NVIDIA/physicsnemo",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "reason": "6 天前（2026-12-13）推过，冷却 7 天内不重推",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 27279,
+  "strong": 0,
+  "avg_score": 53.9,
+  "quick": 0,
+  "nocode": 3,
+  "noinstall": 1
+ },
+ "built_at": "2026-12-19T09:01:04",
+ "asof": "09:01"
+}

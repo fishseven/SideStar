@@ -397,14 +397,15 @@
    "first": "2026-12-05",
    "dates": [
     "2026-12-05",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-19"
    ],
-   "times": 2,
-   "last": "2026-12-12",
+   "times": 3,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 8005,
+   "stars": 9471,
    "focus": ""
   },
   "krisgfx9/Wireless-Device-Battery-Monitor": {
@@ -763,14 +764,15 @@
   "AFK-surf/xnulinux": {
    "first": "2026-12-08",
    "dates": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-19"
    ],
-   "times": 1,
-   "last": "2026-12-08",
+   "times": 2,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 5916,
+   "stars": 6683,
    "focus": ""
   },
   "wrong-nebula/sculta": {
@@ -1001,14 +1003,15 @@
   "zed-industries/gpui": {
    "first": "2026-12-11",
    "dates": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-19"
    ],
-   "times": 1,
-   "last": "2026-12-11",
+   "times": 2,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 4380,
+   "stars": 7766,
    "focus": ""
   },
   "laravel/rust-framework": {
@@ -1135,14 +1138,15 @@
    "first": "2026-12-13",
    "dates": [
     "2026-12-13",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "times": 2,
-   "last": "2026-12-18",
+   "times": 3,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 19153,
+   "stars": 19885,
    "focus": ""
   },
   "BaaRai/ARTEX": {
@@ -1456,7 +1460,85 @@
    ],
    "stars": 9791,
    "focus": ""
+  },
+  "Ray-lea/Argus": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 26124,
+   "focus": ""
+  },
+  "Leonxlnx/cinetic": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4026,
+   "focus": ""
+  },
+  "unitycatalog/unitycatalog": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4020,
+   "focus": ""
+  },
+  "fastrepl/anarlog": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10571,
+   "focus": ""
+  },
+  "php/php-src": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 41984,
+   "focus": ""
+  },
+  "vllm-project/vllm-ascend": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3511,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-18T00:09:25"
+ "updated_at": "2026-12-19T09:01:04"
 }

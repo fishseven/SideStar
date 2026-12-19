@@ -314,7 +314,28 @@
     "Reukix/Reloc",
     "LewisOrton/tailremote"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "twobirdsfly/Hentai-Park",
+    "Ray-lea/Argus",
+    "zed-industries/gpui",
+    "Leonxlnx/cinetic",
+    "unitycatalog/unitycatalog",
+    "fastrepl/anarlog",
+    "php/php-src",
+    "vllm-project/vllm-ascend",
+    "nvdriver/nvdriver",
+    "AFK-surf/xnulinux"
+   ]
   }
  ],
- "updated_at": "2026-12-18T00:09:25"
+ "updated_at": "2026-12-19T09:01:04"
 }
