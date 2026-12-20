@@ -335,7 +335,28 @@
     "nvdriver/nvdriver",
     "AFK-surf/xnulinux"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "twobirdsfly/Hentai-Park",
+    "BitterSecurity/Decepticon",
+    "0x4m4/hexstrike-ai",
+    "seemoo-lab/openhaystack",
+    "sickn33/agentic-awesome-skills",
+    "antirez/ds4",
+    "nexu-io/opengame",
+    "EL4CTEO/fast-anything",
+    "alesha-pro/llm.asm"
+   ]
   }
  ],
- "updated_at": "2026-12-19T09:01:04"
+ "updated_at": "2026-12-20T08:29:40"
 }
