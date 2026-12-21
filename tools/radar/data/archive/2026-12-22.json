@@ -1,0 +1,1087 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "horizon-rust/horizon",
+    "owner": "horizon-rust",
+    "owner_type": "Organization",
+    "name": "horizon",
+    "desc": "Minecraft 26.3 rewritten in Rust.",
+    "lang": "Rust",
+    "stars": 15525,
+    "forks": 2613,
+    "watchers": 68,
+    "open_issues": 762,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "game-engine",
+     "gamedev",
+     "linux",
+     "minecraft",
+     "minecraft-java",
+     "reimplementation",
+     "rust",
+     "voxel",
+     "vulkan",
+     "wgpu"
+    ],
+    "created_at": "2026-10-03T17:08:48Z",
+    "pushed_at": "2026-12-21T15:49:34Z",
+    "updated_at": "2026-12-21T16:21:31Z",
+    "size_kb": 816929,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://playhorizon.dev",
+    "url": "https://github.com/horizon-rust/horizon",
+    "default_branch": "main",
+    "gained": 3324,
+    "since": "weekly",
+    "source": "trending",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 474.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Minecraft 26.3 rewritten in Rust.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-15",
+    "seen_last": "2026-12-15",
+    "analy": {
+     "zh": "Minecraft 26.3 re 编写在 Rust",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Minecraft 26.3 re 编写在 Rust",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "affaan-m/ECC",
+    "owner": "affaan-m",
+    "owner_type": "User",
+    "name": "ECC",
+    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "lang": "JavaScript",
+    "stars": 326124,
+    "forks": 47657,
+    "watchers": 1582,
+    "open_issues": 196,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agents",
+     "anthropic",
+     "claude",
+     "claude-code",
+     "developer-tools",
+     "llm",
+     "mcp",
+     "productivity"
+    ],
+    "created_at": "2026-01-18T00:51:51Z",
+    "pushed_at": "2026-12-21T16:11:55Z",
+    "updated_at": "2026-12-21T16:26:57Z",
+    "size_kb": 68811,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://ecc.tools",
+    "url": "https://github.com/affaan-m/ECC",
+    "default_branch": "main",
+    "gained": 630,
+    "since": "daily",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 630.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "智能体 harness 性能 optimization 系统。技能, instincts, memory, 安全, 与 re 搜索-先 development 面向 Claude 代码, 代码 x, Open 代码, Cursor 与 beyond。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体 harness 性能 optimization 系统。技能, instincts, memory, 安全, 与 re 搜索-先 development 面向 Claude 代码, 代码 x, Open 代码, Cursor 与 beyond。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "owner": "deepseek-ai",
+    "owner_type": "Organization",
+    "name": "3FS",
+    "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "lang": "C++",
+    "stars": 11448,
+    "forks": 1258,
+    "watchers": 99,
+    "open_issues": 225,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-infra",
+     "distributed-file-system",
+     "erasure-coding",
+     "kvcache",
+     "rdma"
+    ],
+    "created_at": "2025-02-27T13:36:53Z",
+    "pushed_at": "2026-12-21T10:01:44Z",
+    "updated_at": "2026-12-21T16:26:27Z",
+    "size_kb": 16471,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "default_branch": "vnext",
+    "gained": 482,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 482.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "AI 训练与推理 workloads的high-性能 distributed 文件系统为…设计到 address challenges",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：AI 训练与推理 workloads的high-性能 distributed 文件系统为…设计到 address challenges",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "MengTo/Skills",
+    "owner": "MengTo",
+    "owner_type": "User",
+    "name": "Skills",
+    "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "lang": "HTML",
+    "stars": 12095,
+    "forks": 1339,
+    "watchers": 53,
+    "open_issues": 22,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-03T10:10:55Z",
+    "pushed_at": "2026-12-21T09:29:42Z",
+    "updated_at": "2026-12-21T16:25:59Z",
+    "size_kb": 142246,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://designcode.io",
+    "url": "https://github.com/MengTo/Skills",
+    "default_branch": "main",
+    "gained": 462,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 462.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "智能体技能面向设计 ers 与搭建 ers 用代码 x, Claude, Cursor, 与 other AI coding 智能体。At 设计代码, I 教 courses 在用 AI 工具到搭建应用与游戏。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能面向设计 ers 与搭建 ers 用代码 x, Claude, Cursor, 与 other AI coding 智能体。At 设计代码, I 教 courses 在用 AI 工具到搭建应用与游戏。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "HuskerMinion/techo5",
+    "owner": "HuskerMinion",
+    "owner_type": "User",
+    "name": "techo5",
+    "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "lang": "Go",
+    "stars": 1607,
+    "forks": 220,
+    "watchers": 12,
+    "open_issues": 40,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "alexa-alternative",
+     "alpine-linux",
+     "checkers",
+     "cronos",
+     "echo-show",
+     "echo-show-5",
+     "esphome",
+     "firmware",
+     "home-assistant",
+     "linux",
+     "local-first",
+     "microwakeword",
+     "mt8163",
+     "ota-updates",
+     "privacy",
+     "voice-assistant",
+     "wake-word"
+    ],
+    "created_at": "2026-09-14T23:30:01Z",
+    "pushed_at": "2026-12-21T15:50:52Z",
+    "updated_at": "2026-12-21T16:26:27Z",
+    "size_kb": 100856,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/HuskerMinion/techo5",
+    "default_branch": "main",
+    "gained": 158,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 158.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 4,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Android, 无 Alexa的Open firmware 面向 Echo Show 5, 1st 与 2nd gen: Alpine Linux instead。本地 Home 助手语音 satellite 带 its own touch 屏幕, 在-设备 wake word, SSH 与 /B over--air updates。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Android, 无 Alexa的Open firmware 面向 Echo Show 5, 1st 与 2nd gen: Alpine Linux instead。本地 Home 助手语音 satellite 带 its own touch 屏幕, 在-设备 wake word, SSH 与 /B over--air updates。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ZhuLinsen/daily_stock_analysis",
+    "owner": "ZhuLinsen",
+    "owner_type": "User",
+    "name": "daily_stock_analysis",
+    "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "lang": "Python",
+    "stars": 77985,
+    "forks": 60291,
+    "watchers": 290,
+    "open_issues": 58,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "a-stock",
+     "ai-agent",
+     "aigc",
+     "desktop-app",
+     "electron",
+     "equity-research",
+     "hk-stock",
+     "llm",
+     "mcp",
+     "quant",
+     "quantitative-finance",
+     "quantitative-trading",
+     "stock-analysis",
+     "taiwan-stock",
+     "us-stock"
+    ],
+    "created_at": "2026-01-10T06:43:20Z",
+    "pushed_at": "2026-12-21T14:33:34Z",
+    "updated_at": "2026-12-21T16:26:49Z",
+    "size_kb": 136538,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://dsa.zhulinsen.tech",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "default_branch": "main",
+    "gained": 110,
+    "since": "daily",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 110.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "scenario-labs/skills",
+    "owner": "scenario-labs",
+    "owner_type": "Organization",
+    "name": "skills",
+    "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "lang": "Python",
+    "stars": 5491,
+    "forks": 539,
+    "watchers": 19,
+    "open_issues": 59,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "3d-models",
+     "agent-skills",
+     "ai-agents",
+     "ai-art",
+     "blender",
+     "claude-code",
+     "claude-skills",
+     "codex",
+     "game-assets",
+     "game-development",
+     "generative-ai",
+     "image-generation",
+     "maya",
+     "mcp",
+     "model-context-protocol",
+     "skills-sh",
+     "unity",
+     "unreal-engine",
+     "video-generation",
+     "zbrush"
+    ],
+    "created_at": "2026-08-12T10:08:49Z",
+    "pushed_at": "2026-12-20T18:02:05Z",
+    "updated_at": "2026-12-21T16:25:44Z",
+    "size_kb": 52507,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://www.skills.sh/scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills",
+    "default_branch": "main",
+    "gained": 102,
+    "since": "daily",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 102.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Get production-ready 图片, 视频, 音频, 与 3D 从任何 AI 智能体: 技能 pick right 模型, price before spending, 与 keep characters 与 brands consistent through Scenario MCP, plus expert teams drive Blender, Maya, ZBrush, Unreal, 与 Unity",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Get production-ready 图片, 视频, 音频, 与 3D 从任何 AI 智能体: 技能 pick right 模型, price before spending, 与 keep characters 与 brands consistent through Scenario MCP, plus expert teams drive Blender, Maya, ZBrush, Unreal, 与 Unity",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "owner_type": "Organization",
+    "name": "ACE-Music-V1-Flash",
+    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "lang": "Python",
+    "stars": 7055,
+    "forks": 345,
+    "watchers": 13,
+    "open_issues": 68,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "llama-cpp",
+     "local-ai",
+     "looped-transformer",
+     "mlx",
+     "music-generation",
+     "song-generation",
+     "text-to-audio",
+     "text-to-music",
+     "vllm"
+    ],
+    "created_at": "2026-12-11T04:21:45Z",
+    "pushed_at": "2026-12-21T13:18:21Z",
+    "updated_at": "2026-12-21T16:23:32Z",
+    "size_kb": 23672,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://acemusic.ai",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 705.5,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：10 天涨到 7,055 星（日均 705），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "ACE 音乐 V1 Flash: 文本到 whole songs 在你的 own computer, streamed 快速 er than they 播放。looped 2B 大模型, DiT 与音频 de 代码 r 面向 MLX, PyTorch/vLLM 与 C++。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ACE 音乐 V1 Flash: 文本到 whole songs 在你的 own computer, streamed 快速 er than they 播放。looped 2B 大模型, DiT 与音频 de 代码 r 面向 MLX, PyTorch/vLLM 与 C++。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "owner_type": "User",
+    "name": "NoModem",
+    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "lang": "C",
+    "stars": 9039,
+    "forks": 1122,
+    "watchers": 58,
+    "open_issues": 13,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-17T08:51:46Z",
+    "pushed_at": "2026-12-21T12:55:09Z",
+    "updated_at": "2026-12-21T16:26:06Z",
+    "size_kb": 881,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 47,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 2259.75,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：4 天涨到 9,039 星（日均 2,259），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "LTE 在 $5 ESP32-S3: 无 modem chip, 无 SIM card. Wi-Fi radio becomes software-defined LTE phone 带 SoftSIM, real IP, UDP 与 TCP sockets. Includes receive-only cell scanner",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LTE 在 $5 ESP32-S3: 无 modem chip, 无 SIM card. Wi-Fi radio becomes software-defined LTE phone 带 SoftSIM, real IP, UDP 与 TCP sockets. Includes receive-only cell scanner",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "owner": "tiann",
+    "owner_type": "User",
+    "name": "iDroid",
+    "desc": "Open an app. You're in iOS.",
+    "lang": "C++",
+    "stars": 18142,
+    "forks": 2068,
+    "watchers": 132,
+    "open_issues": 463,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "android",
+     "ios",
+     "ios-on-android"
+    ],
+    "created_at": "2026-12-09T12:52:57Z",
+    "pushed_at": "2026-12-21T15:26:30Z",
+    "updated_at": "2026-12-21T16:25:49Z",
+    "size_kb": 16850,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://idroid.run/",
+    "url": "https://github.com/tiann/iDroid",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 42,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 1511.8333333333333,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：12 天涨到 18,142 星（日均 1,511），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open an app. You're in iOS.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-14",
+    "seen_last": "2026-12-14",
+    "analy": {
+     "zh": "Open 应用。你're 在 iOS。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Open 应用。你're 在 iOS。",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 354449,
+    "reason": "6 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 354449,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 275120
+   },
+   {
+    "full_name": "debpalash/VoiceStudio",
+    "stars": 132708,
+    "reason": "1 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "debpalash/VoiceStudio",
+    "stars": 132708,
+    "reason": "综合 38 分（C 级），名额有限，这一期没进",
+    "score": 38
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 74702,
+    "reason": "5 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 74702,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 53375,
+    "reason": "2 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 53375,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 41463
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 38013,
+    "reason": "5 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 38013,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 35005,
+    "reason": "7 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 35005,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 30639,
+    "reason": "2 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 30639,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 28604
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 23705,
+    "reason": "6 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 23705,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "1jehuang/jcode",
+    "stars": 23348,
+    "reason": "1 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "1jehuang/jcode",
+    "stars": 23348,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 23321,
+    "reason": "2 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 23321,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 21595,
+    "reason": "2 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 21595,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "skuza-oss/vodka",
+    "stars": 16930,
+    "reason": "8 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "skuza-oss/vodka",
+    "stars": 16930,
+    "reason": "综合 41 分（C 级），名额有限，这一期没进",
+    "score": 41
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12577
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 12302,
+    "reason": "3 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 12302,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 11525
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8823
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 8322,
+    "reason": "3 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 8322,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "google-gemini/gemini-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7569
+   },
+   {
+    "full_name": "google/GNM",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 6066
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "stars": 3753,
+    "reason": "1 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "stars": 3753,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "HiveForensics-AI/knolo-core",
+    "stars": 1105,
+    "reason": "1 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HiveForensics-AI/knolo-core",
+    "stars": 1105,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-22",
+ "archived_at": "2026-12-22T00:27:16"
+}
