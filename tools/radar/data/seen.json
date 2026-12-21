@@ -628,14 +628,15 @@
    "first": "2026-12-07",
    "dates": [
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ],
-   "times": 2,
-   "last": "2026-12-14",
+   "times": 3,
+   "last": "2026-12-21",
    "tabs": [
     "daily"
    ],
-   "stars": 7304,
+   "stars": 8094,
    "focus": ""
   },
   "RMvdesi/obsidian-prism": {
@@ -1196,14 +1197,15 @@
   "abhinavxd/libredesk": {
    "first": "2026-12-14",
    "dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ],
-   "times": 1,
-   "last": "2026-12-14",
+   "times": 2,
+   "last": "2026-12-21",
    "tabs": [
     "daily"
    ],
-   "stars": 4036,
+   "stars": 5600,
    "focus": ""
   },
   "AlexsJones/llmfit": {
@@ -1222,14 +1224,15 @@
   "shiyu-coder/Kronos": {
    "first": "2026-12-14",
    "dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ],
-   "times": 1,
-   "last": "2026-12-14",
+   "times": 2,
+   "last": "2026-12-21",
    "tabs": [
     "daily"
    ],
-   "stars": 48995,
+   "stars": 50394,
    "focus": ""
   },
   "antoniaci/blackbird": {
@@ -1596,7 +1599,98 @@
    ],
    "stars": 24856,
    "focus": ""
+  },
+  "debpalash/VoiceStudio": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 131515,
+   "focus": ""
+  },
+  "openhackai/OpenHack": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2955,
+   "focus": ""
+  },
+  "HiveForensics-AI/knolo-core": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 817,
+   "focus": ""
+  },
+  "SnailSploit/Claude-Red": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12962,
+   "focus": ""
+  },
+  "1jehuang/jcode": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 23059,
+   "focus": ""
+  },
+  "ag-ui-protocol/ag-ui": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 23346,
+   "focus": ""
+  },
+  "the-shop/mitnc": {
+   "first": "2026-12-21",
+   "dates": [
+    "2026-12-21"
+   ],
+   "times": 1,
+   "last": "2026-12-21",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12364,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-20T08:29:40"
+ "updated_at": "2026-12-21T08:55:27"
 }

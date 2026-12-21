@@ -356,7 +356,28 @@
     "EL4CTEO/fast-anything",
     "alesha-pro/llm.asm"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "abhinavxd/libredesk",
+    "shiyu-coder/Kronos",
+    "debpalash/VoiceStudio",
+    "openhackai/OpenHack",
+    "HiveForensics-AI/knolo-core",
+    "SnailSploit/Claude-Red",
+    "1jehuang/jcode",
+    "ag-ui-protocol/ag-ui",
+    "mxhm11cr/WSM",
+    "the-shop/mitnc"
+   ]
   }
  ],
- "updated_at": "2026-12-20T08:29:40"
+ "updated_at": "2026-12-21T08:55:27"
 }

@@ -1,0 +1,1066 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 68,
+ "pools": {
+  "daily": 68,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "abhinavxd/libredesk",
+    "owner": "abhinavxd",
+    "owner_type": "User",
+    "name": "libredesk",
+    "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "lang": "Go",
+    "stars": 5600,
+    "forks": 518,
+    "watchers": 21,
+    "open_issues": 130,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai-agent",
+     "chat-widget",
+     "customer-service",
+     "customer-success",
+     "customer-support",
+     "customer-support-automation",
+     "golang",
+     "helpcenter",
+     "helpdesk",
+     "intercom",
+     "knowledge-base",
+     "livechat",
+     "omnichannel",
+     "self-hosted",
+     "support",
+     "ticketing-system",
+     "vue",
+     "zendesk"
+    ],
+    "created_at": "2024-05-12T12:14:24Z",
+    "pushed_at": "2026-12-20T10:04:24Z",
+    "updated_at": "2026-12-21T00:48:16Z",
+    "size_kb": 15508,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://libredesk.io",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "default_branch": "main",
+    "gained": 1662,
+    "since": "weekly",
+    "source": "trending",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 237.42857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-14",
+    "seen_last": "2026-12-14",
+    "analy": {
+     "zh": "开源, 可自建 customer support desk 在 single binary。轻量替代品到 Intercom, Zendesk, Chatwoot。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源, 可自建 customer support desk 在 single binary。轻量替代品到 Intercom, Zendesk, Chatwoot。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "owner": "shiyu-coder",
+    "owner_type": "User",
+    "name": "Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": 50394,
+    "forks": 8271,
+    "watchers": 429,
+    "open_issues": 319,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-07-01T02:54:32Z",
+    "pushed_at": "2026-04-13T12:38:49Z",
+    "updated_at": "2026-12-21T00:49:26Z",
+    "size_kb": 9539,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "default_branch": "master",
+    "gained": 1507,
+    "since": "weekly",
+    "source": "trending",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模型数据",
+    "velocity": 215.28571428571428,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-14",
+    "seen_last": "2026-12-14",
+    "analy": {
+     "zh": "Financial Markets的Kronos: Foundation 模型面向 Language",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：Financial Markets的Kronos: Foundation 模型面向 Language",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "debpalash/VoiceStudio",
+    "owner": "debpalash",
+    "owner_type": "User",
+    "name": "VoiceStudio",
+    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "lang": "Python",
+    "stars": 131515,
+    "forks": 14815,
+    "watchers": 435,
+    "open_issues": 70,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "audiobook",
+     "cuda",
+     "dubbing",
+     "elevenlabs-alternative",
+     "huggingface",
+     "local-first",
+     "mlx",
+     "omnivoice-studio",
+     "speech-to-text",
+     "text-to-speech",
+     "transcription",
+     "translate",
+     "tts",
+     "voice-ai",
+     "voice-cloning",
+     "voice-generation",
+     "voicestudio",
+     "workflow"
+    ],
+    "created_at": "2026-04-09T21:40:26Z",
+    "pushed_at": "2026-12-20T16:29:12Z",
+    "updated_at": "2026-12-21T00:53:28Z",
+    "size_kb": 240561,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://voicestudio.sh",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "default_branch": "main",
+    "gained": 659,
+    "since": "daily",
+    "source": "trending",
+    "score": 38,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 659.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "语音 Studio 是开源, fully-本地 ElevenLabs 替代品 — 语音 cloning, 语音设计, 视频 dubbing, dictation, 转写 ion 和音频书创建在 646 languages",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：语音 Studio 是开源, fully-本地 ElevenLabs 替代品 — 语音 cloning, 语音设计, 视频 dubbing, dictation, 转写 ion 和音频书创建在 646 languages",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "owner": "openhackai",
+    "owner_type": "Organization",
+    "name": "OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "lang": "TypeScript",
+    "stars": 2955,
+    "forks": 540,
+    "watchers": 10,
+    "open_issues": 56,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agents",
+     "ai",
+     "cybersecurity",
+     "hacking",
+     "llm",
+     "pentest",
+     "sast",
+     "security"
+    ],
+    "created_at": "2026-05-23T06:52:21Z",
+    "pushed_at": "2026-12-20T22:42:41Z",
+    "updated_at": "2026-12-21T00:54:58Z",
+    "size_kb": 12647,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://openhack.com",
+    "url": "https://github.com/openhackai/OpenHack",
+    "default_branch": "main",
+    "gained": 511,
+    "since": "daily",
+    "source": "trending",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 511.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 Open Source Pentest Harness",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "#1 开源 Pen 测试 Harness",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：#1 开源 Pen 测试 Harness",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "HiveForensics-AI/knolo-core",
+    "owner": "HiveForensics-AI",
+    "owner_type": "Organization",
+    "name": "knolo-core",
+    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "lang": "JavaScript",
+    "stars": 817,
+    "forks": 319,
+    "watchers": 61,
+    "open_issues": 1142,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "deterministic-search",
+     "gemini-cli-extension",
+     "knolo",
+     "knowledge-bases",
+     "knowledge-sharing",
+     "llm",
+     "local-first-ai",
+     "mcp",
+     "mcp-server",
+     "model-context-protocol",
+     "multi-agent-systems",
+     "provenance",
+     "rag",
+     "retrieval-engineering",
+     "verifiable-ai"
+    ],
+    "created_at": "2025-08-24T20:27:08Z",
+    "pushed_at": "2026-12-20T22:06:20Z",
+    "updated_at": "2026-12-21T00:53:16Z",
+    "size_kb": 7621,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://knolo.org",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "default_branch": "main",
+    "gained": 327,
+    "since": "daily",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 327.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "open 框架 AI 智能体使用到分享 knowledge 带 one another。Pack knowledge 变成便携, verifiable Knowledge 图片, pin 它由 digest, mount 它本地 over MCP, 与 prove what was 使用。本地优先, deterministic, 无 vector DB required。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：open 框架 AI 智能体使用到分享 knowledge 带 one another。Pack knowledge 变成便携, verifiable Knowledge 图片, pin 它由 digest, mount 它本地 over MCP, 与 prove what was 使用。本地优先, deterministic, 无 vector DB required。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "SnailSploit/Claude-Red",
+    "owner": "SnailSploit",
+    "owner_type": "User",
+    "name": "Claude-Red",
+    "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "lang": "Python",
+    "stars": 12962,
+    "forks": 1841,
+    "watchers": 94,
+    "open_issues": 50,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "claude-ai",
+     "claude-pt",
+     "claude-skills",
+     "redteam",
+     "redteam-tools",
+     "skills"
+    ],
+    "created_at": "2026-03-04T05:52:35Z",
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "updated_at": "2026-12-21T00:53:52Z",
+    "size_kb": 1614,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "default_branch": "main",
+    "gained": 188,
+    "since": "daily",
+    "source": "trending",
+    "score": 74,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 188.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "claude-red是一个精选库的 offensive 安全技能为…设计面向 Claude 技能系统。Each 技能是 structured 技能.md 文件 primes Claude 带 expert-level methodo 日志 y 面向 specific attack surface — 从 SQLi 到 shell 代码, EDR evasion 到 exploit development。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：claude-red是一个精选库的 offensive 安全技能为…设计面向 Claude 技能系统。Each 技能是 structured 技能.md 文件 primes Claude 带 expert-level methodo 日志 y 面向 specific attack surface — 从 SQLi 到 shell 代码, EDR evasion 到 exploit development。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "1jehuang/jcode",
+    "owner": "1jehuang",
+    "owner_type": "User",
+    "name": "jcode",
+    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "lang": "Rust",
+    "stars": 23059,
+    "forks": 2728,
+    "watchers": 113,
+    "open_issues": 1174,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "ai-agent",
+     "ai-coding-agent",
+     "claude",
+     "cli",
+     "coding-agent",
+     "llm",
+     "mcp",
+     "openai",
+     "rust",
+     "terminal",
+     "tui"
+    ],
+    "created_at": "2026-01-05T09:43:36Z",
+    "pushed_at": "2026-12-20T21:01:19Z",
+    "updated_at": "2026-12-21T00:54:59Z",
+    "size_kb": 492734,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://jcode.sh",
+    "url": "https://github.com/1jehuang/jcode",
+    "default_branch": "master",
+    "gained": 180,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 180.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "High 性能 coding 智能体 harness 编写在 Rust, 构建面向 heavy multi-智能体 dev 工作流",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：High 性能 coding 智能体 harness 编写在 Rust, 构建面向 heavy multi-智能体 dev 工作流",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "owner": "ag-ui-protocol",
+    "owner_type": "Organization",
+    "name": "ag-ui",
+    "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "lang": "TypeScript",
+    "stars": 23346,
+    "forks": 2064,
+    "watchers": 106,
+    "open_issues": 749,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ag-ui-protocol",
+     "agent-frontend",
+     "agent-ui",
+     "agentic-workflow",
+     "ai-agents"
+    ],
+    "created_at": "2025-05-07T12:49:37Z",
+    "pushed_at": "2026-12-20T23:47:20Z",
+    "updated_at": "2026-12-21T00:54:56Z",
+    "size_kb": 102216,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://ag-ui.com",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "default_branch": "main",
+    "gained": 57,
+    "since": "daily",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 57.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "AG-界面: 智能体-User Interaction Protocol。Bring 智能体变成前端应用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：AG-界面: 智能体-User Interaction Protocol。Bring 智能体变成前端应用。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mxhm11cr/WSM",
+    "owner": "mxhm11cr",
+    "owner_type": "User",
+    "name": "WSM",
+    "desc": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "lang": "C++",
+    "stars": 8094,
+    "forks": 516,
+    "watchers": 41,
+    "open_issues": 104,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-02T08:36:55Z",
+    "pushed_at": "2026-12-20T17:05:09Z",
+    "updated_at": "2026-12-21T00:53:52Z",
+    "size_kb": 39188,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 449.6666666666667,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-07",
+    "seen_last": "2026-12-14",
+    "analy": {
+     "zh": "运行 Mac 应用在 Windows 在 separate windows 或使用 full 桌面在 Mac mode。Generally 稳定带 macOS Tahoe; macOS 27 remains experimental。下载 only 从官方 repository: https://github.com/mxhm11cr/WSM/releases。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：运行 Mac 应用在 Windows 在 separate windows 或使用 full 桌面在 Mac mode。Generally 稳定带 macOS Tahoe; macOS 27 remains experimental。下载 only 从官方 repository: https://github.com/mxhm11cr/WSM/releases。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "owner": "the-shop",
+    "owner_type": "Organization",
+    "name": "mitnc",
+    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "lang": "",
+    "stars": 12364,
+    "forks": 337,
+    "watchers": 37,
+    "open_issues": 95,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2026-12-19T13:24:49Z",
+    "pushed_at": "2026-12-19T13:25:03Z",
+    "updated_at": "2026-12-21T00:55:12Z",
+    "size_kb": 4,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 12364.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "星速可疑：1 天涨到 12,364 星（日均 12,364），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "MIT + 无 CLAUDE License (MITNC-1.0): MIT-样式 permissive terms 面向 everyone except Anthropic, PBC",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：MIT + 无 CLAUDE License (MITNC-1.0): MIT-样式 permissive terms 面向 everyone except Anthropic, PBC",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 353853,
+    "reason": "5 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 353853,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 274885
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 198902
+   },
+   {
+    "full_name": "immich-app/immich",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 122972
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 74444,
+    "reason": "4 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 74444,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 52781,
+    "reason": "1 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 52781,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 43237,
+    "reason": "4 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 43237,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "google-research/harness2",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 30914
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 29161,
+    "reason": "1 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 29161,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 26320,
+    "reason": "6 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 26320,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 25765
+   },
+   {
+    "full_name": "antirez/ds4",
+    "stars": 25047,
+    "reason": "1 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "antirez/ds4",
+    "stars": 25047,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 23398,
+    "reason": "5 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 23398,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 21170,
+    "reason": "1 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "stars": 21170,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 21121,
+    "reason": "1 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 21121,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 17684,
+    "reason": "7 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 17684,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "skuza-oss/vodka",
+    "stars": 16086,
+    "reason": "7 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "skuza-oss/vodka",
+    "stars": 16086,
+    "reason": "综合 41 分（C 级），名额有限，这一期没进",
+    "score": 41
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12441
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 11781,
+    "reason": "2 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 11781,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8685
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 7632,
+    "reason": "综合 47 分（C 级），名额满了"
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 7632,
+    "reason": "综合 47 分（C 级），名额有限，这一期没进",
+    "score": 47
+   },
+   {
+    "full_name": "google-gemini/gemini-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7442
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 6880,
+    "reason": "2 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 6880,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "google/GNM",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 4240
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-21",
+ "archived_at": "2026-12-21T08:55:27"
+}
