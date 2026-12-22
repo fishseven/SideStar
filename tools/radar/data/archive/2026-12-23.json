@@ -1,0 +1,1021 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 72,
+ "pools": {
+  "daily": 72,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Ray-lea/Argus",
+    "owner": "Ray-lea",
+    "owner_type": "User",
+    "name": "Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 32602,
+    "forks": 1083,
+    "watchers": 54,
+    "open_issues": 226,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "gpui",
+     "process-manager",
+     "rust",
+     "system-monitor",
+     "task-manager",
+     "windows",
+     "windows-11"
+    ],
+    "created_at": "2026-10-12T12:11:07Z",
+    "pushed_at": "2026-12-22T10:39:53Z",
+    "updated_at": "2026-12-22T17:15:02Z",
+    "size_kb": 67936,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://argustask.com",
+    "url": "https://github.com/Ray-lea/Argus",
+    "default_branch": "main",
+    "gained": 11237,
+    "since": "weekly",
+    "source": "trending",
+    "score": 48,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "模板主题",
+    "velocity": 1605.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "buyer_tag": "通用",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-20",
+    "_re_pushed": 3,
+    "analy": {
+     "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "owner": "twobirdsfly",
+    "owner_type": "User",
+    "name": "Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 24298,
+    "forks": 2368,
+    "watchers": 63,
+    "open_issues": 47,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-10-11T04:00:54Z",
+    "pushed_at": "2026-12-22T17:09:47Z",
+    "updated_at": "2026-12-22T17:17:14Z",
+    "size_kb": 29869,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "default_branch": "main",
+    "gained": 9060,
+    "since": "weekly",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1294.2857142857142,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-13",
+    "seen_last": "2026-12-20",
+    "_re_pushed": 3,
+    "analy": {
+     "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 22440,
+    "forks": 3792,
+    "watchers": 115,
+    "open_issues": 83,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "aof",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2026-12-22T13:52:37Z",
+    "updated_at": "2026-12-22T17:17:19Z",
+    "size_kb": 342688,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 8514,
+    "since": "weekly",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1216.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-20",
+    "_re_pushed": 3,
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "owner_type": "User",
+    "name": "skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 355288,
+    "forks": 30079,
+    "watchers": 1773,
+    "open_issues": 233,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-03T11:15:53Z",
+    "pushed_at": "2026-12-21T11:32:25Z",
+    "updated_at": "2026-12-22T17:17:48Z",
+    "size_kb": 2741,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://aihero.dev/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "default_branch": "main",
+    "gained": 7815,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1116.4285714285713,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-16",
+    "analy": {
+     "zh": "面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "owner": "shanraisshan",
+    "owner_type": "User",
+    "name": "claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 75082,
+    "forks": 7270,
+    "watchers": 513,
+    "open_issues": 79,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agentic-ai",
+     "agentic-coding",
+     "agentic-engineering",
+     "agentic-workflow",
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "best-practices",
+     "boris",
+     "claude",
+     "claude-ai",
+     "claude-code",
+     "claude-code-agents",
+     "claude-code-best-practices",
+     "claude-code-commands",
+     "claude-code-skills",
+     "context-engineering",
+     "pakistan",
+     "pakistani-developer",
+     "vibe-coding"
+    ],
+    "created_at": "2025-10-31T14:15:28Z",
+    "pushed_at": "2026-12-22T06:32:15Z",
+    "updated_at": "2026-12-22T17:15:40Z",
+    "size_kb": 85303,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://linkedin.com/in/shanraisshan",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "default_branch": "main",
+    "gained": 4857,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 693.8571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-17",
+    "seen_last": "2026-12-17",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "danieldaeschle/rusty-teams",
+    "owner": "danieldaeschle",
+    "owner_type": "User",
+    "name": "rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": 3732,
+    "forks": 407,
+    "watchers": 15,
+    "open_issues": 316,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "artcraft",
+     "gpui",
+     "ms-teams",
+     "rust"
+    ],
+    "created_at": "2026-10-07T16:00:48Z",
+    "pushed_at": "2026-12-22T16:43:56Z",
+    "updated_at": "2026-12-22T17:09:45Z",
+    "size_kb": 60577,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "http://rusty-teams.app/",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "default_branch": "main",
+    "gained": 2750,
+    "since": "weekly",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 392.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A fast, native Microsoft Teams chat client.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-16",
+    "seen_last": "2026-12-16",
+    "analy": {
+     "zh": "快速, 原生 Microsoft Teams chat 客户端",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：快速, 原生 Microsoft Teams chat 客户端",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "owner_type": "User",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 7356,
+    "forks": 753,
+    "watchers": 32,
+    "open_issues": 12,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-12-23T14:04:45Z",
+    "pushed_at": "2026-12-22T15:10:03Z",
+    "updated_at": "2026-12-22T17:17:27Z",
+    "size_kb": 50584,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reverseapi.dev",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "default_branch": "main",
+    "gained": 457,
+    "since": "daily",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 457.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "owner": "hacksider",
+    "owner_type": "User",
+    "name": "Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "stars": 100477,
+    "forks": 14734,
+    "watchers": 571,
+    "open_issues": 54,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "ai-deep-fake",
+     "ai-face",
+     "ai-webcam",
+     "artificial-intelligence",
+     "deep-fake",
+     "deepfake",
+     "deepfake-webcam",
+     "faceswap",
+     "fake-webcam",
+     "gan",
+     "real-time-deepfake",
+     "realtime",
+     "realtime-deepfake",
+     "realtime-face-changer",
+     "video-deepfake",
+     "webcam",
+     "webcamera"
+    ],
+    "created_at": "2023-09-24T13:19:31Z",
+    "pushed_at": "2026-12-20T02:03:05Z",
+    "updated_at": "2026-12-22T17:17:17Z",
+    "size_kb": 156338,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://deeplivecam.net/",
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "default_branch": "main",
+    "gained": 412,
+    "since": "daily",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 412.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "real time face swap and one-click video deepfake with only a single image",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "实时 face swap 与一键视频 deepfake 带 only single 图片",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：实时 face swap 与一键视频 deepfake 带 only single 图片",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Jakubantalik/transitions.dev",
+    "owner": "Jakubantalik",
+    "owner_type": "User",
+    "name": "transitions.dev",
+    "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "lang": "HTML",
+    "stars": 7330,
+    "forks": 353,
+    "watchers": 17,
+    "open_issues": 22,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "design",
+     "motion",
+     "motionskill",
+     "product",
+     "skill",
+     "ui-design",
+     "ux",
+     "ux-design"
+    ],
+    "created_at": "2026-04-21T21:01:08Z",
+    "pushed_at": "2026-12-20T10:36:07Z",
+    "updated_at": "2026-12-22T17:17:34Z",
+    "size_kb": 55414,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://transitions.dev/",
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "default_branch": "main",
+    "gained": 110,
+    "since": "daily",
+    "source": "trending",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 110.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "43+ crafted transitions, 技能 fits 你的工作流的界面 motion 智能体, 库",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：43+ crafted transitions, 技能 fits 你的工作流的界面 motion 智能体, 库",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "owner_type": "User",
+    "name": "sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": 35919,
+    "forks": 2758,
+    "watchers": 105,
+    "open_issues": 269,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp",
+     "rust",
+     "step"
+    ],
+    "created_at": "2026-12-02T18:09:07Z",
+    "pushed_at": "2026-12-22T13:55:14Z",
+    "updated_at": "2026-12-22T17:18:11Z",
+    "size_kb": 34592,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 37,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "命令行",
+    "velocity": 1890.4736842105262,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：19 天涨到 35,919 星（日均 1,890），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-15",
+    "analy": {
+     "zh": "1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "twbs/bootstrap",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 175309
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 167005
+   },
+   {
+    "full_name": "earendil-works/pi",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 128414
+   },
+   {
+    "full_name": "vitejs/vite",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 84706
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 66527
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 59892
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 54135,
+    "reason": "3 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 54135,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 42255
+   },
+   {
+    "full_name": "google-research/harness2",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 32137
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 31214
+   },
+   {
+    "full_name": "google/skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 26614
+   },
+   {
+    "full_name": "1jehuang/jcode",
+    "stars": 23670,
+    "reason": "2 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "1jehuang/jcode",
+    "stars": 23670,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "0x4m4/hexstrike-ai",
+    "stars": 16377,
+    "reason": "3 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x4m4/hexstrike-ai",
+    "stars": 16377,
+    "reason": "综合 74 分（A 级），名额有限，这一期没进",
+    "score": 74
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 15703,
+    "reason": "1 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "horizon-rust/horizon",
+    "stars": 15703,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 13077,
+    "reason": "4 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 13077,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "MengTo/Skills",
+    "stars": 12995,
+    "reason": "1 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "MengTo/Skills",
+    "stars": 12995,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12759
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12380
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 12023,
+    "reason": "1 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 12023,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 10143,
+    "reason": "4 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 10143,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "google/GNM",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7998
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7974
+   },
+   {
+    "full_name": "google-gemini/gemini-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 7720
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "stars": 4745,
+    "reason": "2 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "stars": 4745,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-23",
+ "archived_at": "2026-12-23T01:18:50"
+}

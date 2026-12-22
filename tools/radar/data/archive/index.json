@@ -398,7 +398,28 @@
     "jonathanmuller/NoModem",
     "tiann/iDroid"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 72,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "twobirdsfly/Hentai-Park",
+    "BitterSecurity/Decepticon",
+    "mattpocock/skills",
+    "shanraisshan/claude-code-best-practice",
+    "danieldaeschle/rusty-teams",
+    "kalil0321/reverse-api-engineer",
+    "hacksider/Deep-Live-Cam",
+    "Jakubantalik/transitions.dev",
+    "wrong-nebula/sculta"
+   ]
   }
  ],
- "updated_at": "2026-12-22T00:27:16"
+ "updated_at": "2026-12-23T01:18:50"
 }

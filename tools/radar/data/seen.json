@@ -208,14 +208,15 @@
    "first": "2026-12-04",
    "dates": [
     "2026-12-04",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-23"
    ],
-   "times": 2,
-   "last": "2026-12-16",
+   "times": 3,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 348103,
+   "stars": 355288,
    "focus": ""
   },
   "cursor/plugins": {
@@ -290,14 +291,15 @@
     "2026-12-05",
     "2026-12-11",
     "2026-12-18",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-23"
    ],
-   "times": 4,
-   "last": "2026-12-20",
+   "times": 5,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 20571,
+   "stars": 22440,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -784,14 +786,15 @@
    "first": "2026-12-08",
    "dates": [
     "2026-12-08",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-23"
    ],
-   "times": 2,
-   "last": "2026-12-15",
+   "times": 3,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 25981,
+   "stars": 35919,
    "focus": ""
   },
   "ruvnet/ruflo": {
@@ -1145,14 +1148,15 @@
     "2026-12-13",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-23"
    ],
-   "times": 4,
-   "last": "2026-12-20",
+   "times": 5,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 20425,
+   "stars": 24298,
    "focus": ""
   },
   "BaaRai/ARTEX": {
@@ -1305,14 +1309,15 @@
   "danieldaeschle/rusty-teams": {
    "first": "2026-12-16",
    "dates": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-23"
    ],
-   "times": 1,
-   "last": "2026-12-16",
+   "times": 2,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 1719,
+   "stars": 3732,
    "focus": ""
   },
   "51bodila/all-uncensored-ai": {
@@ -1344,14 +1349,15 @@
   "shanraisshan/claude-code-best-practice": {
    "first": "2026-12-17",
    "dates": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-23"
    ],
-   "times": 1,
-   "last": "2026-12-17",
+   "times": 2,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 70987,
+   "stars": 75082,
    "focus": ""
   },
   "Zaneris/passenger": {
@@ -1475,14 +1481,15 @@
    "first": "2026-12-19",
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-23"
    ],
-   "times": 2,
-   "last": "2026-12-20",
+   "times": 3,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 27641,
+   "stars": 32602,
    "focus": ""
   },
   "Leonxlnx/cinetic": {
@@ -1796,7 +1803,46 @@
    ],
    "stars": 9039,
    "focus": ""
+  },
+  "kalil0321/reverse-api-engineer": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7356,
+   "focus": ""
+  },
+  "hacksider/Deep-Live-Cam": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 100477,
+   "focus": ""
+  },
+  "Jakubantalik/transitions.dev": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7330,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-22T00:27:16"
+ "updated_at": "2026-12-23T01:18:50"
 }
