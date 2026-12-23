@@ -419,7 +419,28 @@
     "Jakubantalik/transitions.dev",
     "wrong-nebula/sculta"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "twobirdsfly/Hentai-Park",
+    "mattpocock/skills",
+    "BitterSecurity/Decepticon",
+    "shanraisshan/claude-code-best-practice",
+    "danieldaeschle/rusty-teams",
+    "horizon-rust/horizon",
+    "walidboulanouar/freefall",
+    "gary23w/f-ck_data_brokers",
+    "rokartur/rscode"
+   ]
   }
  ],
- "updated_at": "2026-12-23T01:18:50"
+ "updated_at": "2026-12-24T00:55:58"
 }
