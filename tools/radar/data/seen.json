@@ -1329,14 +1329,15 @@
   "51bodila/all-uncensored-ai": {
    "first": "2026-12-16",
    "dates": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-25"
    ],
-   "times": 1,
-   "last": "2026-12-16",
+   "times": 2,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 6970,
+   "stars": 8589,
    "focus": ""
   },
   "rokartur/rscode": {
@@ -1358,14 +1359,15 @@
    "dates": [
     "2026-12-17",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "times": 3,
-   "last": "2026-12-24",
+   "times": 4,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 75366,
+   "stars": 75628,
    "focus": ""
   },
   "Zaneris/passenger": {
@@ -1476,14 +1478,15 @@
   "LewisOrton/tailremote": {
    "first": "2026-12-18",
    "dates": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-25"
    ],
-   "times": 1,
-   "last": "2026-12-18",
+   "times": 2,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 9791,
+   "stars": 16048,
    "focus": ""
   },
   "Ray-lea/Argus": {
@@ -1492,27 +1495,29 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "times": 4,
-   "last": "2026-12-24",
+   "times": 5,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 34250,
+   "stars": 35885,
    "focus": ""
   },
   "Leonxlnx/cinetic": {
    "first": "2026-12-19",
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-25"
    ],
-   "times": 1,
-   "last": "2026-12-19",
+   "times": 2,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 4026,
+   "stars": 12180,
    "focus": ""
   },
   "unitycatalog/unitycatalog": {
@@ -1570,14 +1575,15 @@
   "0x4m4/hexstrike-ai": {
    "first": "2026-12-20",
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-25"
    ],
-   "times": 1,
-   "last": "2026-12-20",
+   "times": 2,
+   "last": "2026-12-25",
    "tabs": [
     "daily"
    ],
-   "stars": 15739,
+   "stars": 16677,
    "focus": ""
   },
   "seemoo-lab/openhaystack": {
@@ -1852,7 +1858,59 @@
    ],
    "stars": 7330,
    "focus": ""
+  },
+  "anomalyco/rune": {
+   "first": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "times": 1,
+   "last": "2026-12-25",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 14397,
+   "focus": ""
+  },
+  "Thysrael/Horizon": {
+   "first": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "times": 1,
+   "last": "2026-12-25",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 16730,
+   "focus": ""
+  },
+  "pydantic/monty": {
+   "first": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "times": 1,
+   "last": "2026-12-25",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9793,
+   "focus": ""
+  },
+  "anomalyco/blood": {
+   "first": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "times": 1,
+   "last": "2026-12-25",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9101,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-24T00:55:58"
+ "updated_at": "2026-12-25T00:54:51"
 }

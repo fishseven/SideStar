@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     <atom:link href="https://fishseven.github.io/SideStar/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>2026-12-25 · Argus · cinetic · claude-code-best-practice</title>
+      <link>https://fishseven.github.io/SideStar/</link>
+      <guid isPermaLink="false">sidestar-2026-12-25</guid>
+      <pubDate>2026-12-25T06:00:00+08:00</pubDate>
+      <description>今日 10 个项目，合计 +31,491 star，其中 2 个 10 分钟内能试。头部：Argus · cinetic · claude-code-best-practice。</description>
+    </item>
+    <item>
       <title>2026-12-24 · Argus · Hentai-Park · skills</title>
       <link>https://fishseven.github.io/SideStar/</link>
       <guid isPermaLink="false">sidestar-2026-12-24</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="false">sidestar-2026-12-06</guid>
       <pubDate>2026-12-06T06:00:00+08:00</pubDate>
       <description>今日 10 个项目，合计 +4,457 star，其中 5 个 10 分钟内能试。头部：app-store-compliance · Strata · free-claude-code。</description>
-    </item>
-    <item>
-      <title>2026-12-05 · Decepticon · TelemetryCleaner · chat-demo</title>
-      <link>https://fishseven.github.io/SideStar/</link>
-      <guid isPermaLink="false">sidestar-2026-12-05</guid>
-      <pubDate>2026-12-05T06:00:00+08:00</pubDate>
-      <description>今日 10 个项目，合计 +28 star，其中 0 个 10 分钟内能试。头部：Decepticon · TelemetryCleaner · chat-demo。</description>
     </item>
   </channel>
 </rss>

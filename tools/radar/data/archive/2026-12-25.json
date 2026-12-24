@@ -1,0 +1,1019 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 70,
+ "pools": {
+  "daily": 70,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Ray-lea/Argus",
+    "owner": "Ray-lea",
+    "owner_type": "User",
+    "name": "Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 35885,
+    "forks": 1168,
+    "watchers": 63,
+    "open_issues": 213,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "gpui",
+     "process-manager",
+     "rust",
+     "system-monitor",
+     "task-manager",
+     "windows",
+     "windows-11"
+    ],
+    "created_at": "2026-10-12T12:11:07Z",
+    "pushed_at": "2026-12-24T15:35:29Z",
+    "updated_at": "2026-12-24T16:54:25Z",
+    "size_kb": 68948,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://argustask.com",
+    "url": "https://github.com/Ray-lea/Argus",
+    "default_branch": "main",
+    "gained": 11651,
+    "since": "weekly",
+    "source": "trending",
+    "score": 48,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "模板主题",
+    "velocity": 1664.4285714285713,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "buyer_tag": "通用",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-24",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "owner_type": "User",
+    "name": "cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 12180,
+    "forks": 761,
+    "watchers": 20,
+    "open_issues": 61,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "launch-video",
+     "motion-design",
+     "remotion"
+    ],
+    "created_at": "2026-09-28T22:57:22Z",
+    "pushed_at": "2026-12-19T21:40:49Z",
+    "updated_at": "2026-12-24T16:54:10Z",
+    "size_kb": 220223,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "default_branch": "main",
+    "gained": 9219,
+    "since": "weekly",
+    "source": "trending",
+    "score": 78,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1317.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-19",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "owner": "shanraisshan",
+    "owner_type": "User",
+    "name": "claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 75628,
+    "forks": 7319,
+    "watchers": 517,
+    "open_issues": 81,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agentic-ai",
+     "agentic-coding",
+     "agentic-engineering",
+     "agentic-workflow",
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "best-practices",
+     "boris",
+     "claude",
+     "claude-ai",
+     "claude-code",
+     "claude-code-agents",
+     "claude-code-best-practices",
+     "claude-code-commands",
+     "claude-code-skills",
+     "context-engineering",
+     "pakistan",
+     "pakistani-developer",
+     "vibe-coding"
+    ],
+    "created_at": "2025-10-31T14:15:28Z",
+    "pushed_at": "2026-12-24T06:32:19Z",
+    "updated_at": "2026-12-24T16:52:52Z",
+    "size_kb": 85525,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://linkedin.com/in/shanraisshan",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "default_branch": "main",
+    "gained": 4733,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 676.1428571428571,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-17",
+    "seen_last": "2026-12-24",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：从 vibe coding 到智能体 ic 引擎 ering - practice 制作 claude perfect",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "anomalyco/rune",
+    "owner": "anomalyco",
+    "owner_type": "Organization",
+    "name": "rune",
+    "desc": "Rune: Native UI framework",
+    "lang": "Rust",
+    "stars": 14397,
+    "forks": 654,
+    "watchers": 39,
+    "open_issues": 389,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-22T05:51:40Z",
+    "pushed_at": "2026-12-24T15:33:00Z",
+    "updated_at": "2026-12-24T16:47:15Z",
+    "size_kb": 322763,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/anomalyco/rune",
+    "default_branch": "dev",
+    "gained": 3396,
+    "since": "weekly",
+    "source": "trending",
+    "score": 46,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 485.14285714285717,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Rune: Native UI framework",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "运行 e: 原生界面框架",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：运行 e: 原生界面框架",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "0x4m4/hexstrike-ai",
+    "owner": "0x4m4",
+    "owner_type": "User",
+    "name": "hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "lang": "Python",
+    "stars": 16677,
+    "forks": 3387,
+    "watchers": 219,
+    "open_issues": 142,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "0x4m4",
+     "ai",
+     "ai-agents",
+     "ai-cybersecurity",
+     "ai-hacking",
+     "ai-penetration-testing",
+     "ai-security-tool",
+     "artificial-intelligence",
+     "ctf-tools",
+     "generative-ai",
+     "hexstrike",
+     "kali-linux",
+     "kali-tools",
+     "llm",
+     "llm-integration",
+     "mcp",
+     "mcp-server",
+     "mcp-tools",
+     "pentesting",
+     "pentesting-tools"
+    ],
+    "created_at": "2025-07-10T17:53:18Z",
+    "pushed_at": "2026-08-03T14:33:09Z",
+    "updated_at": "2026-12-24T16:37:06Z",
+    "size_kb": 2175,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.hexstrike.com/",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "default_branch": "master",
+    "gained": 2008,
+    "since": "weekly",
+    "source": "trending",
+    "score": 74,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 286.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-20",
+    "seen_last": "2026-12-20",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "HexStrike AI MCP 智能体是 advanced MCP 服务器 lets AI 智能体 (Claude, GPT, Copilot, etc.) autonomously 运行 150+ cyber 安全工具面向自动化 d pen 测试, vulnerability discovery, bug bounty 自动化, 与安全 re 搜索。Seamlessly bridge LLMs 带 real-world offensive 安全 capabilities。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：HexStrike AI MCP 智能体是 advanced MCP 服务器 lets AI 智能体 (Claude, GPT, Copilot, etc.) autonomously 运行 150+ cyber 安全工具面向自动化 d pen 测试, vulnerability discovery, bug bounty 自动化, 与安全 re 搜索。Seamlessly bridge LLMs 带 real-world offensive 安全 capabilities。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "owner_type": "User",
+    "name": "Horizon",
+    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 16730,
+    "forks": 2445,
+    "watchers": 41,
+    "open_issues": 6,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "aggregator",
+     "feishu-bot",
+     "llm",
+     "mcp",
+     "news",
+     "openclaw",
+     "personal-assistant",
+     "python",
+     "webhook"
+    ],
+    "created_at": "2026-02-20T08:22:45Z",
+    "pushed_at": "2026-12-24T12:58:41Z",
+    "updated_at": "2026-12-24T16:52:46Z",
+    "size_kb": 18362,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.horizon1123.top",
+    "url": "https://github.com/Thysrael/Horizon",
+    "default_branch": "main",
+    "gained": 360,
+    "since": "daily",
+    "source": "trending",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 360.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 1,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "pydantic/monty",
+    "owner": "pydantic",
+    "owner_type": "Organization",
+    "name": "monty",
+    "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "lang": "Rust",
+    "stars": 9793,
+    "forks": 580,
+    "watchers": 42,
+    "open_issues": 319,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "python",
+     "rust",
+     "sandbox",
+     "sandboxing"
+    ],
+    "created_at": "2023-05-28T11:13:38Z",
+    "pushed_at": "2026-12-24T16:09:46Z",
+    "updated_at": "2026-12-24T16:54:44Z",
+    "size_kb": 32712,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://pydantic.dev/docs/monty/",
+    "url": "https://github.com/pydantic/monty",
+    "default_branch": "main",
+    "gained": 124,
+    "since": "daily",
+    "source": "trending",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 124.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向代码编写由 AI的安全 Python sandbox, 编写在 Rust",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向代码编写由 AI的安全 Python sandbox, 编写在 Rust",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "owner_type": "User",
+    "name": "all-uncensored-ai",
+    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "lang": "Python",
+    "stars": 8589,
+    "forks": 962,
+    "watchers": 48,
+    "open_issues": 74,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "abliterated",
+     "cli",
+     "gguf",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "offline-ai",
+     "ollama",
+     "privacy",
+     "python",
+     "self-hosted",
+     "uncensored",
+     "uncensored-ai"
+    ],
+    "created_at": "2026-12-10T16:25:28Z",
+    "pushed_at": "2026-12-21T07:18:02Z",
+    "updated_at": "2026-12-24T16:22:43Z",
+    "size_kb": 5754,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 80,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "模型数据",
+    "velocity": 613.5,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-16",
+    "seen_last": "2026-12-16",
+    "analy": {
+     "zh": "你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "owner": "anomalyco",
+    "owner_type": "Organization",
+    "name": "blood",
+    "desc": "A stupidly fast language for building anything.",
+    "lang": "C",
+    "stars": 9101,
+    "forks": 308,
+    "watchers": 72,
+    "open_issues": 1663,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "blood",
+     "cli",
+     "compiler",
+     "programming-language",
+     "refinement-types",
+     "systems-programming"
+    ],
+    "created_at": "2026-12-12T01:26:58Z",
+    "pushed_at": "2026-12-24T16:54:03Z",
+    "updated_at": "2026-12-24T16:54:48Z",
+    "size_kb": 116585,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://blood-lang.org",
+    "url": "https://github.com/anomalyco/blood",
+    "default_branch": "dev",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 758.4166666666666,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：12 天涨到 9,101 星（日均 758），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 10,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A stupidly fast language for building anything.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "stupidly 快速 language 面向搭建 anything",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：stupidly 快速 language 面向搭建 anything",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "owner": "LewisOrton",
+    "owner_type": "User",
+    "name": "tailremote",
+    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "lang": "C",
+    "stars": 16048,
+    "forks": 1351,
+    "watchers": 32,
+    "open_issues": 75,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "hevc",
+     "hyprland",
+     "linux",
+     "low-latency",
+     "macos",
+     "omarchy",
+     "remote-desktop",
+     "screen-sharing",
+     "self-hosted",
+     "tailscale",
+     "virtual-display",
+     "webrtc",
+     "windows"
+    ],
+    "created_at": "2026-12-02T11:33:28Z",
+    "pushed_at": "2026-12-21T16:55:03Z",
+    "updated_at": "2026-12-24T16:52:51Z",
+    "size_kb": 2775,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://tailremote.com",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 729.4545454545455,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：22 天涨到 16,048 星（日均 729），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-18",
+    "seen_last": "2026-12-18",
+    "analy": {
+     "zh": "fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "anthropics/skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 211677
+   },
+   {
+    "full_name": "stablyai/orca",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 210295
+   },
+   {
+    "full_name": "f/prompts.chat",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 180907
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 169552
+   },
+   {
+    "full_name": "earendil-works/pi",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 129276
+   },
+   {
+    "full_name": "immich-app/immich",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 123843
+   },
+   {
+    "full_name": "pingdotgg/t3code",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 110627
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 101718,
+    "reason": "2 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 101718,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 66728
+   },
+   {
+    "full_name": "BerriAI/litellm",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 65725
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 60718
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 43341
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 32835
+   },
+   {
+    "full_name": "google/skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 27308
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 14015,
+    "reason": "6 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 14015,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "openai/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 13040
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12978
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 12673,
+    "reason": "3 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 12673,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 11978
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 9607,
+    "reason": "2 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 9607,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9271
+   },
+   {
+    "full_name": "google-gemini/demolab",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9188
+   },
+   {
+    "full_name": "anthropics/sandbox-runtime",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8251
+   },
+   {
+    "full_name": "google-gemini/gemini-skills",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8014
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-25",
+ "archived_at": "2026-12-25T00:54:51"
+}

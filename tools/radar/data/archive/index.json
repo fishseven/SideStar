@@ -440,7 +440,28 @@
     "gary23w/f-ck_data_brokers",
     "rokartur/rscode"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "Leonxlnx/cinetic",
+    "shanraisshan/claude-code-best-practice",
+    "anomalyco/rune",
+    "0x4m4/hexstrike-ai",
+    "Thysrael/Horizon",
+    "pydantic/monty",
+    "51bodila/all-uncensored-ai",
+    "anomalyco/blood",
+    "LewisOrton/tailremote"
+   ]
   }
  ],
- "updated_at": "2026-12-24T00:55:58"
+ "updated_at": "2026-12-25T00:54:51"
 }
