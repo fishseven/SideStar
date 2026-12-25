@@ -461,7 +461,28 @@
     "anomalyco/blood",
     "LewisOrton/tailremote"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "fastrepl/anarlog",
+    "ccch1mneyyy/dsh-Go",
+    "armanlife/arman-vpn-client",
+    "Gamer92000/echo-dot-assist",
+    "0x0funky/agent-sprite-forge",
+    "mlflow/mlflow",
+    "ccch1mneyyy/dsh-TUI",
+    "azakhary/humanoit",
+    "saadkamal/opensky",
+    "nvdriver/nvdriver"
+   ]
   }
  ],
- "updated_at": "2026-12-25T00:54:51"
+ "updated_at": "2026-12-26T00:56:39"
 }

@@ -405,14 +405,15 @@
    "dates": [
     "2026-12-05",
     "2026-12-12",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-26"
    ],
-   "times": 3,
-   "last": "2026-12-19",
+   "times": 4,
+   "last": "2026-12-26",
    "tabs": [
     "daily"
    ],
-   "stars": 9471,
+   "stars": 10362,
    "focus": ""
   },
   "krisgfx9/Wireless-Device-Battery-Monitor": {
@@ -1439,14 +1440,15 @@
   "saadkamal/opensky": {
    "first": "2026-12-18",
    "dates": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-26"
    ],
-   "times": 1,
-   "last": "2026-12-18",
+   "times": 2,
+   "last": "2026-12-26",
    "tabs": [
     "daily"
    ],
-   "stars": 4424,
+   "stars": 8399,
    "focus": ""
   },
   "Nwflower/Reims-Go": {
@@ -1536,14 +1538,15 @@
   "fastrepl/anarlog": {
    "first": "2026-12-19",
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-26"
    ],
-   "times": 1,
-   "last": "2026-12-19",
+   "times": 2,
+   "last": "2026-12-26",
    "tabs": [
     "daily"
    ],
-   "stars": 10571,
+   "stars": 14422,
    "focus": ""
   },
   "php/php-src": {
@@ -1910,7 +1913,98 @@
    ],
    "stars": 9101,
    "focus": ""
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 77181,
+   "focus": ""
+  },
+  "armanlife/arman-vpn-client": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2315,
+   "focus": ""
+  },
+  "Gamer92000/echo-dot-assist": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3616,
+   "focus": ""
+  },
+  "0x0funky/agent-sprite-forge": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7292,
+   "focus": ""
+  },
+  "mlflow/mlflow": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 30205,
+   "focus": ""
+  },
+  "ccch1mneyyy/dsh-TUI": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9584,
+   "focus": ""
+  },
+  "azakhary/humanoit": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7754,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-25T00:54:51"
+ "updated_at": "2026-12-26T00:56:39"
 }

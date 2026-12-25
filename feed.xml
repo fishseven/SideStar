@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     <atom:link href="https://fishseven.github.io/SideStar/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>2026-12-26 · anarlog · dsh-Go · arman-vpn-client</title>
+      <link>https://fishseven.github.io/SideStar/</link>
+      <guid isPermaLink="false">sidestar-2026-12-26</guid>
+      <pubDate>2026-12-26T06:00:00+08:00</pubDate>
+      <description>今日 10 个项目，合计 +7,109 star，其中 0 个 10 分钟内能试。头部：anarlog · dsh-Go · arman-vpn-client。</description>
+    </item>
+    <item>
       <title>2026-12-25 · Argus · cinetic · claude-code-best-practice</title>
       <link>https://fishseven.github.io/SideStar/</link>
       <guid isPermaLink="false">sidestar-2026-12-25</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="false">sidestar-2026-12-07</guid>
       <pubDate>2026-12-07T06:00:00+08:00</pubDate>
       <description>今日 10 个项目，合计 +19,474 star，其中 3 个 10 分钟内能试。头部：Claude-BugHunter · superpowers · crossdesk。</description>
-    </item>
-    <item>
-      <title>2026-12-06 · app-store-compliance · Strata · free-claude-code</title>
-      <link>https://fishseven.github.io/SideStar/</link>
-      <guid isPermaLink="false">sidestar-2026-12-06</guid>
-      <pubDate>2026-12-06T06:00:00+08:00</pubDate>
-      <description>今日 10 个项目，合计 +4,457 star，其中 5 个 10 分钟内能试。头部：app-store-compliance · Strata · free-claude-code。</description>
     </item>
   </channel>
 </rss>
