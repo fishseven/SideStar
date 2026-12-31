@@ -1,0 +1,1081 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 62,
+ "pools": {
+  "daily": 62,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "owner": "ccch1mneyyy",
+    "owner_type": "User",
+    "name": "dsh-Go",
+    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "lang": "Dart",
+    "stars": 87155,
+    "forks": 3589,
+    "watchers": 166,
+    "open_issues": 2303,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai-agent",
+     "android",
+     "android-app",
+     "coding-agent",
+     "deepseek",
+     "deepseek-harness",
+     "dsh",
+     "dsh-plugin",
+     "dsh-tui",
+     "flutter",
+     "llm"
+    ],
+    "created_at": "2026-10-25T08:09:52Z",
+    "pushed_at": "2026-12-31T17:01:22Z",
+    "updated_at": "2026-12-31T17:34:29Z",
+    "size_kb": 1477508,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "go.chimneys.ai",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "default_branch": "main",
+    "gained": 15456,
+    "since": "weekly",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 2208.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：67 天涨到 87,155 星（日均 1,300），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-26",
+    "seen_last": "2026-12-26",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "owner_type": "User",
+    "name": "Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 24898,
+    "forks": 3195,
+    "watchers": 84,
+    "open_issues": 27,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "aggregator",
+     "feishu-bot",
+     "llm",
+     "mcp",
+     "news",
+     "openclaw",
+     "personal-assistant",
+     "python",
+     "webhook"
+    ],
+    "created_at": "2026-02-20T08:22:45Z",
+    "pushed_at": "2026-12-31T16:48:02Z",
+    "updated_at": "2026-12-31T17:24:13Z",
+    "size_kb": 20398,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.horizon1123.top",
+    "url": "https://github.com/Thysrael/Horizon",
+    "default_branch": "main",
+    "gained": 8288,
+    "since": "weekly",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1184.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 1,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-25",
+    "seen_last": "2026-12-25",
+    "analy": {
+     "zh": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "owner": "OpenBMB",
+    "owner_type": "Organization",
+    "name": "MiniCPM-o",
+    "desc": "See, listen, and speak while thinking and acting.",
+    "lang": "Python",
+    "stars": 27953,
+    "forks": 2196,
+    "watchers": 168,
+    "open_issues": 84,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "minicpm",
+     "minicpm-o",
+     "minicpm-v",
+     "multi-modal"
+    ],
+    "created_at": "2024-01-29T05:30:33Z",
+    "pushed_at": "2026-12-31T01:27:37Z",
+    "updated_at": "2026-12-31T17:34:33Z",
+    "size_kb": 835457,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "default_branch": "main",
+    "gained": 208,
+    "since": "daily",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 208.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "See, listen, and speak while thinking and acting.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "See, listen, 与 speak while thinking 与 acting",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：See, listen, 与 speak while thinking 与 acting",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "owner": "soxoj",
+    "owner_type": "User",
+    "name": "maigret",
+    "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "lang": "Python",
+    "stars": 42766,
+    "forks": 3568,
+    "watchers": 197,
+    "open_issues": 80,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "cli",
+     "cybersecurity",
+     "identification",
+     "information-gathering",
+     "infosec",
+     "investigation",
+     "open-source",
+     "osint",
+     "osint-framework",
+     "osint-python",
+     "pentesting",
+     "python",
+     "python3",
+     "reconnaissance",
+     "redteam",
+     "scraping",
+     "sherlock",
+     "social-network",
+     "socmint",
+     "username"
+    ],
+    "created_at": "2020-06-27T14:16:42Z",
+    "pushed_at": "2026-12-31T11:01:45Z",
+    "updated_at": "2026-12-31T17:33:02Z",
+    "size_kb": 42659,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://maigret.app/gh",
+    "url": "https://github.com/soxoj/maigret",
+    "default_branch": "main",
+    "gained": 134,
+    "since": "daily",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 134.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "‍ Collect a dossier on a person by username from 30K websites",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "‍ Collect dossier 在 person 由 username 从 30K 网站",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：‍ Collect dossier 在 person 由 username 从 30K 网站",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "hatchet-dev/hatchet",
+    "owner": "hatchet-dev",
+    "owner_type": "Organization",
+    "name": "hatchet",
+    "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "lang": "Go",
+    "stars": 8674,
+    "forks": 591,
+    "watchers": 26,
+    "open_issues": 62,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "concurrency",
+     "dag",
+     "distributed",
+     "distributed-systems",
+     "durable-execution",
+     "event-driven",
+     "fastapi",
+     "golang",
+     "nodejs",
+     "python",
+     "queue",
+     "typescript",
+     "workflow-engine"
+    ],
+    "created_at": "2023-12-15T17:50:29Z",
+    "pushed_at": "2026-12-31T17:25:21Z",
+    "updated_at": "2026-12-31T17:34:16Z",
+    "size_kb": 256044,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://hatchet.run",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "default_branch": "main",
+    "gained": 22,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 22.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An orchestration engine for background tasks, AI agents, and durable workflows",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "orchestration 引擎面向 background 任务, AI 智能体, 与 durable 工作流",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：orchestration 引擎面向 background 任务, AI 智能体, 与 durable 工作流",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "NVlabs/nanolize",
+    "owner": "NVlabs",
+    "owner_type": "Organization",
+    "name": "nanolize",
+    "desc": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "lang": "Python",
+    "stars": 4727,
+    "forks": 383,
+    "watchers": 18,
+    "open_issues": 27,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "ai-agents",
+     "claude-code",
+     "code2video",
+     "codex",
+     "coding-agents",
+     "harness-engineering",
+     "llm",
+     "mcp",
+     "token-efficiency"
+    ],
+    "created_at": "2026-12-04T16:03:58Z",
+    "pushed_at": "2026-12-30T15:52:33Z",
+    "updated_at": "2026-12-31T17:30:19Z",
+    "size_kb": 1112939,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://nvlabs.github.io/nanolize/",
+    "url": "https://github.com/NVlabs/nanolize",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 175.07407407407408,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Start nano. Stay nano. Na 零代码2视频. https://discord.com/invite/dfVuTAB4GD",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Start nano. Stay nano. Na 零代码2视频. https://discord.com/invite/dfVuTAB4GD",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "owner_type": "User",
+    "name": "all-uncensored-ai",
+    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "lang": "Python",
+    "stars": 9964,
+    "forks": 1104,
+    "watchers": 57,
+    "open_issues": 79,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "abliterated",
+     "cli",
+     "gguf",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "offline-ai",
+     "ollama",
+     "privacy",
+     "python",
+     "self-hosted",
+     "uncensored",
+     "uncensored-ai"
+    ],
+    "created_at": "2026-12-10T16:25:28Z",
+    "pushed_at": "2026-12-28T07:22:11Z",
+    "updated_at": "2026-12-31T17:27:30Z",
+    "size_kb": 5778,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 80,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "模型数据",
+    "velocity": 474.4761904761905,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-16",
+    "seen_last": "2026-12-25",
+    "analy": {
+     "zh": "你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "owner": "GuangYiDing",
+    "owner_type": "User",
+    "name": "OPPO-Pad-Mini-macOS-Release",
+    "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "lang": "C++",
+    "stars": 4427,
+    "forks": 649,
+    "watchers": 8,
+    "open_issues": 129,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [],
+    "created_at": "2026-12-16T14:12:21Z",
+    "pushed_at": "2026-12-31T16:40:33Z",
+    "updated_at": "2026-12-31T17:16:04Z",
+    "size_kb": 158128,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 295.1333333333333,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 12,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "原生 macOS 27.3 在 OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) 带 iPadOS-grade touch 体验, boot 图片和 dual-boot guides",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：原生 macOS 27.3 在 OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) 带 iPadOS-grade touch 体验, boot 图片和 dual-boot guides",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "owner": "anomalyco",
+    "owner_type": "Organization",
+    "name": "blood",
+    "desc": "A stupidly fast language for building anything.",
+    "lang": "C",
+    "stars": 31616,
+    "forks": 1576,
+    "watchers": 175,
+    "open_issues": 3818,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "blood",
+     "cli",
+     "compiler",
+     "programming-language",
+     "refinement-types"
+    ],
+    "created_at": "2026-12-12T01:26:58Z",
+    "pushed_at": "2026-12-31T17:35:35Z",
+    "updated_at": "2026-12-31T17:35:45Z",
+    "size_kb": 268152,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://blood-lang.org",
+    "url": "https://github.com/anomalyco/blood",
+    "default_branch": "dev",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 1664.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "星速可疑：19 天涨到 31,616 星（日均 1,664），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A stupidly fast language for building anything.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-25",
+    "seen_last": "2026-12-25",
+    "analy": {
+     "zh": "stupidly 快速 language 面向搭建 anything",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：stupidly 快速 language 面向搭建 anything",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "owner": "LewisOrton",
+    "owner_type": "User",
+    "name": "tailremote",
+    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "lang": "C",
+    "stars": 20815,
+    "forks": 1706,
+    "watchers": 36,
+    "open_issues": 57,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "hevc",
+     "hyprland",
+     "linux",
+     "low-latency",
+     "macos",
+     "omarchy",
+     "remote-desktop",
+     "screen-sharing",
+     "self-hosted",
+     "tailscale",
+     "virtual-display",
+     "webrtc",
+     "windows"
+    ],
+    "created_at": "2026-12-02T11:33:28Z",
+    "pushed_at": "2026-12-31T10:38:18Z",
+    "updated_at": "2026-12-31T17:32:46Z",
+    "size_kb": 4055,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://tailremote.com",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 49,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 717.7586206896551,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：29 天涨到 20,815 星（日均 717），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "接口太难调",
+     "change": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-18",
+    "seen_last": "2026-12-25",
+    "analy": {
+     "zh": "fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+     "gap": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 363381,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 363381,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 227127
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 177227
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131694,
+    "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131694,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 90384
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 88143
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 55871
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48184,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48184,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 43015,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 43015,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 34710
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 32960,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 32960,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26620,
+    "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26620,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "google/or-tools",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 17010
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 16993,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 16993,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16807,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16807,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 15734,
+    "reason": "6 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 15734,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13661,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13661,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10182
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9742,
+    "reason": "5 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9742,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "shinyobjectz/raea",
+    "stars": 9252,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shinyobjectz/raea",
+    "stars": 9252,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "stars": 7428,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "stars": 7428,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "21ar/open-ui",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 6864
+   },
+   {
+    "full_name": "RitOnchain/awesome-claude-trading",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 4885
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4788,
+    "reason": "6 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4788,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2027-01-01",
+ "archived_at": "2027-01-01T01:36:01"
+}

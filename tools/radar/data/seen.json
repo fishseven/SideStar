@@ -1337,14 +1337,15 @@
    "first": "2026-12-16",
    "dates": [
     "2026-12-16",
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-01"
    ],
-   "times": 2,
-   "last": "2026-12-25",
+   "times": 3,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 8589,
+   "stars": 9964,
    "focus": ""
   },
   "rokartur/rscode": {
@@ -1488,14 +1489,15 @@
    "first": "2026-12-18",
    "dates": [
     "2026-12-18",
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-01"
    ],
-   "times": 2,
-   "last": "2026-12-25",
+   "times": 3,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 16048,
+   "stars": 20815,
    "focus": ""
   },
   "Ray-lea/Argus": {
@@ -1903,14 +1905,15 @@
   "Thysrael/Horizon": {
    "first": "2026-12-25",
    "dates": [
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-01"
    ],
-   "times": 1,
-   "last": "2026-12-25",
+   "times": 2,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 16730,
+   "stars": 24898,
    "focus": ""
   },
   "pydantic/monty": {
@@ -1929,27 +1932,29 @@
   "anomalyco/blood": {
    "first": "2026-12-25",
    "dates": [
-    "2026-12-25"
+    "2026-12-25",
+    "2027-01-01"
    ],
-   "times": 1,
-   "last": "2026-12-25",
+   "times": 2,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 9101,
+   "stars": 31616,
    "focus": ""
   },
   "ccch1mneyyy/dsh-Go": {
    "first": "2026-12-26",
    "dates": [
-    "2026-12-26"
+    "2026-12-26",
+    "2027-01-01"
    ],
-   "times": 1,
-   "last": "2026-12-26",
+   "times": 2,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 77181,
+   "stars": 87155,
    "focus": ""
   },
   "armanlife/arman-vpn-client": {
@@ -2354,7 +2359,72 @@
    ],
    "stars": 5378,
    "focus": ""
+  },
+  "OpenBMB/MiniCPM-o": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 27953,
+   "focus": ""
+  },
+  "soxoj/maigret": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 42766,
+   "focus": ""
+  },
+  "hatchet-dev/hatchet": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8674,
+   "focus": ""
+  },
+  "NVlabs/nanolize": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4727,
+   "focus": ""
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4427,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-31T01:23:16"
+ "updated_at": "2027-01-01T01:36:01"
 }

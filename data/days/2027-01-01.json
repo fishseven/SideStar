@@ -1,0 +1,880 @@
+{
+ "date": "2027-01-01",
+ "scanned": 62,
+ "mode": "FULL",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "ccch1mneyyy/dsh-Go",
+   "name": "dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "title": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "desc_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "lang": "Dart",
+   "license": "AGPL-3.0",
+   "stars": 87155,
+   "forks": 3589,
+   "gained": 15456,
+   "re_pushed": 6,
+   "score": 58,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 7,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "星速可疑：67 天涨到 87,155 星（日均 1,300），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/ccch1mneyyy/dsh-Go"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "Thysrael/Horizon",
+   "name": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "title": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "desc_en": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 24898,
+   "forks": 3195,
+   "gained": 8288,
+   "re_pushed": 0,
+   "score": 75,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 1,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+   "try": {
+    "minutes": 10,
+    "effort": "10 分钟内",
+    "level": 0,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/Thysrael/Horizon"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有中文界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包部署到客户自己的服务器/域名，收一次部署费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成在线服务，按月收使用费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "OpenBMB/MiniCPM-o",
+   "name": "MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "title": "See, listen, 与 speak while thinking 与 acting",
+   "desc_en": "See, listen, and speak while thinking and acting.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：See, listen, 与 speak while thinking 与 acting",
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "stars": 27953,
+   "forks": 2196,
+   "gained": 208,
+   "re_pushed": 0,
+   "score": 54,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 5,
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/OpenBMB/MiniCPM-o"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "要用这套能力但搞不定环境的人，卡在「只有代码没有界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "soxoj/maigret",
+   "name": "maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "title": "‍ Collect dossier 在 person 由 username 从 30K 网站",
+   "desc_en": "‍ Collect a dossier on a person by username from 30K websites",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：‍ Collect dossier 在 person 由 username 从 30K 网站",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 42766,
+   "forks": 3568,
+   "gained": 134,
+   "re_pushed": 0,
+   "score": 58,
+   "grade": "B",
+   "form": "web应用",
+   "hours": 1,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "部署一个公开 demo，让人先玩再决定买不买",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+   "try": {
+    "minutes": 10,
+    "effort": "10 分钟内",
+    "level": 0,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/soxoj/maigret"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有在线演示」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成在线服务，按月收使用费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "hatchet-dev/hatchet",
+   "name": "hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "title": "orchestration 引擎面向 background 任务, AI 智能体, 与 durable 工作流",
+   "desc_en": "An orchestration engine for background tasks, AI agents, and durable workflows",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：orchestration 引擎面向 background 任务, AI 智能体, 与 durable 工作流",
+   "lang": "Go",
+   "license": "MIT",
+   "stars": 8674,
+   "forks": 591,
+   "gained": 22,
+   "re_pushed": 0,
+   "score": 56,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 6,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/hatchet-dev/hatchet"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「没有现成案例」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "NVlabs/nanolize",
+   "name": "nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "title": "Start nano. Stay nano. Na 零代码2视频. https://discord.com/invite/dfVuTAB4GD",
+   "desc_en": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Start nano. Stay nano. Na 零代码2视频. https://discord.com/invite/dfVuTAB4GD",
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "stars": 4727,
+   "forks": 383,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 85,
+   "grade": "S",
+   "form": "引擎库",
+   "hours": 5,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "批量出素材/封面/字幕，一个晚上干完一周的量",
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+   "buyer": "做短视频的剪辑号",
+   "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/NVlabs/nanolize"
+   },
+   "hustle": {
+    "verdict": "强",
+    "hook": "做短视频的剪辑号，卡在「环境装不上」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "封装成 API 出租，按调用量收费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "51bodila/all-uncensored-ai",
+   "name": "all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "title": "你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+   "desc_en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：你的 own uncensored AI 在你的 computer 或 phone。One command checks 你的设备, picks 最好的 ranked 模型, 安装与 tunes 它在 Ollama。免费, 离线, 私密。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 9964,
+   "forks": 1104,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 80,
+   "grade": "S",
+   "form": "模型数据",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "在自己机器上跑起来，做批量处理",
+    "做成在线服务，按次或按月收费",
+    "先跑通效果，写成测评内容赚流量"
+   ],
+   "how": [
+    "准备显卡和环境",
+    "下载权重/数据",
+    "按示例脚本跑第一次推理"
+   ],
+   "gap": "做成一键安装包，环境和参数全预设好",
+   "buyer": "要跑模型但搞不定环境和参数的人",
+   "why": "要跑模型但搞不定环境和参数的人不是不会做，是懒得为这一步花两三天试错。你把「做成一键安装包，环境和参数全预设好」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "先在自己机器上跑通，摸清效果边界，再拿这个能力去接单——试错成本全在自己电脑上，不花钱。",
+   "pack": "做成一键安装包 + 中文说明书；再开代跑服务，按调用次数收。落地上就按这条走：做成一键安装包 + 中文说明书。",
+   "try": {
+    "minutes": 30,
+    "effort": "半小时左右",
+    "level": 1,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "准备显卡和环境",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/51bodila/all-uncensored-ai"
+   },
+   "hustle": {
+    "verdict": "强",
+    "hook": "要跑模型但搞不定环境和参数的人，卡在「部署门槛太高」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成一键安装包 + 中文说明书"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "按调用次数做代跑服务"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "name": "OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "title": "原生 macOS 27.3 在 OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) 带 iPadOS-grade touch 体验, boot 图片和 dual-boot guides",
+   "desc_en": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：原生 macOS 27.3 在 OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) 带 iPadOS-grade touch 体验, boot 图片和 dual-boot guides",
+   "lang": "C++",
+   "license": "NOASSERTION",
+   "stars": 4427,
+   "forks": 649,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 65,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 12,
+   "risk": "许可证不明，动手前去 README 确认一遍",
+   "suspect": "",
+   "usage": [
+    "接单时用它出初稿，客户改的是稿子不是空白页",
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "做一组前后对比图，让人一眼看出值不值",
+   "buyer": "接单的设计师和电商美工",
+   "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「做一组前后对比图，让人一眼看出值不值」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接单的设计师和电商美工，卡在「没有效果对比」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "anomalyco/blood",
+   "name": "blood",
+   "url": "https://github.com/anomalyco/blood",
+   "title": "stupidly 快速 language 面向搭建 anything",
+   "desc_en": "A stupidly fast language for building anything.",
+   "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：stupidly 快速 language 面向搭建 anything",
+   "lang": "C",
+   "license": "MIT",
+   "stars": 31616,
+   "forks": 1576,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 55,
+   "grade": "B",
+   "form": "命令行",
+   "hours": 12,
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "星速可疑：19 天涨到 31,616 星（日均 1,664），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "把每天重复的那串命令固化成脚本，一条命令出结果",
+    "批量处理文件/图片/文档，一次跑完一整个文件夹",
+    "接单代跑：客户给素材，你出结果"
+   ],
+   "how": [
+    "装好运行环境",
+    "复制作者给的命令跑一遍",
+    "把参数换成自己的文件路径"
+   ],
+   "gap": "封装成双击就能跑的脚本，把参数做成填空",
+   "buyer": "需要这套能力但装不上的人",
+   "why": "需要这套能力但装不上的人不是不会做，是懒得为这一步花两三天试错。你把「封装成双击就能跑的脚本，把参数做成填空」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "把每天要重复敲的东西固化成脚本，以后一条命令出结果；攒下来的脚本就是你自己的工具库。",
+   "pack": "做成「双击就能跑」的包 + 图文教程，一次付费长期用；再开一个代跑通道接零散单。落地上就按这条走：做成图文教程 + 现成脚本包，一次付费长期用。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "装好运行环境",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/anomalyco/blood"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "需要这套能力但装不上的人，卡在「要敲一长串参数」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成图文教程 + 现成脚本包，一次付费长期用"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑，按次收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "LewisOrton/tailremote",
+   "name": "tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "title": "fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+   "desc_en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：fas 测试 remote 桌面。0.5 MB 原生托管 (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale 和 LAN。",
+   "lang": "C",
+   "license": "AGPL-3.0",
+   "stars": 20815,
+   "forks": 1706,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 49,
+   "grade": "C",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "星速可疑：29 天涨到 20,815 星（日均 717），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "写一层傻瓜封装，两行代码出结果",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「写一层傻瓜封装，两行代码出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/LewisOrton/tailremote"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "接外包时缺一个现成轮子的人，卡在「接口太难调」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "mattpocock/skills",
+   "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Panniantong/Agent-Reach",
+   "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "bytedance/deer-flow",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "KeygraphHQ/shannon",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "walidboulanouar/freefall",
+   "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "wrong-nebula/sculta",
+   "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "the-shop/mitnc",
+   "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "google/or-tools",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "reason": "6 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "anhao/ai-pose-gallery-zh",
+   "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "sergebulaev/linkedin-skills",
+   "reason": "5 天前（2026-12-27）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "21ar/open-ui",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "desc": ""
+  },
+  {
+   "full_name": "RitOnchain/awesome-claude-trading",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "desc": ""
+  },
+  {
+   "full_name": "Gamer92000/echo-dot-assist",
+   "reason": "6 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 24108,
+  "strong": 2,
+  "avg_score": 63.5,
+  "quick": 2,
+  "nocode": 2,
+  "noinstall": 0
+ },
+ "built_at": "2027-01-01T01:36:01",
+ "asof": "01:36"
+}
