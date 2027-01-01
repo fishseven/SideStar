@@ -1,0 +1,1102 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 33835,
+    "forks": 5996,
+    "watchers": 191,
+    "open_issues": 37,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "aof",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2027-01-01T17:45:54Z",
+    "updated_at": "2027-01-01T17:48:05Z",
+    "size_kb": 380288,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 9499,
+    "since": "weekly",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 1357.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 7,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-31",
+    "_re_pushed": 2,
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "owner": "0x0funky",
+    "owner_type": "User",
+    "name": "agent-sprite-forge",
+    "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+    "lang": "Python",
+    "stars": 16554,
+    "forks": 1345,
+    "watchers": 54,
+    "open_issues": 8,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "2d-game",
+     "agent-skills",
+     "antigravity",
+     "claude-code",
+     "claude-skills",
+     "codex",
+     "game-assets",
+     "game-development",
+     "gamedev",
+     "gemini",
+     "godot",
+     "grok",
+     "grok-build",
+     "pixel-art",
+     "sprite-animation",
+     "sprite-generator",
+     "spritesheet",
+     "tilemap"
+    ],
+    "created_at": "2026-04-23T20:52:52Z",
+    "pushed_at": "2027-01-01T17:08:08Z",
+    "updated_at": "2027-01-01T17:48:19Z",
+    "size_kb": 216228,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://asf.suixu.ai",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "default_branch": "main",
+    "gained": 8531,
+    "since": "weekly",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 1218.7142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-26",
+    "seen_last": "2026-12-26",
+    "analy": {
+     "zh": "智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot 与 Tiled。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot 与 Tiled。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "owner": "Panniantong",
+    "owner_type": "User",
+    "name": "Agent-Reach",
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "lang": "Python",
+    "stars": 132098,
+    "forks": 11861,
+    "watchers": 390,
+    "open_issues": 340,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-infrastructure",
+     "ai-agent",
+     "ai-search",
+     "automation",
+     "bilibili",
+     "claude-code",
+     "cli",
+     "cursor",
+     "free-api",
+     "llm-tools",
+     "mcp",
+     "python",
+     "reddit-scraper",
+     "twitter-scraper",
+     "web-scraper",
+     "xiaohongshu",
+     "youtube-transcript"
+    ],
+    "created_at": "2026-02-24T02:10:24Z",
+    "pushed_at": "2026-12-28T09:25:09Z",
+    "updated_at": "2027-01-01T17:43:36Z",
+    "size_kb": 3625,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://agent-reach.ai",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "default_branch": "main",
+    "gained": 8475,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 1210.7142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-28",
+    "seen_last": "2026-12-28",
+    "_re_pushed": 5,
+    "analy": {
+     "zh": "Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "owner_type": "User",
+    "name": "Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 25208,
+    "forks": 3232,
+    "watchers": 85,
+    "open_issues": 16,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "aggregator",
+     "feishu-bot",
+     "llm",
+     "mcp",
+     "news",
+     "openclaw",
+     "personal-assistant",
+     "python",
+     "webhook"
+    ],
+    "created_at": "2026-02-20T08:22:45Z",
+    "pushed_at": "2027-01-01T14:28:52Z",
+    "updated_at": "2027-01-01T17:47:59Z",
+    "size_kb": 20419,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.horizon1123.top",
+    "url": "https://github.com/Thysrael/Horizon",
+    "default_branch": "main",
+    "gained": 8402,
+    "since": "weekly",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1200.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-25",
+    "seen_last": "2027-01-01",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "owner": "Gamer92000",
+    "owner_type": "User",
+    "name": "echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "stars": 4901,
+    "forks": 435,
+    "watchers": 33,
+    "open_issues": 153,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "assist",
+     "echo-dot",
+     "esphome-api",
+     "home-assistant",
+     "music-assistant",
+     "sendspin",
+     "voice-assistant"
+    ],
+    "created_at": "2026-09-21T22:04:22Z",
+    "pushed_at": "2026-12-31T16:03:17Z",
+    "updated_at": "2027-01-01T17:44:33Z",
+    "size_kb": 20951,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "default_branch": "main",
+    "gained": 1532,
+    "since": "weekly",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 218.85714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-26",
+    "seen_last": "2026-12-26",
+    "analy": {
+     "zh": "Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) 变成本地 Home 助手语音 satellites。Keeps Amazon's mic processing 与 wake word 引擎, replaces Alexa 带小巧 C daemon speaking ESPHome 或 Wyoming。Multiroom 音乐 via 音乐助手, Bluetooth speaker 与代理, 无云端。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) 变成本地 Home 助手语音 satellites。Keeps Amazon's mic processing 与 wake word 引擎, replaces Alexa 带小巧 C daemon speaking ESPHome 或 Wyoming。Multiroom 音乐 via 音乐助手, Bluetooth speaker 与代理, 无云端。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "DavidHDev/react-bits",
+    "owner": "DavidHDev",
+    "owner_type": "User",
+    "name": "react-bits",
+    "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "lang": "JavaScript",
+    "stars": 56400,
+    "forks": 2947,
+    "watchers": 158,
+    "open_issues": 10,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "3d",
+     "animations",
+     "component-library",
+     "components",
+     "components-library",
+     "components-react",
+     "css-animations",
+     "javascript",
+     "react",
+     "react-components",
+     "reactjs",
+     "tailwind",
+     "tailwindcss",
+     "ui-components",
+     "ui-library",
+     "web"
+    ],
+    "created_at": "2024-08-06T06:54:54Z",
+    "pushed_at": "2027-01-01T07:48:31Z",
+    "updated_at": "2027-01-01T17:48:06Z",
+    "size_kb": 604100,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reactbits.dev",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "default_branch": "main",
+    "gained": 374,
+    "since": "daily",
+    "source": "trending",
+    "score": 45,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "web应用",
+    "velocity": 374.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "animated, interactive, 与可自定义 React 和 Next.js 组件面向搭建 standout 网页 products 与 experiences的largest 开源库。为humans 与 AI 智能体打造。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：animated, interactive, 与可自定义 React 和 Next.js 组件面向搭建 standout 网页 products 与 experiences的largest 开源库。为humans 与 AI 智能体打造。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "t8y2/motty",
+    "owner": "t8y2",
+    "owner_type": "User",
+    "name": "motty",
+    "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "lang": "Go",
+    "stars": 6787,
+    "forks": 619,
+    "watchers": 12,
+    "open_issues": 700,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "ai-assistant",
+     "docker",
+     "golang",
+     "homelab",
+     "nas",
+     "native",
+     "port-forwarding",
+     "rdp",
+     "self-hosted",
+     "sftp",
+     "ssh",
+     "ssh-client",
+     "terminal",
+     "viva",
+     "vnc",
+     "web-terminal"
+    ],
+    "created_at": "2026-10-22T09:56:24Z",
+    "pushed_at": "2027-01-01T15:49:42Z",
+    "updated_at": "2027-01-01T17:48:03Z",
+    "size_kb": 67648,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://motty.page",
+    "url": "https://github.com/t8y2/motty",
+    "default_branch": "main",
+    "gained": 160,
+    "since": "daily",
+    "source": "trending",
+    "score": 74,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 160.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "第一次配置劝退",
+     "change": "内置 3 套成品模板，省掉从空白开始那一步",
+     "buyer": "手上有客户、缺一个能演示的东西的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "SSH, SFTP, port forwarding, VNC/RDP, AI 助手与 MCP 在 one 原生窗口 — Go 桌面应用在 Viva, 无 webview。Also 运行在 browser via Docker。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：SSH, SFTP, port forwarding, VNC/RDP, AI 助手与 MCP 在 one 原生窗口 — Go 桌面应用在 Viva, 无 webview。Also 运行在 browser via Docker。",
+     "gap": "内置 3 套成品模板，省掉从空白开始那一步",
+     "buyer": "手上有客户、缺一个能演示的东西的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "AlexsJones/llmfit",
+    "owner": "AlexsJones",
+    "owner_type": "User",
+    "name": "llmfit",
+    "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "lang": "Rust",
+    "stars": 42368,
+    "forks": 2808,
+    "watchers": 116,
+    "open_issues": 90,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "gguf",
+     "llm",
+     "localai",
+     "mlx",
+     "skill",
+     "unsloth"
+    ],
+    "created_at": "2026-02-15T16:11:31Z",
+    "pushed_at": "2027-01-01T07:20:56Z",
+    "updated_at": "2027-01-01T17:46:17Z",
+    "size_kb": 43336,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "default_branch": "main",
+    "gained": 37,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 37.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-14",
+    "seen_last": "2026-12-14",
+    "analy": {
+     "zh": "模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "azakhary/humanoit",
+    "owner": "azakhary",
+    "owner_type": "User",
+    "name": "humanoit",
+    "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "lang": "JavaScript",
+    "stars": 9414,
+    "forks": 1368,
+    "watchers": 47,
+    "open_issues": 15,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-12-15T16:09:30Z",
+    "pushed_at": "2027-01-01T08:41:41Z",
+    "updated_at": "2027-01-01T17:48:08Z",
+    "size_kb": 25731,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://humanoit.dev",
+    "url": "https://github.com/azakhary/humanoit",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 553.7647058823529,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有上手视频",
+     "change": "录一条 3 分钟上手视频，替掉所有文字说明",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-26",
+    "seen_last": "2026-12-26",
+    "analy": {
+     "zh": "开源 3D character 编辑器面向 body 与 face sculpting, strand-基于 hair grooming, garment 设计与动画",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源 3D character 编辑器面向 body 与 face sculpting, strand-基于 hair grooming, garment 设计与动画",
+     "gap": "录一条 3 分钟上手视频，替掉所有文字说明",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "owner_type": "User",
+    "name": "opensky",
+    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "lang": "JavaScript",
+    "stars": 10267,
+    "forks": 1554,
+    "watchers": 43,
+    "open_issues": 158,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "chatgpt",
+     "codex",
+     "computer-use",
+     "desktop-agent",
+     "desktop-automation",
+     "electron",
+     "gemini-live",
+     "hyprland",
+     "linux",
+     "macos",
+     "ollama",
+     "omarchy",
+     "openai-skydive",
+     "openrouter",
+     "skydive",
+     "skydive-alternative",
+     "voice-assistant",
+     "voice-control",
+     "windows"
+    ],
+    "created_at": "2026-12-14T22:23:08Z",
+    "pushed_at": "2027-01-01T15:58:25Z",
+    "updated_at": "2027-01-01T17:46:32Z",
+    "size_kb": 103519,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://saadkamal.github.io/opensky/",
+    "url": "https://github.com/saadkamal/opensky",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 603.9411764705883,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "手上有客户、缺一个能演示的东西的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-18",
+    "seen_last": "2026-12-26",
+    "analy": {
+     "zh": "面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "手上有客户、缺一个能演示的东西的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 364440,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 364440,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 228076
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 177814
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 90951
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 88557
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 86468
+   },
+   {
+    "full_name": "LadybirdBrowser/ladybird",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 73513
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 56305
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48656,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48656,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "stars": 47222,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "stars": 47222,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "stars": 43509,
+    "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "stars": 43509,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 34826
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28281,
+    "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28281,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 18074,
+    "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 18074,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "huggingface/speech-to-speech",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 14600
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13958,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13958,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "google/osv-scanner",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 12497
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10272
+   },
+   {
+    "full_name": "shinyobjectz/raea",
+    "stars": 10188,
+    "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shinyobjectz/raea",
+    "stars": 10188,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9902,
+    "reason": "6 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9902,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "stars": 9086,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "stars": 9086,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "NVIDIA/warp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9054
+   },
+   {
+    "full_name": "hatchet-dev/hatchet",
+    "stars": 9026,
+    "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "hatchet-dev/hatchet",
+    "stars": 9026,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "NVIDIA/SkillEvaluator",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 5623
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2027-01-02",
+ "archived_at": "2027-01-02T01:49:03"
+}
