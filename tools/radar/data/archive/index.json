@@ -629,7 +629,28 @@
     "azakhary/humanoit",
     "saadkamal/opensky"
    ]
+  },
+  {
+   "date": "2027-01-03",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "BitterSecurity/Decepticon",
+    "0x0funky/agent-sprite-forge",
+    "Panniantong/Agent-Reach",
+    "sergebulaev/linkedin-skills",
+    "anefzaoui/misterdownloadmanager",
+    "stanfordnlp/dspy",
+    "monicahq/monica",
+    "doorlessai/explainer-video",
+    "sai2fast/zword",
+    "zhinea/tinydroid"
+   ]
   }
  ],
- "updated_at": "2027-01-02T01:49:03"
+ "updated_at": "2027-01-03T00:41:44"
 }

@@ -298,14 +298,15 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-31",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
-   "times": 8,
-   "last": "2027-01-02",
+   "times": 9,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 33835,
+   "stars": 35002,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -1992,14 +1993,15 @@
    "first": "2026-12-26",
    "dates": [
     "2026-12-26",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
-   "times": 2,
-   "last": "2027-01-02",
+   "times": 3,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 16554,
+   "stars": 17093,
    "focus": ""
   },
   "mlflow/mlflow": {
@@ -2084,54 +2086,58 @@
   "sergebulaev/linkedin-skills": {
    "first": "2026-12-27",
    "dates": [
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-03"
    ],
-   "times": 1,
-   "last": "2026-12-27",
+   "times": 2,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 7289,
+   "stars": 10081,
    "focus": ""
   },
   "doorlessai/explainer-video": {
    "first": "2026-12-27",
    "dates": [
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-03"
    ],
-   "times": 1,
-   "last": "2026-12-27",
+   "times": 2,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 6769,
+   "stars": 8878,
    "focus": ""
   },
   "sai2fast/zword": {
    "first": "2026-12-27",
    "dates": [
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-03"
    ],
-   "times": 1,
-   "last": "2026-12-27",
+   "times": 2,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 6714,
+   "stars": 7606,
    "focus": ""
   },
   "Panniantong/Agent-Reach": {
    "first": "2026-12-28",
    "dates": [
     "2026-12-28",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
-   "times": 2,
-   "last": "2027-01-02",
+   "times": 3,
+   "last": "2027-01-03",
    "tabs": [
     "daily"
    ],
-   "stars": 132098,
+   "stars": 132556,
    "focus": ""
   },
   "HeyPuter/everything": {
@@ -2458,7 +2464,59 @@
    ],
    "stars": 6787,
    "focus": ""
+  },
+  "anefzaoui/misterdownloadmanager": {
+   "first": "2027-01-03",
+   "dates": [
+    "2027-01-03"
+   ],
+   "times": 1,
+   "last": "2027-01-03",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 29498,
+   "focus": ""
+  },
+  "stanfordnlp/dspy": {
+   "first": "2027-01-03",
+   "dates": [
+    "2027-01-03"
+   ],
+   "times": 1,
+   "last": "2027-01-03",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40325,
+   "focus": ""
+  },
+  "monicahq/monica": {
+   "first": "2027-01-03",
+   "dates": [
+    "2027-01-03"
+   ],
+   "times": 1,
+   "last": "2027-01-03",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 26836,
+   "focus": ""
+  },
+  "zhinea/tinydroid": {
+   "first": "2027-01-03",
+   "dates": [
+    "2027-01-03"
+   ],
+   "times": 1,
+   "last": "2027-01-03",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6096,
+   "focus": ""
   }
  },
- "updated_at": "2027-01-02T01:49:03"
+ "updated_at": "2027-01-03T00:41:44"
 }

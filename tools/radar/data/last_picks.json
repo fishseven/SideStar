@@ -1,5 +1,5 @@
 {
- "date": "2027-01-02",
+ "date": "2027-01-03",
  "picks": [
   {
    "full_name": "BitterSecurity/Decepticon",
@@ -8,10 +8,10 @@
    "name": "Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": 33835,
-   "forks": 5996,
-   "watchers": 191,
-   "open_issues": 37,
+   "stars": 35002,
+   "forks": 6192,
+   "watchers": 196,
+   "open_issues": 71,
    "license": "Apache-2.0",
    "license_name": "Apache License 2.0",
    "topics": [
@@ -30,9 +30,9 @@
     "pentesting"
    ],
    "created_at": "2025-06-06T12:55:02Z",
-   "pushed_at": "2027-01-01T17:45:54Z",
-   "updated_at": "2027-01-01T17:48:05Z",
-   "size_kb": 380288,
+   "pushed_at": "2027-01-02T16:40:25Z",
+   "updated_at": "2027-01-02T16:39:25Z",
+   "size_kb": 383670,
    "archived": false,
    "has_discussions": true,
    "has_wiki": true,
@@ -40,7 +40,7 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "default_branch": "main",
    "readme": "<p align=\"center\">\n<a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars.svg\" width=\"33.333%\" alt=\"GitHub stars, live count\"></picture></a\n><a href=\"benchmark/results/README.md\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score.svg\" width=\"33.333%\" alt=\"XBOW challenges solved, from the published results\"></picture></a\n><a href=\"benchmark/results/README.md#confirmed-exploit-coverage-by-web-attack-class\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes.svg\" width=\"33.333%\" alt=\"Web attack classes covered, from the published results\"></picture></a>\n</p>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<p align=\"center\">\n<a href=\"README.md\"><img src=\"https://img.shields.io/badge/English-8f292a?style=flat\" alt=\"English\"></a>\n<a href=\"README_KO.md\"><img src=\"https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-292d34?style=flat\" alt=\"한국어\"></a>\n<a href=\"README_TR.md\"><img src=\"https://img.shields.io/badge/T%C3%BCrk%C3%A7e-292d34?style=flat\" alt=\"Türkçe\"></a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\"><img src=\"https://img.shields.io/badge/Deutsch-292d34?style=flat\" alt=\"Deutsch\"></a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\"><img src=\"https://img.shields.io/badge/Espa%C3%B1ol-292d34?style=flat\" alt=\"Español\"></a>\n<a href=\"https://zdoc.app/fr/BitterSecurity/Decepticon\" title=\"Français — external automatic translation\"><img src=\"https://img.shields.io/badge/Fran%C3%A7ais-292d34?style=flat\" alt=\"Français\"></a>\n<a href=\"https://zdoc.app/ja/BitterSecurity/Decepticon\" title=\"日本語 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-292d34?style=flat\" alt=\"日本語\"></a>\n<a href=\"https://zdoc.app/pt/BitterSecurity/Decepticon\" title=\"Português — external automatic translation\"><img src=\"https://img.shields.io/badge/Portugu%C3%AAs-292d34?style=flat\" alt=\"Português\"></a>\n<a href=\"https://zdoc.app/ru/BitterSecurity/Decepticon\" title=\"Русский — external automatic translation\"><img src=\"https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-292d34?style=flat\" alt=\"Русский\"></a>\n<a href=\"https://zdoc.app/zh/BitterSecurity/Decepticon\" title=\"简体中文 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-292d34?style=flat\" alt=\"简体中文\"></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://decepticon.red\"><img src=\"https://img.shields.io/badge/Website-a73135?style=flat\" alt=\"Website\"></a>\n<a href=\"https://docs.decepticon.red\"><img src=\"https://img.shields.io/badge/Docs-30363d?style=flat&amp;logo=readthedocs&amp;logoColor=white\" alt=\"Docs\"></a>\n<a href=\"https://discord.gg/TZUYsZgrRG\"><img src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FTZUYsZgrRG%3Fwith_counts%3Dtrue&amp;query=%24.approximate_member_count&amp;label=Discord&amp;style=flat&amp;logo=discord&amp;logoColor=white&amp;color=",
-   "gained": 9499,
+   "gained": 9949,
    "since": "weekly",
    "source": "trending",
    "score": 54,
@@ -56,7 +56,7 @@
    "grade": "B",
    "grade_word": "值得研究",
    "form": "web应用",
-   "velocity": 1357.0,
+   "velocity": 1421.2857142857142,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -109,22 +109,22 @@
     "_src": "rule"
    },
    "_bucket": "",
-   "seen_times": 7,
+   "seen_times": 8,
    "seen_first": "2026-12-05",
-   "seen_last": "2026-12-31",
-   "_re_pushed": 2
+   "seen_last": "2027-01-02",
+   "_re_pushed": 1
   },
   {
    "full_name": "0x0funky/agent-sprite-forge",
    "owner": "0x0funky",
    "owner_type": "User",
    "name": "agent-sprite-forge",
-   "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+   "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
    "lang": "Python",
-   "stars": 16554,
-   "forks": 1345,
-   "watchers": 54,
-   "open_issues": 8,
+   "stars": 17093,
+   "forks": 1378,
+   "watchers": 55,
+   "open_issues": 9,
    "license": "MIT",
    "license_name": "MIT License",
    "topics": [
@@ -145,12 +145,13 @@
     "sprite-animation",
     "sprite-generator",
     "spritesheet",
-    "tilemap"
+    "tilemap",
+    "unity"
    ],
    "created_at": "2026-04-23T20:52:52Z",
-   "pushed_at": "2027-01-01T17:08:08Z",
-   "updated_at": "2027-01-01T17:48:19Z",
-   "size_kb": 216228,
+   "pushed_at": "2027-01-02T03:51:04Z",
+   "updated_at": "2027-01-02T16:41:19Z",
+   "size_kb": 215968,
    "archived": false,
    "has_discussions": false,
    "has_wiki": false,
@@ -158,7 +159,7 @@
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "default_branch": "main",
    "readme": "Languages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Français](./README.fr.md) | [Tiếng Việt](./README.vi.md) | [Türkçe](./README.tr.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge\" width=\"840\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <img src=\"./src/trending/week-1.svg\" alt=\"GitHub Trending: #1 repository of the week (1 January 2027)\" width=\"250\" height=\"55\"/>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps and playable games.</strong>\n  <br />\n  For Claude Code, Codex, Grok and Antigravity. <a href=\"#one-ai-subscription-is-enough\">One AI subscription is enough</a>, and you need no API key.\n  <br />\n  <strong>Install</strong>, then open a new session and say what you want. <a href=\"#quickstart\">Plugin and other ways</a>\n</p>\n\n```bash\nnpx skills add 0x0funky/agent-sprite-forge -g --skill \"*\" -a claude-code codex\n```\n\nhttps://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4\n\n<p align=\"center\">\n  The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound).\n  <br />\n  Claude directs, Codex paints, some moves follow a Grok clip.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.spritefusion.com/claude-pixel-art-skill?utm_source=github&amp;utm_medium=display&amp;utm_campaign=agent-sprite-forge\">\n    <img src=\"./src/sponsors/spritefusion.png\" width=\"720\" alt=\"Sprite Fusion: pixel art models for sprites and animations\" />\n  </a>\n  <br />\n  <sub>Sponsored · <a href=\"https://www.spritefusion.com/claude-pixel-art-skill?utm_source=github&amp;utm_medium=display&amp;utm_campaign=agent-sprite-forge\">Sprite Fusion</a></sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://bones.suixu.ai/?lang=en&amp;from=readme-en\"><img src=\"https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/media/src/bones/giant.webp\" alt=\"The game: a frame chooses the arm of a stone giant, a sword of light as long as the stage breaks it off, a small smith forges it, and the player is asked whether to take the new blade\" width=\"410\" /></a>\n  <a href=\"https://bones.suixu.ai/?lang=en&amp;from=readme-en\"><img src=\"https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/media/src/bones/beetle.webp\" alt=\"The second boss, a beetle with a bookcase for a shell, sends a wave of glowing ink through a ruined library in the desert; then a storm of pages breaks it apart\" width=\"410\" /></a>\n  <br />\n  <a href=\"https://bones.suixu.ai/?lang=en&amp;from=readme-en\"><strong>▶ Play the game in the film: HUNDRED BONES, in your browser</strong></a>\n  <br />\n  A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence.\n</p>\n\n<p align=\"center\">\n  <strong>Want it without the setup?</strong> We're thinking about a browser version: describe a character, get it back with all its moves. <a href=\"https://asf.suixu.ai/?from=readme-en\"><strong>Would you use it? 3 questions →</strong></a>\n  <br />\n  <strong>Using ASF in your product?</strong> We can adapt and maintain it for you. <a href=\"https://x.com/0x0funky\"><strong>Talk to us on X</strong></a> or write to <a href=\"mailto:hello@suixu.ai\"><strong>hello@suixu.ai</strong></a>.\n</p>\n\n<p align=\"center\">\n  <a href=\"#one-fight-eight-styles\">Eight styles</a> ·\n  <a href=\"#the-film-piece-by-piece\">See it move</a> ·\n  <a href=\"#one-ai-subscription-is-enough\">Which AI?</a> ·\n  <a href=\"#what-to-say\">Prompts</a> ·\n  <a href=\"#games-made-with-it\">Games</a> ·\n  <a href=\"#all-pages\">Al",
-   "gained": 8531,
+   "gained": 9273,
    "since": "weekly",
    "source": "trending",
    "score": 60,
@@ -174,7 +175,7 @@
    "grade": "B",
    "grade_word": "值得研究",
    "form": "Agent技能",
-   "velocity": 1218.7142857142858,
+   "velocity": 1324.7142857142858,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -203,11 +204,11 @@
     "hours": 6,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+   "plain": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
    "analy": {
-    "en": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
-    "zh": "智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot 与 Tiled。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot 与 Tiled。",
+    "en": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+    "zh": "智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot, Unity 与 Tiled。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能制作 2D 游戏资产: pixel art characters, spritesheets, character 动画, tile 地图, effects 与 whole 游戏你能播放在 browser。AI sprite 生成器面向 Claude 代码, 代码 x, Grok 与 Antigravity, 带导出到 Godot, Unity 与 Tiled。",
     "usage": [
      "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
      "改造成中文版，卖给不会写提示词的人",
@@ -227,9 +228,10 @@
     "_src": "rule"
    },
    "_bucket": "",
-   "seen_times": 1,
+   "seen_times": 2,
    "seen_first": "2026-12-26",
-   "seen_last": "2026-12-26"
+   "seen_last": "2027-01-02",
+   "_re_pushed": 1
   },
   {
    "full_name": "Panniantong/Agent-Reach",
@@ -238,10 +240,10 @@
    "name": "Agent-Reach",
    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "lang": "Python",
-   "stars": 132098,
-   "forks": 11861,
-   "watchers": 390,
-   "open_issues": 340,
+   "stars": 132556,
+   "forks": 11909,
+   "watchers": 391,
+   "open_issues": 347,
    "license": "MIT",
    "license_name": "MIT License",
    "topics": [
@@ -265,7 +267,7 @@
    ],
    "created_at": "2026-02-24T02:10:24Z",
    "pushed_at": "2026-12-28T09:25:09Z",
-   "updated_at": "2027-01-01T17:43:36Z",
+   "updated_at": "2027-01-02T16:37:54Z",
    "size_kb": 3625,
    "archived": false,
    "has_discussions": false,
@@ -274,7 +276,7 @@
    "url": "https://github.com/Panniantong/Agent-Reach",
    "default_branch": "main",
    "readme": "\n<h1 align=\"center\">👁️ Agent Reach</h1>\n\n<p align=\"center\">\n  <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong>\n</p>\n\n<p align=\"center\">\n  免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br>\n  用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装）\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24387\" alt=\"Trendshift GitHub Trending #1 Repository of the Day\"></a>\n  <a href=\"https://star-history.com/#Panniantong/Agent-Reach&Date\"><img src=\"https://api.star-history.com/badge?repo=Panniantong/Agent-Reach\" alt=\"Star History Rank\" width=\"196\" height=\"55\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge\" alt=\"MIT License\"></a>\n  <a href=\"https://www.python.org/\"><img src=\"https://img.shields.io/badge/Python-3.10+-green.svg?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python 3.10+\"></a>\n  <a href=\"https://github.com/Panniantong/agent-reach/stargazers\"><img src=\"https://img.shields.io/github/stars/Panniantong/agent-reach?style=for-the-badge\" alt=\"GitHub Stars\"></a>\n  <a href=\"https://x.com/iamneopan\"><img src=\"https://img.shields.io/badge/Follow-@iamneopan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white\" alt=\"Follow @iamneopan on X\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#免费本地安装\">免费本地安装</a> · <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=nav\">云端版</a>\n</p>\n\n<p align=\"center\" dir=\"ltr\">\n  <strong>简体中文</strong> &ensp;\n  <a href=\"docs/README_en.md\">English</a> &ensp;\n  <a href=\"docs/README_ja.md\">日本語</a> &ensp;\n  <a href=\"docs/README_ko.md\">한국어</a> &ensp;\n  <a href=\"docs/README_es.md\">Español</a> &ensp;\n  <a href=\"docs/README_pt-BR.md\">Português&nbsp;(Brasil)</a> &ensp;\n  <a href=\"docs/README_ar.md\">العربية</a>\n</p>\n\n<p align=\"center\">\n  💬 有问题、想要新平台、或者想看看别人怎么用？来 <a href=\"https://discord.gg/FN6hpGrYKg\">Discord 社区</a> 聊聊。\n</p>\n\n---\n\n## ❤️赞助商\n\n> [想出现在这里？](mailto:neo@agent-reach.ai)\n\n<details>\n<summary>点击展开</summary>\n\n<table>\n<tr>\n<td width=\"180\" align=\"center\"><a href=\"https://get.brightdata.com/bdenai\"><img src=\"docs/assets/sponsors/brightdata.png\" alt=\"Bright Data 亮数据\" width=\"150\"></a></td>\n<td><a href=\"https://get.brightdata.com/bdenai\">Bright Data 亮数据</a> | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求，<a href=\"https://get.brightdata.com/bdenai\">立即免费注册</a>。</td>\n</tr>\n<tr>\n<td width=\"180\" align=\"center\"><a href=\"https://www.rapidproxy.io/?ref=pann\"><img src=\"docs/assets/sponsors/rapidproxy.png\" alt=\"Rapidproxy\" width=\"150\"></a></td>\n<td><a href=\"https://www.rapidproxy.io/?ref=pann\">RapidProxy</a> 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB，<a href=\"https://www.rapidproxy.io/?ref=pann\">支持免费测试</a>。</td>\n</tr>\n<tr>\n<td width=\"180\" align=\"center\"><a href=\"https://www.browseract.ai/Agent\"><img src=\"docs/assets/sponsors/browseract.png\" alt=\"BrowserAct\" width=\"150\"></a></td>\n<td><a href=\"https://www.browseract.ai/Agent\">BrowserAct</a> 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分，<a href=\"https://www.browseract.ai/Agent\">立即免费试用</a>。</td>\n</tr>\n<tr>\n<td width=\"180\" align=\"center\"><a href=\"https://www.tencentcloud.com/act/pro/intl-openclaw?referral_code=G76Y819A&amp;lang=zh&amp;pg=\"><img src=\"docs/assets/sponsors/tencent-cloud.svg\" alt=\"腾讯云 OpenClaw\" width=\"150\"></a></td>\n<td>在腾讯云 Lighthouse 秒级部署 OpenClaw 全能助手，可通过对话丝滑接入 Age",
-   "gained": 8475,
+   "gained": 8655,
    "since": "weekly",
    "source": "trending",
    "score": 70,
@@ -290,7 +292,7 @@
    "grade": "A",
    "grade_word": "改一改能卖",
    "form": "命令行",
-   "velocity": 1210.7142857142858,
+   "velocity": 1236.4285714285713,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -349,176 +351,74 @@
     "_src": "rule"
    },
    "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-28",
-   "seen_last": "2026-12-28",
-   "_re_pushed": 5
-  },
-  {
-   "full_name": "Thysrael/Horizon",
-   "owner": "Thysrael",
-   "owner_type": "User",
-   "name": "Horizon",
-   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "lang": "Python",
-   "stars": 25208,
-   "forks": 3232,
-   "watchers": 85,
-   "open_issues": 16,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "aggregator",
-    "feishu-bot",
-    "llm",
-    "mcp",
-    "news",
-    "openclaw",
-    "personal-assistant",
-    "python",
-    "webhook"
-   ],
-   "created_at": "2026-02-20T08:22:45Z",
-   "pushed_at": "2027-01-01T14:28:52Z",
-   "updated_at": "2027-01-01T17:47:59Z",
-   "size_kb": 20419,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": true,
-   "homepage": "https://www.horizon1123.top",
-   "url": "https://github.com/Thysrael/Horizon",
-   "default_branch": "main",
-   "readme": "<div align=\"center\">\n<h1>🌅 Horizon</h1>\n\n<p><strong>Enjoy the News itself. Leave others to Horizon</strong></p>\n\n<a href=\"https://trendshift.io/repositories/22864?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-22864\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/22864?theme=dark\"/><img src=\"https://trendshift.io/api/badge/repositories/22864\" alt=\"Thysrael/Horizon | Trendshift\" width=\"250\" height=\"55\"/></picture></a>\n<a href=\"https://trendoday.com/github/trending/weekly/2026/12/28?entry=%2FThysrael%2FHorizon#entry-%2FThysrael%2FHorizon\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendoday.com/badge/github/repo/thysrael/horizon.svg?v=rank-history-4&amp;source=github-trending-weekly&amp;date=2026-12-28&amp;theme=dark\"/><img src=\"https://trendoday.com/badge/github/repo/thysrael/horizon.svg?v=rank-history-4&amp;source=github-trending-weekly&amp;date=2026-12-28\" alt=\"GitHub Trending Weekly #1 · Dec 28, 2026\" width=\"264\" height=\"54\"/></picture></a>\n<a href=\"https://hellogithub.com/repository/Thysrael/Horizon\" target=\"_blank\"><img src=\"https://abroad.hellogithub.com/v1/widgets/recommend.svg?rid=7a4b606e28e4477998d35851cf4fdddf&claim_uid=rtjnLkYT7ziQJUG\" alt=\"Featured｜HelloGitHub\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n<br>\n\n[![Latest release](https://img.shields.io/github/v/release/Thysrael/Horizon?label=Version&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thysrael/Horizon/releases/latest)\n[![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)\n[![Tool uv](https://img.shields.io/badge/Tool-uv-4B275F?style=for-the-badge&logo=uv&logoColor=white)](https://github.com/astral-sh/uv)\n[![Website](https://img.shields.io/badge/Website-Horizon-263238?style=for-the-badge&logo=homepage&logoColor=white)](https://www.horizon1123.top/)\n[![Daily](https://img.shields.io/github/actions/workflow/status/Thysrael/Horizon/deploy-docs.yml?branch=main&label=Daily&style=for-the-badge&logo=date-fns&logoColor=white)](https://thysrael.github.io/Horizon/)\n[![Commit](https://img.shields.io/github/commit-activity/m/Thysrael/Horizon?label=Commit&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thysrael/Horizon/commits/main)\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thysrael/Horizon/pulls)\n![Sources Welcome](https://img.shields.io/badge/sources-welcome-f97316?style=for-the-badge&logo=rss&logoColor=white)\n\n![Claude](https://img.shields.io/badge/Claude-f0daba?style=flat-square&logo=anthropic&logoColor=black)\n![GPT](https://img.shields.io/badge/GPT-10A37F?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTIyLjI4MTkgOS44MjExYTUuOTg0NyA1Ljk4NDcgMCAwIDAtLjUxNTctNC45MTA4IDYuMDQ2MiA2LjA0NjIgMCAwIDAtNi41MDk4LTIuOUE2LjA2NTEgNi4wNjUxIDAgMCAwIDQuOTgwNyA0LjE4MThhNS45ODQ3IDUuOTg0NyAwIDAgMC0zLjk5NzcgMi45IDYuMDQ2MiA2LjA0NjIgMCAwIDAgLjc0MjcgNy4wOTY2IDUuOTggNS45OCAwIDAgMCAuNTExIDQuOTEwNyA2LjA1MSA2LjA1MSAwIDAgMCA2LjUxNDYgMi45MDAxQTUuOTg0NyA1Ljk4NDcgMCAwIDAgMTMuMjU5OSAyNGE2LjA1NTcgNi4wNTU3IDAgMCAwIDUuNzcxOC00LjIwNTggNS45ODk0IDUuOTg5NCAwIDAgMCAzLjk5NzctMi45MDAxIDYuMDU1NyA2LjA1NTcgMCAwIDAtLjc0NzUtNy4wNzI5em0tOS4wMjIgMTIuNjA4MWE0LjQ3NTUgNC40NzU1IDAgMCAxLTIuODc2NC0xLjA0MDhsLjE0MTktLjA4MDQgNC43NzgzLTIuNzU4MmEuNzk0OC43OTQ4IDAgMCAwIC4zOTI3LS42ODEzdi02LjczNjlsMi4wMiAxLjE2ODZhLjA3MS4wNzEgMCAwIDEgLjAzOC4wNTJ2NS41ODI2YTQuNTA0IDQuNTA0IDAgMCAxLTQuNDk0NSA0LjQ5NDR6bS05LjY2MDctNC4xMjU0YTQuNDcwOCA0LjQ3MDggMCAwIDEtLjUzNDYtMy4wMTM3bC4xNDIuMDg1MiA0Ljc4MyAyLjc1ODJhLjc3MTIuNzcxMiAwIDAgMCAuNzgwNiAwbDUuODQyOC0zLjM2ODV2Mi4zMzI0YS4wODA0Lj",
-   "gained": 8402,
-   "since": "weekly",
-   "source": "trending",
-   "score": 75,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 8,
-    "demand": 14,
-    "deliver": 7,
-    "fresh": 1,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "web应用",
-   "velocity": 1200.2857142857142,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有中文界面",
-     "没有中文界面",
-     "把界面文案和按钮全翻成中文，截一套中文版演示图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有中文界面",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有在线演示",
-    "change": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "buyer_tag": "通用",
-    "deliver": "做成在线服务，按月收使用费",
-    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
-    "hours": 1,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "analy": {
-    "en": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "zh": "Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "usage": [
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
    "seen_times": 2,
-   "seen_first": "2026-12-25",
-   "seen_last": "2027-01-01",
+   "seen_first": "2026-12-28",
+   "seen_last": "2027-01-02",
    "_re_pushed": 1
   },
   {
-   "full_name": "Gamer92000/echo-dot-assist",
-   "owner": "Gamer92000",
+   "full_name": "sergebulaev/linkedin-skills",
+   "owner": "sergebulaev",
    "owner_type": "User",
-   "name": "echo-dot-assist",
-   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-   "lang": "C",
-   "stars": 4901,
-   "forks": 435,
-   "watchers": 33,
-   "open_issues": 153,
+   "name": "linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "lang": "Python",
+   "stars": 10081,
+   "forks": 1251,
+   "watchers": 41,
+   "open_issues": 34,
    "license": "MIT",
    "license_name": "MIT License",
    "topics": [
-    "assist",
-    "echo-dot",
-    "esphome-api",
-    "home-assistant",
-    "music-assistant",
-    "sendspin",
-    "voice-assistant"
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "content-engineering",
+    "linkedin",
+    "linkedin-automation",
+    "linkedin-engineering",
+    "llm-tools",
+    "openclaw-skill",
+    "personal-branding",
+    "prompt-engineering",
+    "skill-md",
+    "social-media-automation"
    ],
-   "created_at": "2026-09-21T22:04:22Z",
-   "pushed_at": "2026-12-31T16:03:17Z",
-   "updated_at": "2027-01-01T17:44:33Z",
-   "size_kb": 20951,
+   "created_at": "2026-04-14T16:35:45Z",
+   "pushed_at": "2026-12-29T11:04:26Z",
+   "updated_at": "2027-01-02T16:36:44Z",
+   "size_kb": 2327,
    "archived": false,
    "has_discussions": true,
    "has_wiki": true,
-   "homepage": "",
-   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "homepage": "https://cccrafts.ai",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
    "default_branch": "main",
-   "readme": "# echo-dot-assist\n\n**Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.**\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across\nthe room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds\nas an ESPHome device, with no YAML and no add-on.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/overview-dark.svg\">\n  <img alt=\"Inside the Echo, Amazon's microphones, audio front end and wake word engine stay. hassmic replaces the Alexa client and talks to Home Assistant, Music Assistant and Bluetooth devices. A firewall keeps the Amazon cloud out.\" src=\"docs/img/overview-light.svg\">\n</picture>\n\n> [!CAUTION]\n> **Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the\n> author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it\n> can brick the Echo. A mistake in the firewall or the updates could leave it online or open on your network. Read\n> what you run. No warranty, no support.\n\n## Supported Echos\n\n|    | Echo                         | Model  | Codename                                 | Way in                                           |\n|----|------------------------------|--------|------------------------------------------|--------------------------------------------------|\n| ✅ | Echo Dot 3rd gen (2018)      | D9N29T | [`donut`](devices/donut/README.md)       | open the case, wires on test pads                |\n| ✅ | Echo Dot 2nd gen (2016)      | RS03QR | [`biscuit`](devices/biscuit/README.md)   | micro-USB, no soldering                          |\n| ✅ | Echo 2nd gen (2017)          | XC56PY | [`radar`](devices/radar/README.md)       | open the case, solder USB to the amplifier board |\n| ✅ | Echo Show 5 1st gen (2019)   | H23K37 | [`checkers`](devices/checkers/README.md) | micro-USB, no soldering; the ring as a band on screen |\n| ✅ | Echo Show 8 1st gen (2019)   | C7H6N3 | [`crown`](devices/crown/README.md)       | micro-USB, no soldering; as checkers |\n| ✅ | Echo Show 5 2nd gen (2021)   | C76N8S | [`cronos`](devices/cronos/README.md)     | micro-USB, no soldering; as checkers |\n| ✅ | Echo Show 8 2nd gen (2021)   | A8H3N2 | [`athena`](devices/athena/README.md)     | micro-USB, no soldering (a serial-port unlock); the ring as a band on screen |\n| ✅ | Echo Input (2018)            | C1125P | [`cupcake`](devices/cupcake/README.md)   | micro-USB, no soldering; no speaker (jack or Bluetooth), one LED |\n| 🚧 | Echo Dot 5th gen (2022)      | C2N6L4 | [`cannoli`](devices/cannoli/README.md)   | open the case, solder USB to test pads; `firebreak unlock --device cannoli --overlay` roots it with this port on it, nothing to build; the guided setup (`scripts/setup.sh cannoli`) is new and has not run on a real Dot yet |\n| 🚧 | Echo Dot 5th gen with clock (2022) | C4E8S3 | [`cheesecake`](devices/cheesecake/README.md) | as the Echo Dot 5: the same pads, `firebreak unlock --device cheesecake --overlay`; the port runs on three clock Dots, its LED time display mapped dot by dot and drawn by the daemon (the time, timers, the `clock_show` action — Home Assistant entities and an action); the guided setup (`scripts/setup.sh cheesecake`) is new and has not run on a real one yet |\n| ✅ | Echo Dot 4th gen (2020)      | B7W64E | [`brownie`](devices/brownie/README.md)   | open the case, solder USB to test pads; the guided setup runs `firebreak unlock --device brownie --overlay`, which roots it with this port on it, nothing to build |\n| ✅ | Echo 4th gen (2020)          | L4S3RE | [`laser`](devices/laser/README.md)       | open the case, solder USB to test pads; as the Echo Dot 5: `firebreak unlock --device laser --overlay`, nothing to build; the port runs on at least three Echo 4s — on the first put there by the route gamer-firebreak had before, and rooted again by this rou",
-   "gained": 1532,
+   "readme": "<p align=\"center\">\n  <img src=\"assets/linkedin-skills-hero.png\" alt=\"12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed\" width=\"900\" />\n</p>\n\n# LinkedIn Marketing Skills for Claude Code and Codex\n\n<p align=\"center\">\n  <a href=\"https://github.com/hesreallyhim/awesome-claude-code\"><img src=\"https://awesome.re/mentioned-badge.svg\" alt=\"Mentioned in Awesome Claude Code\"></a>\n  <img src=\"https://img.shields.io/github/v/release/sergebulaev/linkedin-skills?color=1E40AF&label=release\" alt=\"Latest release\">\n  <img src=\"https://img.shields.io/badge/Claude_Code-Compatible-D97757?logo=anthropic&logoColor=white\" alt=\"Claude Code Compatible\">\n  <img src=\"https://img.shields.io/badge/Codex-Compatible-111827\" alt=\"Codex Compatible\">\n  <img src=\"https://img.shields.io/badge/Claude-Skills-8A63D2\" alt=\"Claude Skills\">\n  <img src=\"https://img.shields.io/badge/License-MIT-22C55E.svg\" alt=\"MIT License\">\n  <img src=\"https://img.shields.io/github/stars/sergebulaev/linkedin-skills?style=social\" alt=\"GitHub stars\">\n  <img src=\"https://img.shields.io/badge/PRs-welcome-F59E0B.svg\" alt=\"PRs Welcome\">\n</p>\n\n**Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.\n\n> **On another platform too?** The same team ships matching marketing skill bundles for [X (Twitter)](https://github.com/sergebulaev/x-skills) · [Instagram](https://github.com/sergebulaev/instagram-skills) · [YouTube](https://github.com/sergebulaev/youtube-skills) · [TikTok](https://github.com/sergebulaev/tiktok-skills) · [Threads](https://github.com/sergebulaev/threads-skills) · [Facebook](https://github.com/sergebulaev/facebook-skills). Same voice engine, same approve-before-publish flow.\n\n## Install\n\nPick whichever way you use Claude Code or Codex:\n\n### Codex CLI\n\n```bash\ncodex plugin marketplace add sergebulaev/linkedin-skills\ncodex plugin add linkedin-skills@linkedin-skills\n```\n\nTo test a local clone before publishing changes:\n\n```bash\ngit clone https://github.com/sergebulaev/linkedin-skills.git\ncd linkedin-skills\ncodex plugin marketplace add .\ncodex plugin add linkedin-skills@linkedin-skills\n```\n\n### claude.ai (web)\n\n1. Open [claude.ai](https://claude.ai) and click **Customize** in the sidebar\n2. Open the **Plugins** tab\n3. Click **Add**\n4. Choose **Add marketplace** → **Add from a repository**\n5. Paste `sergebulaev/linkedin-skills` there and sync\n6. Find the plugin under **Discover**, then click **Add**\n7. Done. The skills activate automatically when you ask about LinkedIn.\n\n> Note: Skills/Plugins require a paid Claude plan (Pro, Max, Team, or Enterprise) with code execution enabled.\n\n### Claude Desktop (Mac / Windows)\n\n1. Open Claude Desktop\n2. Click **Customize** in the left sidebar, then open the **Plugins** tab\n3. Click the **Add** dropdown at the top right and choose **Add marketplace**\n4. Select **Add from a repository**, paste `sergebulaev/linkedin-skills`, and sync\n5. Switch to the **Discover** tab and find the plugin in the list\n6. Click the **+** on the plugin card to install it\n7. Switch back to **Yours** to confirm it is listed and enabled\n8. Done. Start a new conversation and ask Claude to write a LinkedIn post.\n\n> The tab switch in steps 5 and 7 is the part that trips people: syncing a marketplace puts the plugin in the catalog (**Discover**), not in your installed list (**Yours**). The **+** in step 6 sits on the plugin card itself, not beside a section heading.\n\n### OpenClaw\n\n1. Open your OpenClaw working directory\n2. Clone the skills into it:\n   ```bash\n   git clone https://github.com/sergebulaev/linkedin-skills.git\n   ```\n3. In OpenClaw settings, add this to your system prompt:\n   ```\n   You have LinkedIn marketing skills in ./linkedin-skills/.\n   For any LinkedIn task, read the relevant skills/*/SKILL.md first.\n   Use lib/url_parser.py for URL parsing,\n    ",
+   "gained": 3072,
    "since": "weekly",
    "source": "trending",
-   "score": 65,
+   "score": 70,
    "detail": {
     "lic": 25,
-    "easy": 10,
+    "easy": 20,
     "zh": 0,
-    "demand": 20,
-    "deliver": 7,
-    "fresh": 3,
+    "demand": 14,
+    "deliver": 10,
+    "fresh": 1,
     "adj": 0
    },
    "grade": "A",
    "grade_word": "改一改能卖",
-   "form": "web应用",
-   "velocity": 218.85714285714286,
+   "form": "Agent技能",
+   "velocity": 438.85714285714283,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -538,102 +438,630 @@
    "risk": "",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有行业预设",
-    "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
-    "buyer": "要上线个小站但没预算请开发的人",
+    "gap_key": "没有打包成技能",
+    "change": "整理成可直接安装的技能包，附使用截图",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
     "buyer_tag": "通用",
-    "deliver": "连部署带教一次，做成「一天陪跑」按次收",
-    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
-    "hours": 7,
+    "deliver": "做成付费专栏的一章，当引流钩子",
+    "deliver_alt": "接企业内训，教团队把这套装上",
+    "hours": 1,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "plain": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
    "analy": {
-    "en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "zh": "Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) 变成本地 Home 助手语音 satellites。Keeps Amazon's mic processing 与 wake word 引擎, replaces Alexa 带小巧 C daemon speaking ESPHome 或 Wyoming。Multiroom 音乐 via 音乐助手, Bluetooth speaker 与代理, 无云端。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) 变成本地 Home 助手语音 satellites。Keeps Amazon's mic processing 与 wake word 引擎, replaces Alexa 带小巧 C daemon speaking ESPHome 或 Wyoming。Multiroom 音乐 via 音乐助手, Bluetooth speaker 与代理, 无云端。",
+    "en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "zh": "Claude 技能面向 LinkedIn. 12 Claude 代码与代码 x 技能写作 human-声音 ing LinkedIn posts, craft comments get noticed, 分析你的 feed, 与搭建发布 cadence, 全部从你的 terminal. 内容引擎 ering 由 Creative 内容 Crafts. MIT",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Claude 技能面向 LinkedIn. 12 Claude 代码与代码 x 技能写作 human-声音 ing LinkedIn posts, craft comments get noticed, 分析你的 feed, 与搭建发布 cadence, 全部从你的 terminal. 内容引擎 ering 由 Creative 内容 Crafts. MIT",
     "usage": [
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
+     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+     "改造成中文版，卖给不会写提示词的人",
+     "当课程或付费专栏的核心案例，边讲边演示"
     ],
     "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
+     "把技能文件放进 AI 工具的技能目录",
+     "在对话里说一句触发词",
+     "按它给的步骤走，不满意就补一句要求"
     ],
-    "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
-    "buyer": "要上线个小站但没预算请开发的人",
-    "why": "要上线个小站但没预算请开发的人不是不会做，是懒得为这一步花两三天试错。你把「做 10 个行业预设（餐饮/教培/门店），一键套用」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：连部署带教一次，做成「一天陪跑」按次收。",
+    "gap": "整理成可直接安装的技能包，附使用截图",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
+    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
     "_auto": true,
     "_src": "rule"
    },
    "_bucket": "",
    "seen_times": 1,
-   "seen_first": "2026-12-26",
-   "seen_last": "2026-12-26"
+   "seen_first": "2026-12-27",
+   "seen_last": "2026-12-27"
   },
   {
-   "full_name": "DavidHDev/react-bits",
-   "owner": "DavidHDev",
+   "full_name": "anefzaoui/misterdownloadmanager",
+   "owner": "anefzaoui",
    "owner_type": "User",
-   "name": "react-bits",
-   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-   "lang": "JavaScript",
-   "stars": 56400,
-   "forks": 2947,
-   "watchers": 158,
-   "open_issues": 10,
-   "license": "NOASSERTION",
-   "license_name": "Other",
+   "name": "misterdownloadmanager",
+   "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "lang": "Rust",
+   "stars": 29498,
+   "forks": 2383,
+   "watchers": 97,
+   "open_issues": 155,
+   "license": "GPL-3.0",
+   "license_name": "GNU General Public License v3.0",
    "topics": [
-    "3d",
-    "animations",
-    "component-library",
-    "components",
-    "components-library",
-    "components-react",
-    "css-animations",
-    "javascript",
-    "react",
-    "react-components",
-    "reactjs",
-    "tailwind",
-    "tailwindcss",
-    "ui-components",
-    "ui-library",
-    "web"
+    "bittorrent-client",
+    "debrid",
+    "download-accelerator",
+    "download-manager",
+    "downloadmanager",
+    "egui",
+    "file-downloader",
+    "gallery-dl",
+    "idm",
+    "idm-alternative",
+    "internet-download-manager",
+    "m3u8-downloader",
+    "magnet",
+    "playlist-downloader",
+    "real-debrid",
+    "rust",
+    "torrent-client",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp"
    ],
-   "created_at": "2024-08-06T06:54:54Z",
-   "pushed_at": "2027-01-01T07:48:31Z",
-   "updated_at": "2027-01-01T17:48:06Z",
-   "size_kb": 604100,
+   "created_at": "2026-10-29T01:25:19Z",
+   "pushed_at": "2027-01-02T07:23:45Z",
+   "updated_at": "2027-01-02T16:41:12Z",
+   "size_kb": 2373455,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": false,
+   "homepage": "https://misterdownloadmanager.com",
+   "url": "https://github.com/anefzaoui/misterdownloadmanager",
+   "default_branch": "main",
+   "readme": "# Mister Download Manager\n\n<p align=\"center\">\n  <img src=\"docs/images/logo.png\" alt=\"Mister Download Manager's logo\" width=\"160\">\n</p>\n\n<h3 align=\"center\">Downloads faster than IDM. Free, forever.</h3>\n\n<p align=\"center\">🌐 <a href=\"https://misterdownloadmanager.com\"><b>misterdownloadmanager.com</b></a>: the official website, with the downloads, help and news. Liked MDM? <a href=\"https://misterdownloadmanager.com/#rate\">Rate it there</a>, one to five stars.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/anefzaoui/misterdownloadmanager/releases/latest\"><img src=\"https://img.shields.io/badge/Download%20for-Windows-2a78d6?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D\" alt=\"Download for Windows\" height=\"34\"></a>\n  <a href=\"https://github.com/anefzaoui/misterdownloadmanager/releases/latest\"><img src=\"https://img.shields.io/badge/Download%20for-macOS-2a78d6?style=flat-square&logo=apple&logoColor=white\" alt=\"Download for macOS\" height=\"34\"></a>\n  <a href=\"https://github.com/anefzaoui/misterdownloadmanager/releases/latest\"><img src=\"https://img.shields.io/badge/Download%20for-Linux-2a78d6?style=flat-square&logo=linux&logoColor=white\" alt=\"Download for Linux\" height=\"34\"></a>\n</p>\n\n<p align=\"center\">\n  🧩 <b>Browser extension:</b><br>\n  <a href=\"https://addons.mozilla.org/firefox/addon/mister-download-manager/\"><img src=\"https://img.shields.io/badge/Add%20to-Firefox-2a78d6?style=flat-square&logo=firefoxbrowser&logoColor=white\" alt=\"Add to Firefox\" height=\"34\"></a>\n  <a href=\"https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp\"><img src=\"https://img.shields.io/badge/Add%20to-Chrome-2a78d6?style=flat-square&logo=googlechrome&logoColor=white\" alt=\"Add to Chrome\" height=\"34\"></a>\n  <a href=\"https://microsoftedge.microsoft.com/addons/detail/mister-download-manager/hboeebimpjfagammfmiepdadlgmoddag\"><img src=\"https://img.shields.io/badge/Add%20to-Edge-2a78d6?style=flat-square\" alt=\"Add to Edge\" height=\"34\"></a><br>\n  <sub>The Chrome Web Store version works in\n  <img src=\"docs/images/browsers/brave.png\" width=\"16\" height=\"16\" alt=\"\"> Brave,\n  <img src=\"docs/images/browsers/opera.png\" width=\"16\" height=\"16\" alt=\"\"> Opera, Vivaldi and Helium too (<a href=\"docs/browser-integration.md\">how</a>).</sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/anefzaoui/misterdownloadmanager/releases/latest\"><img src=\"docs/images/mac-luna.webp\" alt=\"Mister Download Manager on macOS in its Luna look: the categories, the toolbar and the download list\" width=\"920\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/platforms.svg\" alt=\"Runs on Windows 10 and 11, macOS, Linux (Ubuntu, Debian, Fedora, Mint, Arch, openSUSE), Android (on Google Play, or the APK) and Windows 7 SP1\" width=\"807\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/337427\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/337427/daily?language=Rust\" alt=\"Mister Download Manager on Trendshift: number 1 Rust repository of the day\" width=\"200\" height=\"44\"></a>\n  <a href=\"https://trendshift.io/repositories/337427\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/337427/weekly?language=Rust\" alt=\"Mister Download Manager on Trendshift: number 1 Rust repository of the week\" width=\"200\" height=\"44\"></a><br>\n  <a href=\"https://trendshift.io/repositories/337427\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/337427/weekly\" alt=\"Mister Download Manager on Trendshift: number 3 repository of the week, all languages\" width=\"200\" height=\"44\"></a>\n  <a href=\"https://trendshift.io/repositories/337427\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/trendsh",
+   "gained": 383,
+   "since": "daily",
+   "source": "trending",
+   "score": 54,
+   "detail": {
+    "lic": 5,
+    "easy": 14,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 2,
+    "fresh": 5,
+    "adj": 8
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 383.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有中文上手文档",
+    "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+    "buyer": "做短视频的剪辑号",
+    "buyer_tag": "视频",
+    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+    "deliver_alt": "接单代跑：客户给需求，你出结果",
+    "hours": 11,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "analy": {
+    "en": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+    "zh": "mister 下载管理器: ultimate 开源, 干净-room 下载管理器编写从零开始在 pure Rust 面向 Windows, Mac, 与 Linux",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：mister 下载管理器: ultimate 开源, 干净-room 下载管理器编写从零开始在 pure Rust 面向 Windows, Mac, 与 Linux",
+    "usage": [
+     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+    "buyer": "做短视频的剪辑号",
+    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+    "_auto": true,
+    "_src": "rule"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "stanfordnlp/dspy",
+   "owner": "stanfordnlp",
+   "owner_type": "Organization",
+   "name": "dspy",
+   "desc": "DSPy: The framework for programming—not prompting—language models",
+   "lang": "Python",
+   "stars": 40325,
+   "forks": 3735,
+   "watchers": 219,
+   "open_issues": 1050,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [],
+   "created_at": "2023-01-09T21:01:51Z",
+   "pushed_at": "2027-01-02T16:09:43Z",
+   "updated_at": "2027-01-02T16:41:06Z",
+   "size_kb": 191320,
    "archived": false,
    "has_discussions": true,
    "has_wiki": true,
-   "homepage": "https://reactbits.dev",
-   "url": "https://github.com/DavidHDev/react-bits",
+   "homepage": "https://dspy.ai",
+   "url": "https://github.com/stanfordnlp/dspy",
    "default_branch": "main",
-   "readme": "<div align=\"center\">\n  <br />\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"src/assets/logos/reactbits-gh-white.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"src/assets/logos/reactbits-gh-black.svg\">\n    <img src=\"src/assets/logos/reactbits-gh-black.svg\" alt=\"React Bits\" width=\"420\">\n  </picture>\n  <br />\n  <br />\n  <h3>Animated React components for websites people remember.</h3>\n  <p>220+ free animated components and backgrounds for React.<br />Tune them yourself, or hand them to your agent.</p>\n  <p>\n    <a href=\"https://github.com/davidhdev/react-bits/stargazers\"><img alt=\"GitHub stars\" src=\"https://img.shields.io/github/stars/davidhdev/react-bits?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b\"></a>\n    <a href=\"https://github.com/davidhdev/react-bits/blob/main/LICENSE.md\"><img alt=\"License: MIT + Commons Clause\" src=\"https://img.shields.io/badge/License-MIT%20%2B%20Commons%20Clause-27272a?style=flat&labelColor=18181b\"></a>\n  </p>\n  <p>\n    <a href=\"https://reactbits.dev/get-started/introduction\"><strong>Documentation</strong></a> ·\n    <a href=\"https://reactbits.dev/get-started/installation\"><strong>Installation</strong></a> ·\n    <a href=\"https://reactbits.dev/get-started/mcp\"><strong>MCP</strong></a> ·\n    <a href=\"https://reactbits.dev/tools\"><strong>Tools</strong></a> ·\n    <a href=\"https://pro.reactbits.dev/?utm_source=github&utm_medium=readme&utm_campaign=pro-conversion&utm_content=readme-nav\"><strong>Pro</strong></a>\n  </p>\n  <br />\n</div>\n\n<a href=\"https://reactbits.dev\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/assets/readme/hero-dark.webp\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"public/assets/readme/hero-light.webp\">\n    <img src=\"public/assets/readme/hero-light.webp\" alt=\"A grid of React Bits components: Topography, Fluid Glass, Liquid Chrome, Circular Gallery, Strands, Gradient ASCII, Split Text, Ballpit, Metallic Paint, Light Tunnel, Profile Card and Laser Flow\" width=\"100%\">\n  </picture>\n</a>\n\n## What's inside\n\nEvery component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind.\n\n| Category                                                   | Count | What you'll find                                                  |\n| ---------------------------------------------------------- | ----: | ----------------------------------------------------------------- |\n| [Text Animations](https://reactbits.dev/c/text-animations) |    33 | Split text, typewriters, rotating words and scroll reveals        |\n| [Animations](https://reactbits.dev/c/animations)           |    39 | Cursor effects, hover interactions, borders and image effects     |\n| [Components](https://reactbits.dev/c/components)           |    48 | Cards, navigation, carousels and galleries                        |\n| [Micro](https://reactbits.dev/c/micro)                     |    34 | Buttons, toggles, indicators and other small interface details    |\n| [Backgrounds](https://reactbits.dev/c/backgrounds)         |    67 | Gradients, particles, grids and shader effects for whole sections |\n\n## React Bits Pro\n\n**The UI Library for Humans and AI Agents.** React Bits stays free. Pro adds animated React components, marketing blocks, app UI and full templates for Next.js and Astro. Its MCP server lets your coding agent find, preview and install components. The Agent Kit includes design skills, page prompts and recipes.\n\n<a href=\"https://pro.reactbits.dev/?utm_source=github&utm_medium=readme&utm_campaign=pro-conversion&utm_content=readme-pro\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/assets/readme/pro-dark.webp\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"public/assets/readme/pro-light.webp\">\n    <img src=\"public/assets/readme/pro-light.webp\" alt=\"React Bits Pro previews of animated components, marketing blocks, app UI, website templates and the Agent",
-   "gained": 374,
+   "readme": "<p align=\"center\">\n  <img align=\"center\" src=\"docs/docs/static/img/dspy_logo.png\" width=\"460px\" />\n</p>\n<p align=\"left\">\n\n\n## DSPy: _Programming_—not prompting—Foundation Models\n\n**Documentation:** [DSPy Docs](https://dspy.ai/)\n\n[![PyPI Downloads](https://static.pepy.tech/personalized-badge/dspy?period=monthly)](https://pepy.tech/projects/dspy)\n\n\n----\n\nDSPy is the framework for _programming—rather than prompting—language models_. It allows you to iterate fast on **building modular AI systems** and offers algorithms for **optimizing their prompts and weights**, whether you're building simple classifiers, sophisticated RAG pipelines, or Agent loops.\n\nDSPy stands for Declarative Self-improving Python. Instead of brittle prompts, you write compositional _Python code_ and use DSPy to **teach your LM to deliver high-quality outputs**. Learn more via our [official documentation site](https://dspy.ai/) or meet the community, seek help, or start contributing via this GitHub repo and our [Discord server](https://discord.gg/XCGy2WDCQB).\n\n\n## Documentation: [dspy.ai](https://dspy.ai)\n\n\n**Please go to the [DSPy Docs at dspy.ai](https://dspy.ai)**\n\n\n## Installation\n\n\n```bash\npip install dspy\n```\n\nTo install the very latest from `main`:\n\n```bash\npip install git+https://github.com/stanfordnlp/dspy.git\n```\n\nThe current LM integration uses bundled native lm15 engines, without a LiteLLM\nruntime dependency or fallback. See the [LM migration guide](docs/docs/community/normalized-lm-api-migration.md)\nfor breaking changes to provider options, custom LMs, text completions, and embeddings.\n\n\n\n## 📜 Citation & Reading More\n\nIf you're looking to understand the framework, please go to the [DSPy Docs at dspy.ai](https://dspy.ai).\n\nIf you're looking to understand the underlying research, this is a set of our papers:\n\n**[Jul'25] [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457)**       \n**[Jun'24] [Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](https://arxiv.org/abs/2406.11695)**       \n**[Oct'23] [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](https://arxiv.org/abs/2310.03714)**     \n[Jul'24] [Fine-Tuning and Prompt Optimization: Two Great Steps that Work Better Together](https://arxiv.org/abs/2407.10930)     \n[Jun'24] [Prompts as Auto-Optimized Training Hyperparameters](https://arxiv.org/abs/2406.11706)    \n[Feb'24] [Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models](https://arxiv.org/abs/2402.14207)         \n[Jan'24] [In-Context Learning for Extreme Multi-Label Classification](https://arxiv.org/abs/2401.12178)       \n[Dec'23] [DSPy Assertions: Computational Constraints for Self-Refining Language Model Pipelines](https://arxiv.org/abs/2312.13382)   \n[Dec'22] [Demonstrate-Search-Predict: Composing Retrieval & Language Models for Knowledge-Intensive NLP](https://arxiv.org/abs/2212.14024.pdf)\n\nTo stay up to date or learn more, follow [@DSPyOSS](https://twitter.com/DSPyOSS) on Twitter or the DSPy page on LinkedIn.\n\nThe **DSPy** logo is designed by **Chuyi Zhang**.\n\nIf you use DSPy or DSP in a research paper, please cite our work as follows:\n\n```\n@inproceedings{khattab2024dspy,\n  title={DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines},\n  author={Khattab, Omar and Singhvi, Arnav and Maheshwari, Paridhi and Zhang, Zhiyuan and Santhanam, Keshav and Vardhamanan, Sri and Haq, Saiful and Sharma, Ashutosh and Joshi, Thomas T. and Moazam, Hanna and Miller, Heather and Zaharia, Matei and Potts, Christopher},\n  journal={The Twelfth International Conference on Learning Representations},\n  year={2024}\n}\n@article{khattab2022demonstrate,\n  title={Demonstrate-Search-Predict: Composing Retrieval and Language Models for Knowledge-Intensive {NLP}},\n  author={Khattab, Omar and Santhanam, Keshav and Li, Xiang Lisa and Hall, David and Liang, Percy and Potts, Christopher and Zaharia, Matei},\n",
+   "gained": 364,
    "since": "daily",
    "source": "trending",
-   "score": 45,
+   "score": 54,
    "detail": {
-    "lic": 8,
+    "lic": 25,
     "easy": 20,
     "zh": 0,
-    "demand": 14,
+    "demand": 20,
     "deliver": 2,
     "fresh": 1,
+    "adj": -14
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 364.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有代码没有界面",
+    "change": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "buyer_tag": "通用",
+    "deliver": "接单代跑：客户给需求，你出结果",
+    "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+    "hours": 5,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "DSPy: The framework for programming—not prompting—language models",
+   "analy": {
+    "en": "DSPy: The framework for programming—not prompting—language models",
+    "zh": "DSPy: 框架面向 programming—not 提示词 ing—大模型",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：DSPy: 框架面向 programming—not 提示词 ing—大模型",
+    "usage": [
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品",
+     "集成进自己的项目，跳过从零写这一段"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+    "_auto": true,
+    "_src": "rule"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "monicahq/monica",
+   "owner": "monicahq",
+   "owner_type": "Organization",
+   "name": "monica",
+   "desc": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+   "lang": "PHP",
+   "stars": 26836,
+   "forks": 2741,
+   "watchers": 294,
+   "open_issues": 409,
+   "license": "AGPL-3.0",
+   "license_name": "GNU Affero General Public License v3.0",
+   "topics": [
+    "crm",
+    "family",
+    "friends",
+    "laravel",
+    "php",
+    "prm",
+    "social"
+   ],
+   "created_at": "2017-02-17T00:02:58Z",
+   "pushed_at": "2027-01-02T16:29:11Z",
+   "updated_at": "2027-01-02T16:41:11Z",
+   "size_kb": 315556,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": false,
+   "homepage": "https://www.monicahq.com",
+   "url": "https://github.com/monicahq/monica",
+   "default_branch": "main",
+   "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/github/app_dark_mode.webp\">\n    <img alt=\"The Monica dashboard of a vault, showing its timeline, favourite people and recently viewed contacts, surrounded by pandas.\" src=\"docs/github/app_light_mode.webp\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Monica</h1>\n\n<p align=\"center\">\n  <em>Monica is your open-source personal database for life.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/697?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-697\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/697\" alt=\"monicahq%2Fmonica | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/monicahq/monica?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/monicahq/monica?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/docker/pulls/library/monica?style=flat-square&color=111111&label=docker%20pulls\" alt=\"Docker pulls\">\n  <img src=\"https://img.shields.io/badge/MCP-supported-blue\" alt=\"Supports MCP\">\n  <img src=\"https://img.shields.io/badge/LICENSE-AGPL-blue\" alt=\"AGPL license\">\n</p>\n\n## Introduction\n\nMonica is an open-source personal database for documenting your life. It helps you remember the people you care about, the things you own, the experiences you live, and the knowledge you accumulate, while keeping you in control of your information.\n\nMonica started as a personal CRM. Remembering the people you care about is still at its heart. Write down a dinner with a friend once and you can find it on your vault's timeline and on their page. Keep the recipe in a note, too, so you can make it again next year.\n\n### Is Monica for you?\n\nYou can start with one birthday you keep forgetting, a list of books you lend to friends or the repair history of your bike. You don't need to design a database or connect an AI assistant.\n\nEach account belongs to one person. Adding a friend doesn't notify them. You can share a contact by link and choose what the recipient can read. They can't edit the record.\n\nWe also want couples, families, households and small organizations and communities to keep records together without giving up their private notes. Shared editing is a [goal for the people we build for](docs/STRATEGY.md#who-we-build-for), not a feature available today.\n\n### Where to start\n\nUse [the hosted service](https://my.monicahq.com) or run Monica on your own server for free. The [user guide](https://my.monicahq.com/docs) covers both options.\n\n## Main features\n\n- **Vaults** keep separate parts of your life apart, such as family, friends and work.\n- **Contacts** hold what you know about each person, laid out by templates you design.\n- **Life events** appear on the vault's timeline and on the timeline of each participant.\n- **Relationships and groups** describe how the people you know are connected.\n- **Reminders** bring back the dates that matter, by email or through another notification channel.\n- **Possessions and locations** track the things you own and the places in your life.\n- **Knowledge** keeps your notes and lists in folders.\n- **A JSON API and an MCP server** let your own scripts and AI assistants work with your data.\n\n## Documentation\n\nA running instance serves its own documentation:\n\n| Address | What it holds |\n| --- | --- |\n| `/docs` | The product guide, for people using Monica |\n| `/docs/api` | The reference of the JSON API |\n| `/docs/mcp` | The tools the MCP server offers to AI assistants |\n\nThe [documentation index](docs/README.md) connects the user guide, product strategy and engineering rules.\n\n## Contribute\n\nDo you want to lend a hand? That’s great! We accept contributions from everyone, regardless of form.\n\nHere are some of the things you can do to help.\n\n### Contribute as a commun",
+   "gained": 149,
+   "since": "daily",
+   "source": "trending",
+   "score": 40,
+   "detail": {
+    "lic": 5,
+    "easy": 20,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 2,
+    "fresh": 1,
+    "adj": -8
+   },
+   "grade": "C",
+   "grade_word": "只看不碰",
+   "form": "引擎库",
+   "velocity": 149.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档"
+   ],
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有现成案例",
+    "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "buyer_tag": "通用",
+    "deliver": "做成中文教程 + 成品包，走知识付费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 5,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+   "analy": {
+    "en": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+    "zh": "面向你的智能体的个人 CRM 与后端。Remember everything about 你的 friends, family 与 business relationships。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向你的智能体的个人 CRM 与后端。Remember everything about 你的 friends, family 与 business relationships。",
+    "usage": [
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品",
+     "集成进自己的项目，跳过从零写这一段"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+    "_auto": true,
+    "_src": "rule"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "doorlessai/explainer-video",
+   "owner": "doorlessai",
+   "owner_type": "Organization",
+   "name": "explainer-video",
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "lang": "HTML",
+   "stars": 8878,
+   "forks": 1403,
+   "watchers": 43,
+   "open_issues": 0,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill",
+    "cursor",
+    "data-visualization",
+    "explainer-video",
+    "faceless-youtube",
+    "google-antigravity",
+    "manim",
+    "mcp-server",
+    "motion-graphics",
+    "product-launch",
+    "remotion",
+    "threejs",
+    "video-generation",
+    "webgl",
+    "youtube-automation"
+   ],
+   "created_at": "2026-12-06T11:32:02Z",
+   "pushed_at": "2027-01-01T02:45:05Z",
+   "updated_at": "2027-01-02T16:39:11Z",
+   "size_kb": 300210,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "https://doorlessai.github.io/explainer-video/",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "default_branch": "main",
+   "readme": "<div align=\"center\">\n\n**🇺🇸 EN** · [🇨🇳 简中](docs/i18n/README.zh-CN.md) · [🇯🇵 日本語](docs/i18n/README.ja.md) · [🇰🇷 한국어](docs/i18n/README.ko.md) · [🇫🇷 FR](docs/i18n/README.fr.md) · [🇧🇷 PT-BR](docs/i18n/README.pt-BR.md) · [🇹🇷 TR](docs/i18n/README.tr.md) · [🇮🇩 ID](docs/i18n/README.id.md) · [🇪🇸 ES](docs/i18n/README.es.md)\n\n# Explainer Video\n\n**Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.**\n\n<p align=\"center\">\n  <a href=\"https://github.com/doorlessai/explainer-video/stargazers\"><img src=\"https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square&logo=github&color=18181b\" alt=\"GitHub Stars\" /></a>\n  <a href=\"#styles\"><img src=\"https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white\" alt=\"100+ YouTube Styles\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-16a34a?style=flat-square\" alt=\"MIT License\" /></a>\n</p>\n\n💬 **One prompt** → 🎨 **Pick from 100+ viral YouTube styles** → 🎬 **Finished 1080p MP4 (voice, captions & sound)**\n\n<br/>\n\n133 deterministic `Three.js`, `WebGL` & `Canvas` templates — **100+ inspired by top YouTube explainer channels** (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus **33 for SaaS 3D launches, CLI demos & Shorts**. Render crisp 1080p MP4s locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.\n\n[Quick Start](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2129862667384897708) · [133 Styles](#styles) · [FAQ](#faq) · [Community](#community)\n\n[**▶ Watch with Sound & Try 100+ Styles Live ↗**](https://doorlessai.github.io/explainer-video/)\n\n<br/>\n\n<a href=\"https://doorlessai.github.io/explainer-video/\">\n  <img src=\"https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp\" width=\"100%\" alt=\"Explainer Video — Official Launch Trailer\" />\n</a>\n\n</div>\n\n---\n\n## Why Explainer Video?\n\n| Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |\n| :--- | :--- | :--- | :--- |\n| **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |\n| **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |\n| **Explainer Video (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |\n\n---\n\n## Viral YouTube Styles, Recreated in Code\n\nThe signature 3D & motion aesthetics behind YouTube's biggest faceless and explainer channels — built 100% in Three.js and Canvas with zero AI video hallucinations. Click any card to preview live and grab the prompt:\n\n<table width=\"100%\">\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"https://doorlessai.github.io/explainer-video/\"><img src=\"https://doorlessai.github.io/explainer-video/cards/desktop-stickman-studio.webp\" width=\"100%\" alt=\"Desktop Stickman Animation\" /></a><br/>\n      <a href=\"styles/desktop-stickman-studio/STYLE.md\"><b>Desktop Stickman Animation</b></a><br/>\n      <sub>A stick figure steals the marquee tool and turns the tables on a very pushy cursor.</sub><br/>\n      <sub>Inspired by <a href=\"https://www.youtube.com/@alanbecker\">@alanbecker</a> (30M)</sub>\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"https://doorlessai.github.io/explainer-video/\"><img src=\"https://doorlessai.github.io/explainer-video/cards/kurzgesagt-cosmos.webp\" width=\"100%\" alt=\"Flat Vector Science Cosmos\" /></a><br/>\n      <a href=\"styles/kurzgesagt-cosmos/STYLE.md\"><b>Flat Vector Science Cosmos</b></a><br/>\n      <sub>A seaside expedition follows a beam of white light through a crystal and into a sky full of color.</sub><br/>\n      <sub>Inspired by <a href=\"https://www.youtube.com/@kurzgesagt\">@kurzgesagt</a> (25.9M)</sub>\n    </td>\n  </tr>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"https://doorlessai.github.",
+   "gained": 0,
+   "since": "created<30d",
+   "source": "search_new",
+   "score": 77,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 12,
+    "deliver": 2,
+    "fresh": 10,
+    "adj": 8
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "Agent技能",
+   "velocity": 328.81481481481484,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有效果对比",
+    "change": "做前后对比案例，让人一眼看出差别",
+    "buyer": "做短视频的剪辑号",
+    "buyer_tag": "视频",
+    "deliver": "接企业内训，教团队把这套装上",
+    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+    "hours": 5,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "analy": {
+    "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "zh": "100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+    "usage": [
+     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+     "改造成中文版，卖给不会写提示词的人"
+    ],
+    "how": [
+     "把技能文件放进 AI 工具的技能目录",
+     "在对话里说一句触发词",
+     "按它给的步骤走，不满意就补一句要求"
+    ],
+    "gap": "做前后对比案例，让人一眼看出差别",
+    "buyer": "做短视频的剪辑号",
+    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「做前后对比案例，让人一眼看出差别」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：接企业内训，教团队把这套装上。",
+    "_auto": true,
+    "_src": "rule"
+   },
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-27",
+   "seen_last": "2026-12-27"
+  },
+  {
+   "full_name": "sai2fast/zword",
+   "owner": "sai2fast",
+   "owner_type": "User",
+   "name": "zword",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "lang": "Rust",
+   "stars": 7606,
+   "forks": 976,
+   "watchers": 32,
+   "open_issues": 122,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "topics": [],
+   "created_at": "2026-12-07T06:58:03Z",
+   "pushed_at": "2026-12-28T21:30:58Z",
+   "updated_at": "2027-01-02T16:41:29Z",
+   "size_kb": 42531,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "https://zword.to/",
+   "url": "https://github.com/sai2fast/zword",
+   "default_branch": "main",
+   "readme": "<p align=\"center\">\n  <img src=\"docs/assets/zword-banner.png\" alt=\"Zword\" width=\"560\">\n</p>\n\n<p align=\"center\">\n  <strong>The reverse engineering engine built for AI agents.</strong><br>\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"License: Apache 2.0\" src=\"https://img.shields.io/badge/license-Apache%202.0-blue\"></a>\n  <img alt=\"Written in Rust\" src=\"https://img.shields.io/badge/written%20in-Rust-orange\">\n  <img alt=\"MCP server\" src=\"https://img.shields.io/badge/MCP-native-black\">\n  <img alt=\"Platforms\" src=\"https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey\">\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\">Quick start</a> ·\n  <a href=\"#desktop-preview\">Desktop preview</a> ·\n  <a href=\"#use-it-from-your-agent\">Agents</a> ·\n  <a href=\"#use-it-from-the-terminal\">Terminal</a> ·\n  <a href=\"#what-it-reads\">Formats</a> ·\n  <a href=\"#benchmarks\">Benchmarks</a> ·\n  <a href=\"#documentation\">Docs</a>\n</p>\n\n---\n\nZword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.\n\nThe engine ships with `zword` for the terminal and scripts, and `zword-mcp`, an MCP server that many agents can share at once. The optional [desktop preview](#desktop-preview) uses the same server.\n\n## Why Zword\n\n**⚡ Whole-binary speed.** Zword decompiles every function in a 13,000-function binary in under 8 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 23 seconds, and not one failed.\n\n**🧠 Built for agents from day one.** MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge functions fit a model's context. Many agents can share one server, and an interrupted sweep picks up where it stopped.\n\n**🔍 Answers you can trust.** Every answer says what was read directly from the file and what was inferred. Each function carries an explicit `complete` or `partial` status, and pseudocode cites the original instructions. On every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries.\n\n**📖 Pseudocode people actually read.** Measured function by function against Ghidra 12.2, Zword's output wins **63 to 17**, with 24 ties. It has 15% fewer `goto`s, 84% fewer unknown values and no `DAT_` placeholder names. It names imports, strings and globals, prints recovered struct definitions, and infers `void` returns.\n\n**📦 Goes where the code lives.** Zword works inside IPSWs, kernelcaches, dyld shared caches, APKs, IPAs, disk images and console packages. It keeps each piece's original coordinates, so every answer points back to the exact bytes.\n\n**🦀 Self-contained Rust.** No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.\n\n## Benchmarks\n\n### Accuracy: highest DecBench Union score among traditional decompilers\n\n<p align=\"center\">\n  <img src=\"docs/assets/zword-decbench.png\" alt=\"DecBench Union scores with Zword 0.2.5 scored from C alone. Sample set — Zword 38.4%, Kuna 35.2%, angr 32.0%, IDA Pro 30.8%, Binary Ninja 28.0%, Ghidra 26.4%. Unoptimized — Zword 60.4%, Kuna 51.4%, IDA Pro 49.1%, angr 47.5%, Binary Ninja 37.9%, Ghidra 37.5%. Optimized — Zword 41.4%, Kuna 37.3%, IDA Pro 37.0%, angr 36.9%, Ghidra 31.5%, Binary Ninja 30.7%.\" width=\"900\">\n</p>\n\n[DecBench](https://decbench.com) compares decompiled functions with their known source. It checks control flow, variable types against debug information, and whether the C recompiles to the same bytes. A function counts toward the **Union** score if it matches perfectly on at least one of those checks.\n\nZword 0.2.5 ",
+   "gained": 0,
+   "since": "created<30d",
+   "source": "search_new",
+   "score": 71,
+   "detail": {
+    "lic": 25,
+    "easy": 14,
+    "zh": 0,
+    "demand": 18,
+    "deliver": 4,
+    "fresh": 10,
     "adj": 0
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "引擎库",
+   "velocity": 292.53846153846155,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "环境装不上",
+    "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+    "buyer": "接外包时缺一个现成轮子的人",
+    "buyer_tag": "通用",
+    "deliver": "封装成 API 出租，按调用量收费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 8,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "analy": {
+    "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "zh": "面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+    "usage": [
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品",
+     "集成进自己的项目，跳过从零写这一段"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+    "buyer": "接外包时缺一个现成轮子的人",
+    "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+    "_auto": true,
+    "_src": "rule"
+   },
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-12-27",
+   "seen_last": "2026-12-27"
+  },
+  {
+   "full_name": "zhinea/tinydroid",
+   "owner": "zhinea",
+   "owner_type": "User",
+   "name": "tinydroid",
+   "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "lang": "Rust",
+   "stars": 6096,
+   "forks": 639,
+   "watchers": 21,
+   "open_issues": 145,
+   "license": "NOASSERTION",
+   "license_name": "Other",
+   "topics": [
+    "adb",
+    "android",
+    "android-emulator",
+    "arm64",
+    "emulator",
+    "jit",
+    "lightweight",
+    "low-memory",
+    "rust",
+    "webassembly"
+   ],
+   "created_at": "2026-12-28T04:20:34Z",
+   "pushed_at": "2027-01-02T16:40:28Z",
+   "updated_at": "2027-01-02T16:41:32Z",
+   "size_kb": 5761,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": false,
+   "homepage": "https://tinydroid.biome.id",
+   "url": "https://github.com/zhinea/tinydroid",
+   "default_branch": "main",
+   "readme": "<p align=\"center\">\n  <img src=\"assets/banner.svg\" alt=\"Tinydroid: an entire Android emulator in 50 MB of RAM\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-free%20for%20personal%20use-2747FF\" alt=\"License: free for personal use\"></a>\n  <img src=\"https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20browser-2747FF\" alt=\"Runs on Windows, macOS, Linux and in the browser\">\n  <img src=\"https://img.shields.io/badge/Android-11%20(API%2030)-2747FF\" alt=\"Android 11, API 30\">\n</p>\n\n> [!WARNING]\n> Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.\n\n**The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.**\n\nTinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.\n\nSo it is not an emulator. It is a compatibility layer, like [Wine](https://www.winehq.org), but for Android apps.\n\n| [Markor](https://f-droid.org/packages/net.gsantner.markor/) open on Android 11 | Android Studio's emulator | Tinydroid |\n|---|---|---|\n| Memory | 2,962 MB | 6 MB |\n| On the disk | 3.2 GB | 120 MB |\n| Virtualization | needed to be fast | not needed |\n\nAn app that somebody is using takes more than one that waits: 25 MB on average over 84 open-source apps, Android included. [How this was measured](docs/usage.md#measurements)\n\nIt is experimental. Most of the open-source apps we tried work, some do not: see [what works](#what-works).\n\n**Tinydroid must not be used for botting, mass account creation, cheating or any other kind of abuse.** That is why it runs [one device per computer](#one-device-per-computer), and no setting changes that.\n\n## Get it\n\nTinydroid is free for personal use and for developers who work alone, also for apps that they sell. Companies need a [paid license](#license).\n\n**Windows** (64-bit, Windows 10 1803 or newer): download the ZIP from [Releases](https://github.com/zhinea/tinydroid/releases), unpack it, run `tinydroid-v<version>.exe` and drag an APK into the window. The program is not signed, so Windows may warn that the publisher is unknown, and Windows Defender may flag the download. [Why, and how to check](docs/usage.md#a-virus-warning).\n\n**macOS** (11 or newer): download the ZIP for your processor from the same place, `arm64` for Apple silicon or `x86_64` for Intel. The program is not signed, so macOS has to be told once that you trust it. [How to start it](docs/usage.md#macos)\n\n**Linux** (x86-64): unpack the `.tar.xz` from the same place, run `./tinydroid` and drag an APK into the window. [Build it](docs/building.md) yourself for ARM64. [More about it](docs/usage.md#linux)\n\n**Browser**: the same runtime as WebAssembly, slower, without a JIT. See [building.md](docs/building.md).\n\nOnce a day the packages report how well Tinydroid ran, which apps crashed, and what kind of computer it runs on. The home screen says so before anything is sent. [What is sent, and how to turn it off](docs/privacy.md)\n\n## For app developers\n\n    adb connect localhost:5555\n    adb install app-debug.apk\n    adb logcat\n\nAndroid Studio, Gradle, Flutter and React Native find the device like any other. On Linux, start it with `--adb` for that. `logcat`, `am instrument`, `run-as`, `forward` and `reverse` work, and your app reaches the computer as `10.0.2.2`, as in the official emulator. Only a debugger (JDWP) is missing so far. [More about adb](docs/usage.md#developing-with-adb)\n\n## How it fits into 50 MB\n\nEmulators run a whole phone: a kernel, its drivers, some hundred processes. Tinydroid leaves the phone away and keeps what apps see of it.\n\n- **One process.** The framework of AOSP 11 runs on an own virtual machine for DEX code with a JIT, next to the app.\n- **ARM64 libraries** are ",
+   "gained": 0,
+   "since": "created<30d",
+   "source": "search_new",
+   "score": 47,
+   "detail": {
+    "lic": 8,
+    "easy": 14,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 7,
+    "fresh": 10,
+    "adj": -12
    },
    "grade": "C",
    "grade_word": "只看不碰",
    "form": "web应用",
-   "velocity": 374.0,
+   "velocity": 1219.2,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -657,459 +1085,22 @@
     "没有一键部署"
    ],
    "risk": "许可证不明，动手前去 README 确认一遍",
-   "suspect": "",
+   "suspect": "星速可疑：5 天涨到 6,096 星（日均 1,219），先观察一周看有没有真实用户再动手",
    "pitch": {
-    "gap_key": "出东西了带不走",
-    "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
-    "buyer": "要上线个小站但没预算请开发的人",
+    "gap_key": "没有在线演示",
+    "change": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "想有个自己工具但不会写代码的人",
     "buyer_tag": "通用",
-    "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
-    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
-    "hours": 5,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-   "analy": {
-    "en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-    "zh": "animated, interactive, 与可自定义 React 和 Next.js 组件面向搭建 standout 网页 products 与 experiences的largest 开源库。为humans 与 AI 智能体打造。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：animated, interactive, 与可自定义 React 和 Next.js 组件面向搭建 standout 网页 products 与 experiences的largest 开源库。为humans 与 AI 智能体打造。",
-    "usage": [
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
-    "buyer": "要上线个小站但没预算请开发的人",
-    "why": "要上线个小站但没预算请开发的人不是不会做，是懒得为这一步花两三天试错。你把「加一个一键导出（图/PDF/Excel），让人能直接拿去用」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：换成客户自己的数据跑一遍，按场景收定制费。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
-  },
-  {
-   "full_name": "t8y2/motty",
-   "owner": "t8y2",
-   "owner_type": "User",
-   "name": "motty",
-   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-   "lang": "Go",
-   "stars": 6787,
-   "forks": 619,
-   "watchers": 12,
-   "open_issues": 700,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "topics": [
-    "ai-assistant",
-    "docker",
-    "golang",
-    "homelab",
-    "nas",
-    "native",
-    "port-forwarding",
-    "rdp",
-    "self-hosted",
-    "sftp",
-    "ssh",
-    "ssh-client",
-    "terminal",
-    "viva",
-    "vnc",
-    "web-terminal"
-   ],
-   "created_at": "2026-10-22T09:56:24Z",
-   "pushed_at": "2027-01-01T15:49:42Z",
-   "updated_at": "2027-01-01T17:48:03Z",
-   "size_kb": 67648,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "https://motty.page",
-   "url": "https://github.com/t8y2/motty",
-   "default_branch": "main",
-   "readme": "<div align=\"center\">\n  <p>English | <a href=\"README.zh-CN.md\">简体中文</a> | <a href=\"README.ja.md\">日本語</a> | <a href=\"README.ru.md\">Русский</a></p>\n\n  <p>\n    <a href=\"https://qm.qq.com/cgi-bin/qm/qr?k=&group_code=1131573299\"><img src=\"assets/badge-qq.svg\" alt=\"QQ 群 1131573299\" /></a>\n    <a href=\"https://docs.qq.com/doc/DVXBGYnFFdm9UWkVP\"><img src=\"assets/badge-wechat.svg\" alt=\"微信群\" /></a>\n    <a href=\"https://discord.gg/6s5tn9H4p2\"><img src=\"assets/badge-discord.svg\" alt=\"Discord\" /></a>\n    <a href=\"https://linux.do/t/topic/3086528/1\"><img src=\"assets/badge-linuxdo.svg\" alt=\"LINUX DO Community\" /></a>\n    <a href=\"https://hub.docker.com/r/t8y2/motty-web\"><img src=\"assets/badge-docker.svg\" alt=\"Docker Hub: t8y2/motty-web\" /></a>\n  </p>\n\n  <p>\n    <a href=\"https://hellogithub.com/repository/t8y2/motty\" target=\"_blank\"><img src=\"https://api.hellogithub.com/v1/widgets/recommend.svg?rid=fbc1633f6fa949a5bd4e360f16e2bb68&amp;claim_uid=p0UjnC1TLtyvWSx&amp;theme=neutral\" alt=\"Featured｜HelloGitHub\" width=\"250\" height=\"54\" /></a>\n    <a href=\"https://trendshift.io/repositories/324140?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-324140\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/324140/daily?language=Go\" alt=\"t8y2%2Fmotty | Trendshift\" width=\"250\" height=\"55\" /></a>\n    <a href=\"https://atomgit.com/t8y2/motty\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://atomgit.com/t8y2/motty/star/new_badge.svg\" alt=\"AtomGit G-Star\" width=\"250\" height=\"54\" /></a>\n  </p>\n\n  <p>\n    <a href=\"assets/readme-hero.png\"><img src=\"assets/readme-hero.png\" width=\"900\" alt=\"Motty running a real session: the SFTP panel, a shell tailing a log, and the AI assistant's answer\" /></a>\n  </p>\n  <p><sub>A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal.</sub></p>\n</div>\n\nMotty is a desktop SSH client. The terminal, the SFTP panel, port forwards,\nremote desktops and an AI assistant share one window, so a session does not\nneed a second app for files or a browser tab for a screen. A browser build also\nruns from a Docker image, for a NAS, a headless server or any machine where you\nwould rather not install a desktop app.\n\nThe full documentation lives at <https://motty.page/en/docs>; this file covers\nthe project, the packages and how to build it.\n\n## Sponsors\n\n<table>\n  <tr>\n    <td align=\"center\" valign=\"middle\" width=\"200\">\n      <a href=\"https://www.infistar.cc/register?aff=K5XPAUYA&ref_source=link\"><img src=\"assets/sponsor-infistar-card.png\" alt=\"Infistar\" width=\"175\" /></a>\n    </td>\n    <td>\n      Infistar puts Claude, GPT, Gemini, Grok, DeepSeek and 200+ other models behind one key: official\n      channels and 100% official models, down to 0.1% of list price, with a thousand routes switched\n      automatically and the recommendation of 100+ top open-source projects. Motty users get ¥5 of credit\n      by registering through this link; in Motty, choose “无限星河AI（Infistar）” under\n      Settings → AI assistant → Add provider.\n      <a href=\"https://www.infistar.cc/register?aff=K5XPAUYA&ref_source=link\">Visit Infistar</a>\n    </td>\n  </tr>\n</table>\n\n## Screenshots\n\n<table>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"assets/readme-hosts.png\"><img src=\"assets/readme-hosts.png\" alt=\"Host list with groups, tags and colours\" /></a>\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"assets/readme-sftp-light.png\"><img src=\"assets/readme-sftp-light.png\" alt=\"The SFTP file panel beside the shell, in the light appearance\" /></a>\n    </td>\n  </tr>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"assets/readme-forward-light.png\"><img src=\"assets/readme-forward-light.png\" alt=\"Port forwards as a table of rules, in the light appearance\" /></a>\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"assets/readme-monitor.png\"><img src=\"assets/readme-monitor.png\" alt=\"A split terminal beside ",
-   "gained": 160,
-   "since": "daily",
-   "source": "trending",
-   "score": 74,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 4,
-    "fresh": 5,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "web应用",
-   "velocity": 160.0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "第一次配置劝退",
-    "change": "内置 3 套成品模板，省掉从空白开始那一步",
-    "buyer": "手上有客户、缺一个能演示的东西的人",
-    "buyer_tag": "通用",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
-    "hours": 5,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-   "analy": {
-    "en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-    "zh": "SSH, SFTP, port forwarding, VNC/RDP, AI 助手与 MCP 在 one 原生窗口 — Go 桌面应用在 Viva, 无 webview。Also 运行在 browser via Docker。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：SSH, SFTP, port forwarding, VNC/RDP, AI 助手与 MCP 在 one 原生窗口 — Go 桌面应用在 Viva, 无 webview。Also 运行在 browser via Docker。",
-    "usage": [
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "内置 3 套成品模板，省掉从空白开始那一步",
-    "buyer": "手上有客户、缺一个能演示的东西的人",
-    "why": "手上有客户、缺一个能演示的东西的人不是不会做，是懒得为这一步花两三天试错。你把「内置 3 套成品模板，省掉从空白开始那一步」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
-  },
-  {
-   "full_name": "AlexsJones/llmfit",
-   "owner": "AlexsJones",
-   "owner_type": "User",
-   "name": "llmfit",
-   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
-   "lang": "Rust",
-   "stars": 42368,
-   "forks": 2808,
-   "watchers": 116,
-   "open_issues": 90,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "gguf",
-    "llm",
-    "localai",
-    "mlx",
-    "skill",
-    "unsloth"
-   ],
-   "created_at": "2026-02-15T16:11:31Z",
-   "pushed_at": "2027-01-01T07:20:56Z",
-   "updated_at": "2027-01-01T17:46:17Z",
-   "size_kb": 43336,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": true,
-   "homepage": "",
-   "url": "https://github.com/AlexsJones/llmfit",
-   "default_branch": "main",
-   "readme": "# llmfit\n\n<p align=\"center\">\n  <img src=\"assets/icon.svg\" alt=\"llmfit icon\" width=\"128\" height=\"128\">\n</p>\n\n<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh.md\">中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml\"><img src=\"https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://crates.io/crates/llmfit\"><img src=\"https://img.shields.io/crates/v/llmfit.svg\" alt=\"Crates.io\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"License\"></a>\n  <a href=\"https://about.signpath.io\"><img src=\"https://img.shields.io/badge/SignPath-signed-brightgreen?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTEwLjA2NyA0LjU2N2wtNC43MzQgNC43MzMtMS40LTEuNGExIDEgMCAwIDAtMS40MTQgMS40MTRsMi4xIDIuMWExIDEgMCAwIDAgMS40MTQgMGw1LjQ0LTUuNDRhMSAxIDAgMCAwLTEuNDE0LTEuNDE0eiIvPjwvc3ZnPg==\" alt=\"Signed with SignPath\"></a>\n</p>\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/21325?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21325\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/21325\" alt=\"AlexsJones%2Fllmfit | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\nFind out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations.\n\n**🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it.** Point llmfit at a Kubernetes cluster (`llmfit cluster init --kubernetes`), a Ray dashboard, or a hand-written `cluster.toml`. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press `K` in the TUI, or run `llmfit cluster plan <family>` or `llmfit cluster place -w <model> -w <model>`. [Read the cluster guide →](docs/cluster.md)\n\n<p align=\"center\">\n  <img src=\"assets/cluster.gif\" alt=\"Cluster Plan: searching for GLM-5.3, ranking its variants across an 8-node B200 pool, laying them out as replicas, then adding two more models to share the GPUs\">\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/cluster-plan-several.png\" alt=\"Cluster Plan page: three models sharing one cluster, each GPU in the grid carrying its model letter and replica number\" width=\"900\">\n</p>\n\n**📊 New: benchmark & share — real numbers from your machine, better estimates for everyone.** Download a model, serve it, and measure real tok/s on your hardware — then contribute the results back to the project as a PR, straight from the TUI. No `gh` CLI, no third-party account. Every run is saved locally first, your own measurements replace estimates in the fit table, and each merged submission ships in the next release: anyone on identical hardware gets measured `✓` numbers before they ever run a benchmark. [Follow the step-by-step benchmarking guide →](docs/benchmarking.md)\n\n![llmfit demo: searching for a model, simulating different hardware, and planning a deployment](assets/demo.gif)\n\n## Features\n\n- **Hardware Auto-Detection**: Detects CPU cores, system RAM, available discrete/integrated GPUs, VRAM, and unified memory architecture (NVIDIA CUDA, Apple Silicon, AMD ROCm, Intel OneAPI).\n- **Model Compatibility Engine**: Analyzes model parameter counts, context lengths, and quantization formats (GGUF, AWQ, GPTQ, EXL2) to project memory footprints and tokens-per-second performance.\n- **Interactive TUI & Web Dashboard**: Choose between a lightweight, zero-dependency terminal interface or a feature-rich web dashboa",
-   "gained": 37,
-   "since": "daily",
-   "source": "trending",
-   "score": 56,
-   "detail": {
-    "lic": 25,
-    "easy": 12,
-    "zh": 0,
-    "demand": 14,
-    "deliver": 4,
-    "fresh": 1,
-    "adj": 0
-   },
-   "grade": "B",
-   "grade_word": "值得研究",
-   "form": "Agent技能",
-   "velocity": 37.0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ],
-    [
-     "没有在线演示",
-     "没有在线演示",
-     "部署一个公开 demo 站，让人先玩再买单"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署",
-    "没有在线演示"
-   ],
-   "risk": "体量太大，改源码成本高，建议只做外围服务",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有打包成技能",
-    "change": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "buyer_tag": "通用",
-    "deliver": "做成付费专栏的一章，当引流钩子",
-    "deliver_alt": "接企业内训，教团队把这套装上",
+    "deliver": "做成在线服务，按月收使用费",
+    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
     "hours": 7,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "plain": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
    "analy": {
-    "en": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "zh": "模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：模型和 providers的Hundreds。One command 到 find what 运行在你的 hardware。",
-    "usage": [
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人",
-     "当课程或付费专栏的核心案例，边讲边演示"
-    ],
-    "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
-    ],
-    "gap": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-14",
-   "seen_last": "2026-12-14"
-  },
-  {
-   "full_name": "azakhary/humanoit",
-   "owner": "azakhary",
-   "owner_type": "User",
-   "name": "humanoit",
-   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "lang": "JavaScript",
-   "stars": 9414,
-   "forks": 1368,
-   "watchers": 47,
-   "open_issues": 15,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-12-15T16:09:30Z",
-   "pushed_at": "2027-01-01T08:41:41Z",
-   "updated_at": "2027-01-01T17:48:08Z",
-   "size_kb": 25731,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "https://humanoit.dev",
-   "url": "https://github.com/azakhary/humanoit",
-   "default_branch": "main",
-   "readme": "<h1 align=\"center\">Humanoit</h1>\n\n<p align=\"center\">Shape, dress and animate 3D characters in your browser.</p>\n\n[![A character’s eyes follow the cursor in Humanoit’s eye motion editor](docs/images/eye-motion.webp)][demo]\n\n<div align=\"center\">\n\n**[▶ Watch the full demo (1:16)][demo]** · [Open the editor](https://humanoit.dev/)\n\n[![Code license MIT](https://img.shields.io/badge/code-MIT-388160?style=flat-square)](LICENSE)\n[![Editor built with Three.js](https://img.shields.io/badge/editor-Three.js-c47352?style=flat-square)](#your-first-character)\n[![Desktop Chrome and Edge](https://img.shields.io/badge/desktop-Chrome_%C2%B7_Edge-496eaa?style=flat-square)](#run-locally)\n[![Node.js 22.12 or newer](https://img.shields.io/badge/Node.js-22.12%2B-567846?style=flat-square)](#run-locally)\n[![GLB and OBJ export](https://img.shields.io/badge/export-GLB_%C2%B7_OBJ-82609d?style=flat-square)](#save-and-export)\n\n## Support Humanoit\n\n<a href=\"https://github.com/azakhary\"><img src=\"https://avatars.githubusercontent.com/u/2115888?v=4&amp;s=240\" width=\"120\" height=\"120\" alt=\"Avetis Zakharyan\"></a>\n\n**Hi, I’m Avetis. I built Humanoit myself.**\n\nIf it helps you, you can buy me a coffee to help cover server and token costs.<br>\nIt would mean a lot to me!\n\n### [☕ Buy me a coffee](https://humanoit.dev/donate)\n\n[Run locally](#run-locally) · [Deutsch](docs/de.md) · [简体中文](docs/zh-CN.md) · [Türkçe](docs/tr.md) · [Bahasa Indonesia](docs/id.md) · [Tiếng Việt](docs/vi.md) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CONTRIBUTING.md)\n\n</div>\n\n[demo]: https://video.twimg.com/amplify_video/2133211746189922305/vid/avc1/1920x1080/_6E1hlqokYXMovEn.mp4\n\n## Three creative workflows. One browser tab.\n\nThink of the body and face controls in **MetaHuman Creator**, the strand grooming tools in **Ornatrix** and the pattern-based clothing design in **Marvelous Designer**. Humanoit brings these workflows together in one open-source 3D editor.\n\nSculpt a smile. Comb and trim individual locks of hair. Draw a 2D pattern, sew the panels together and simulate how the fabric drapes. Then change the character’s proportions and check the fit again without moving files between apps.\n\n**One character. One project. One editor.**\n\n<p align=\"center\">\n<a href=\"docs/images/iris.webp\"><img src=\"docs/images/iris.webp\" width=\"32%\" alt=\"A blue-grey iris, individual lashes and reflections along the lower eyelid\"></a>\n<a href=\"docs/images/ribbon.webp\"><img src=\"docs/images/ribbon.webp\" width=\"21.6%\" alt=\"A dark ribbon tied in a bow just above the knee\"></a>\n<a href=\"docs/images/stance.webp\"><img src=\"docs/images/stance.webp\" width=\"24%\" alt=\"A relaxed stance with one foot turned slightly outward and soft shadows on the floor\"></a>\n<a href=\"docs/images/tiptoe.webp\"><img src=\"docs/images/tiptoe.webp\" width=\"17.2%\" alt=\"Side view of a raised heel with the toes flexed against the floor\"></a>\n</p>\n\nThe local browser preview opens Petite in desktop Chrome or Edge without Companion. You choose where to save your projects. Native tools such as [cloth simulation](docs/companion.md#optional-models-and-solvers) still use Companion.\n\n## Run locally\n\nUse **Node.js 22.12 or newer** with npm. On Windows, extract the repository and double-click **Humanoit.cmd**. On Linux, choose **Run in Terminal** for **Humanoit.sh**. Follow the [first-run prompts](docs/local-setup.md#desktop-launchers) while online. After setup, use the same launcher offline.\n\nFor manual setup, run these commands from the repository root\n\n```sh\nnpm ci\nnpm run setup:local\nnpm run dev\n```\n\n`npm run setup:local` asks where to save the character files, shows the publisher terms, downloads and checks the files after you agree, and sets `HUMANOIT_PREVIEW_HOME` in the ignored `.env.local` file. See [local setup](docs/local-setup.md).\n\nOpen [localhost:5848](http://localhost:5848/) and choose **New Project**. The browser downloads about 83 MB of character data on first use. C",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 82,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 7,
-    "fresh": 10,
-    "adj": 8
-   },
-   "grade": "S",
-   "grade_word": "今晚就能动手",
-   "form": "web应用",
-   "velocity": 553.7647058823529,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有上手视频",
-    "change": "录一条 3 分钟上手视频，替掉所有文字说明",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
-    "hours": 2,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "analy": {
-    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "zh": "开源 3D character 编辑器面向 body 与 face sculpting, strand-基于 hair grooming, garment 设计与动画",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源 3D character 编辑器面向 body 与 face sculpting, strand-基于 hair grooming, garment 设计与动画",
-    "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "录一条 3 分钟上手视频，替掉所有文字说明",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「录一条 3 分钟上手视频，替掉所有文字说明」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
-    "_auto": true,
-    "_src": "rule"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-26",
-   "seen_last": "2026-12-26"
-  },
-  {
-   "full_name": "saadkamal/opensky",
-   "owner": "saadkamal",
-   "owner_type": "User",
-   "name": "opensky",
-   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "lang": "JavaScript",
-   "stars": 10267,
-   "forks": 1554,
-   "watchers": 43,
-   "open_issues": 158,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "ai-agent",
-    "chatgpt",
-    "codex",
-    "computer-use",
-    "desktop-agent",
-    "desktop-automation",
-    "electron",
-    "gemini-live",
-    "hyprland",
-    "linux",
-    "macos",
-    "ollama",
-    "omarchy",
-    "openai-skydive",
-    "openrouter",
-    "skydive",
-    "skydive-alternative",
-    "voice-assistant",
-    "voice-control",
-    "windows"
-   ],
-   "created_at": "2026-12-14T22:23:08Z",
-   "pushed_at": "2027-01-01T15:58:25Z",
-   "updated_at": "2027-01-01T17:46:32Z",
-   "size_kb": 103519,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": true,
-   "homepage": "https://saadkamal.github.io/opensky/",
-   "url": "https://github.com/saadkamal/opensky",
-   "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/\"><img src=\"docs/social.png\" width=\"600\" alt=\"Opensky — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI.\"></a>\n</p>\n\n# The best open-source alternative to OpenAI Skydive\n\n**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or [keep everything on your computer](docs/local.md). Voice works as soon as you install it.\n\n**[Download Opensky](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)\n\n**📣 [Thank you, and where I want to take Opensky](ANNOUNCEMENT.md).** A note from Saad to everyone who’s using Opensky or helping to build it.\n\n[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Product guide](PRODUCT.md) · [Every screen](design/SCREENS.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)\n\n<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/#demo\"><img src=\"docs/demo/opensky.gif\" width=\"640\" alt=\"Asked to pull up reviews for a pink camera, Opensky opens the review and spots that it covers the white version.\"></a>\n</p>\n\n**“Can you pull up the reviews?”** I was shopping for a pink camera. Opensky found the only review and pointed out that it was for the white version. [How I recorded it](#shopping-by-voice).\n\n<p align=\"center\">\n  <a href=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml\"><img alt=\"Build and test\" src=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://github.com/saadkamal/opensky/releases\"><img alt=\"GitHub release\" src=\"https://img.shields.io/github/v/release/saadkamal/opensky?color=2768ed&amp;label=download\"></a>\n  <a href=\"LICENSE\"><img alt=\"MIT license\" src=\"https://img.shields.io/badge/license-MIT-1767d6\"></a>\n  <a href=\"docs/linux.md\"><img alt=\"Omarchy setup\" src=\"https://img.shields.io/badge/Omarchy-Hyprland-165d74\"></a>\n</p>\n\n## Download\n\n[Opensky 0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22) · [SHA-256 checksums](https://github.com/saadkamal/opensky/releases/download/v0.9.22/SHA256SUMS) · [Build from source](#build-from-source)\n\n| Desktop               | Download                                                                                                                                                                                                                       | First launch                                                                                                             |\n| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |\n| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.zip)       | Open the DMG and drag Opensky to Applications.                                                                           |\n| Windows · x64         | [**Windows installer (.exe)**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64.zip) | Run Setup. For the ZIP, extract the whole fol",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 77,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 2,
-    "fresh": 10,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "web应用",
-   "velocity": 603.9411764705883,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有中文界面",
-    "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "手上有客户、缺一个能演示的东西的人",
-    "buyer_tag": "通用",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
-    "hours": 3,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "analy": {
-    "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "zh": "面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向macOS, Windows 与 Linux的OpenAI Skydive的最好的开源替代品。Control 你的桌面由语音或文本带 ChatGPT 或 Gemini Live, 或运行离线带 Ollama 与 Whisper。",
+    "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "zh": "RAM的entire Android emulator 在 50 MB。运行 Android 11 应用在 one process, 不需要 virtual machine, 在 Windows, Linux 与在 browser。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：RAM的entire Android emulator 在 50 MB。运行 Android 11 应用在 one process, 不需要 virtual machine, 在 Windows, Linux 与在 browser。",
     "usage": [
      "直接打开当工具用，省掉装软件那一步",
      "部署到自己的域名，做成一个能对外收钱的服务",
@@ -1120,215 +1111,227 @@
      "按界面提示把内容填进去",
      "选样式/导出，拿到成品"
     ],
-    "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "手上有客户、缺一个能演示的东西的人",
-    "why": "手上有客户、缺一个能演示的东西的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "gap": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
     "_auto": true,
     "_src": "rule"
    },
    "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-12-18",
-   "seen_last": "2026-12-26"
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
   }
  ],
  "dropped": [
   {
    "full_name": "mattpocock/skills",
-   "stars": 364440,
-   "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   "stars": 365896,
+   "reason": "3 天前（2026-12-31）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "mattpocock/skills",
-   "stars": 364440,
+   "stars": 365896,
    "reason": "综合 70 分（A 级），名额有限，这一期没进",
    "score": 70
   },
   {
    "full_name": "firecrawl/firecrawl",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 228076
-  },
-  {
-   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 177814
+   "stars": 229097
   },
   {
    "full_name": "opendatalab/MinerU",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 90951
+   "stars": 91204
   },
   {
    "full_name": "bytedance/deer-flow",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 88557
+   "stars": 88764
   },
   {
    "full_name": "unslothai/unsloth",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 86468
+   "stars": 86892
   },
   {
    "full_name": "LadybirdBrowser/ladybird",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 73513
+   "stars": 73872
   },
   {
-   "full_name": "KeygraphHQ/shannon",
+   "full_name": "storytold/craft-anything",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 56305
+   "stars": 59183
   },
   {
    "full_name": "walidboulanouar/freefall",
-   "stars": 48656,
-   "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   "stars": 49235,
+   "reason": "3 天前（2026-12-31）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "walidboulanouar/freefall",
-   "stars": 48656,
+   "stars": 49235,
    "reason": "综合 79 分（A 级），名额有限，这一期没进",
    "score": 79
   },
   {
    "full_name": "OpenBMB/VoxCPM",
-   "stars": 47222,
-   "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   "stars": 47398,
+   "reason": "3 天前（2026-12-31）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "OpenBMB/VoxCPM",
-   "stars": 47222,
+   "stars": 47398,
    "reason": "综合 66 分（A 级），名额有限，这一期没进",
    "score": 66
   },
   {
    "full_name": "soxoj/maigret",
-   "stars": 43509,
-   "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
+   "stars": 44285,
+   "reason": "2 天前（2027-01-01）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "soxoj/maigret",
-   "stars": 43509,
+   "stars": 44285,
    "reason": "综合 58 分（B 级），名额有限，这一期没进",
    "score": 58
   },
   {
-   "full_name": "anthropics/rattle",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 34826
+   "full_name": "AlexsJones/llmfit",
+   "stars": 42740,
+   "reason": "1 天前（2027-01-02）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "OpenBMB/MiniCPM-o",
-   "stars": 28281,
-   "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "OpenBMB/MiniCPM-o",
-   "stars": 28281,
-   "reason": "综合 54 分（B 级），名额有限，这一期没进",
-   "score": 54
-  },
-  {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "stars": 18074,
-   "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "stars": 18074,
-   "reason": "综合 64 分（B 级），名额有限，这一期没进",
-   "score": 64
-  },
-  {
-   "full_name": "huggingface/speech-to-speech",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 14600
-  },
-  {
-   "full_name": "anhao/ai-pose-gallery-zh",
-   "stars": 13958,
-   "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "anhao/ai-pose-gallery-zh",
-   "stars": 13958,
-   "reason": "综合 82 分（S 级），名额有限，这一期没进",
-   "score": 82
-  },
-  {
-   "full_name": "google/osv-scanner",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 12497
-  },
-  {
-   "full_name": "HKUDS/Game-Anything",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 10272
-  },
-  {
-   "full_name": "shinyobjectz/raea",
-   "stars": 10188,
-   "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "shinyobjectz/raea",
-   "stars": 10188,
-   "reason": "综合 43 分（C 级），名额有限，这一期没进",
-   "score": 43
-  },
-  {
-   "full_name": "sergebulaev/linkedin-skills",
-   "stars": 9902,
-   "reason": "6 天前（2026-12-27）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "sergebulaev/linkedin-skills",
-   "stars": 9902,
-   "reason": "综合 70 分（A 级），名额有限，这一期没进",
-   "score": 70
-  },
-  {
-   "full_name": "physicsdolphin/nv-uefi-unlocker",
-   "stars": 9086,
-   "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "physicsdolphin/nv-uefi-unlocker",
-   "stars": 9086,
-   "reason": "综合 43 分（C 级），名额有限，这一期没进",
-   "score": 43
-  },
-  {
-   "full_name": "NVIDIA/warp",
-   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 9054
-  },
-  {
-   "full_name": "hatchet-dev/hatchet",
-   "stars": 9026,
-   "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "hatchet-dev/hatchet",
-   "stars": 9026,
+   "full_name": "AlexsJones/llmfit",
+   "stars": 42740,
    "reason": "综合 56 分（B 级），名额有限，这一期没进",
    "score": 56
   },
   {
+   "full_name": "anomalyco/blood",
+   "stars": 37941,
+   "reason": "2 天前（2027-01-01）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "anomalyco/blood",
+   "stars": 37941,
+   "reason": "综合 55 分（B 级），名额有限，这一期没进",
+   "score": 55
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 34924
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "stars": 25482,
+   "reason": "1 天前（2027-01-02）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "stars": 25482,
+   "reason": "综合 75 分（A 级），名额有限，这一期没进",
+   "score": 75
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 18965,
+   "reason": "4 天前（2026-12-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 18965,
+   "reason": "综合 64 分（B 级），名额有限，这一期没进",
+   "score": 64
+  },
+  {
+   "full_name": "anhao/ai-pose-gallery-zh",
+   "stars": 14184,
+   "reason": "3 天前（2026-12-31）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "anhao/ai-pose-gallery-zh",
+   "stars": 14184,
+   "reason": "综合 82 分（S 级），名额有限，这一期没进",
+   "score": 82
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 10869,
+   "reason": "3 天前（2026-12-31）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 10869,
+   "reason": "综合 41 分（C 级），名额有限，这一期没进",
+   "score": 41
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "stars": 10854,
+   "reason": "4 天前（2026-12-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "stars": 10854,
+   "reason": "综合 43 分（C 级），名额有限，这一期没进",
+   "score": 43
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 10362
+  },
+  {
+   "full_name": "hatchet-dev/hatchet",
+   "stars": 9367,
+   "reason": "2 天前（2027-01-01）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "hatchet-dev/hatchet",
+   "stars": 9367,
+   "reason": "综合 56 分（B 级），名额有限，这一期没进",
+   "score": 56
+  },
+  {
+   "full_name": "NVIDIA/warp",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "stars": 9140
+  },
+  {
+   "full_name": "t8y2/motty",
+   "stars": 7354,
+   "reason": "1 天前（2027-01-02）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "t8y2/motty",
+   "stars": 7354,
+   "reason": "综合 74 分（A 级），名额有限，这一期没进",
+   "score": 74
+  },
+  {
+   "full_name": "21ar/open-ui",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "stars": 7200
+  },
+  {
    "full_name": "NVIDIA/SkillEvaluator",
    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
-   "stars": 5623
+   "stars": 6362
   }
  ],
- "scanned": 69,
+ "scanned": 66,
  "mode": "FULL",
  "degraded": false,
  "focus": null,
  "focus_tab": null,
  "pools": {
-  "daily": 69,
+  "daily": 66,
   "focus": 0
  },
  "cooldown": {
